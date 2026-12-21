@@ -1004,6 +1004,26 @@ window.toGOSeasonTheme.setSeasonClasses(window.toGOSeasonTheme.resolveSeason());
   }
   @media(prefers-reduced-motion:reduce){html.xmas #xmasSnow{display:none}html.xmas #home .xmas-light,html.xmas #home .hero::before,html.xmas header::after,html.xmas .pbar>i{animation:none!important}html.xmas .xmas-particle,html.xmas .xmas-dust,html.xmas .xmas-sleigh-flight,html.xmas .xa-fx,html.xmas .xs-winter,html.xmas .xs-newyear,html.xmas .xa-seasonal{display:none!important}}
 </style>
+<style>
+/* PASTtoGO：まちがえた時の演出（0.5秒）。上から手が落ちてきて、画面が揺れ、赤く光る */
+#ngFx{position:fixed;inset:0;z-index:9000;pointer-events:none;overflow:hidden;display:none;}
+#ngFx.on{display:block;}
+#ngFx .ng-dark{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(70,0,10,.6),rgba(0,0,0,.88));opacity:0;}
+#ngFx .ng-flash{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(255,30,40,.75),rgba(150,0,10,.25) 45%,transparent 70%);opacity:0;mix-blend-mode:screen;}
+#ngFx .ng-hand{position:absolute;left:50%;top:0;width:min(96vw,560px);transform:translate(-50%,-115%);filter:drop-shadow(0 18px 18px rgba(0,0,0,.6));}
+#ngFx .ng-crack{position:absolute;left:50%;top:44%;width:min(92vw,520px);transform:translate(-50%,-50%) scale(.6);opacity:0;}
+#ngFx.on .ng-dark{animation:ngDark .5s linear forwards;}
+#ngFx.on .ng-hand{animation:ngHand .5s cubic-bezier(.55,0,.6,1) forwards;}
+#ngFx.on .ng-flash{animation:ngFlash .5s linear forwards;}
+#ngFx.on .ng-crack{animation:ngCrack .5s ease-out forwards;}
+body.ng-shake .app,body.ng-shake main,body.ng-shake #quiz{animation:ngShake .16s linear 2;}
+@keyframes ngDark{0%{opacity:0}8%{opacity:1}72%{opacity:1}100%{opacity:0}}
+@keyframes ngHand{0%{transform:translate(-50%,-110%) scale(.9)}38%{transform:translate(-50%,8%) scale(1)}46%{transform:translate(-50%,4%) scale(1.14)}66%{transform:translate(-50%,6%) scale(1.1)}100%{transform:translate(-50%,-115%) scale(.95)}}
+@keyframes ngFlash{0%,36%{opacity:0}40%{opacity:1}70%{opacity:.25}100%{opacity:0}}
+@keyframes ngCrack{0%,36%{opacity:0;transform:translate(-50%,-50%) scale(.6)}42%{opacity:1;transform:translate(-50%,-50%) scale(1)}80%{opacity:.8}100%{opacity:0;transform:translate(-50%,-50%) scale(1.04)}}
+@keyframes ngShake{0%{transform:translate(0,0)}25%{transform:translate(-7px,4px)}50%{transform:translate(6px,-5px)}75%{transform:translate(-4px,-3px)}100%{transform:translate(0,0)}}
+@media (prefers-reduced-motion:reduce){#ngFx{display:none!important}body.ng-shake .app,body.ng-shake main,body.ng-shake #quiz{animation:none!important}}
+</style>
 </head>
 <body>
 <div id="xmasSnow" aria-hidden="true"></div>
@@ -1728,6 +1748,11 @@ window.toGOSeasonTheme.setSeasonClasses(window.toGOSeasonTheme.resolveSeason());
     <p class="mock-note" id="syncBackupStatus"></p>
     <p class="mock-note">同期修正版：9/23-4（詳細記録の保存方式を更新）</p>
     <p class="mock-note" id="accountStatus">表示版：12/21・ログイン確認中</p>
+
+    <div class="setting">
+      <label><input type="checkbox" id="ngFxToggle" checked> まちがえた時の演出</label>
+      <div class="note">まちがえると、上から手が落ちてくる演出（0.5秒）が出ます。</div>
+    </div>
 
     <div class="setting">
       <label>「遅い」の基準時間 <input type="number" id="slowSec" min="5" max="600" step="5"> 秒</label>
@@ -5081,6 +5106,7 @@ function submit(skip){
   const answerDisplay=displayAnswerKeys(q.answer);
   const answerKeys=answerKeysOf(q),pickedKeys=[...String(picked||'')];
   answered=true;
+  if(!skip&&!noback&&!correct&&typeof window.pastNgFx==='function')window.pastNgFx();
   if(!skip&&!noback&&typeof xmasAnswerFx==='function')xmasAnswerFx(correct,correct?[...el('qChoices').querySelectorAll('.choice')].find(choice=>pickedKeys.includes(choice.dataset.key)):null);
 
   // 選択肢の見た目（連問モードは結果を隠す）
@@ -7774,5 +7800,65 @@ initXmasThemeRuntime();
 })();
 </script>
 <script>(()=>{let n=0;const t=setInterval(()=>{n++;if(window.cbtAppReady&&typeof switchBook==='function'){clearInterval(t);try{if(activeBook!=='school1')switchBook('school1');}catch(e){}}if(n>100)clearInterval(t);},100);})();</script>
+<div id="ngFx" aria-hidden="true"><div class="ng-dark"></div>
+<svg class="ng-hand" viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="hs" cx="45%" cy="35%" r="70%"><stop offset="0" stop-color="#ffd3c4"/><stop offset=".55" stop-color="#eaa08f"/><stop offset="1" stop-color="#b2675c"/></radialGradient>
+<radialGradient id="hf" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="#ffc9b8"/><stop offset=".6" stop-color="#e2917f"/><stop offset="1" stop-color="#a65a50"/></radialGradient>
+<radialGradient id="bz" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5b2a4a" stop-opacity=".75"/><stop offset="1" stop-color="#5b2a4a" stop-opacity="0"/></radialGradient>
+<radialGradient id="nl" cx="45%" cy="35%" r="65%"><stop offset="0" stop-color="#6a1020"/><stop offset="1" stop-color="#22030a"/></radialGradient>
+<linearGradient id="wr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a0d"/><stop offset="1" stop-color="#b8706a"/></linearGradient>
+</defs>
+<g stroke="#3a1518" stroke-width="4" stroke-linejoin="round">
+<!-- wrist -->
+<path d="M150 0 L270 0 L280 70 L140 70 Z" fill="url(#wr)"/>
+<!-- palm/back of hand -->
+<path d="M120 60 Q200 30 290 62 Q340 100 334 170 Q326 230 280 250 L130 252 Q80 230 78 170 Q76 100 120 60 Z" fill="url(#hs)"/>
+<!-- thumb -->
+<path d="M96 120 Q48 140 36 200 Q30 250 56 268 Q82 280 94 250 Q100 220 118 196 Z" fill="url(#hf)"/>
+<!-- pinky -->
+<path d="M292 170 Q330 190 336 236 Q340 270 318 282 Q296 290 284 262 Q276 236 262 214 Z" fill="url(#hf)"/>
+<!-- ring -->
+<path d="M234 196 Q276 206 284 262 Q290 312 262 328 Q232 340 220 304 Q212 270 206 236 Z" fill="url(#hf)"/>
+<!-- index -->
+<path d="M110 186 Q146 190 156 246 Q164 296 140 316 Q112 332 98 296 Q90 262 86 226 Z" fill="url(#hf)"/>
+<!-- middle (front, biggest) -->
+<path d="M160 200 Q210 196 222 262 Q232 326 200 350 Q166 370 150 326 Q142 290 140 246 Z" fill="url(#hf)"/>
+</g>
+<!-- bruises at fingertips & knuckles -->
+<g fill="url(#bz)">
+<ellipse cx="186" cy="232" rx="30" ry="20"/><ellipse cx="126" cy="222" rx="24" ry="16"/><ellipse cx="250" cy="228" rx="24" ry="16"/><ellipse cx="302" cy="200" rx="18" ry="13"/>
+<ellipse cx="60" cy="236" rx="18" ry="22"/><ellipse cx="190" cy="312" rx="22" ry="16"/><ellipse cx="260" cy="296" rx="18" ry="14"/>
+</g>
+<!-- knuckle creases -->
+<g fill="none" stroke="#8a4a46" stroke-width="3" stroke-linecap="round" opacity=".8">
+<path d="M164 270 Q186 278 210 268"/><path d="M104 254 Q124 262 146 254"/><path d="M220 262 Q242 270 266 260"/><path d="M274 232 Q290 240 310 234"/>
+<path d="M150 110 Q170 150 166 196"/><path d="M200 100 Q206 150 196 198"/><path d="M250 106 Q246 150 244 196"/>
+</g>
+<!-- nails (fingertips curled toward viewer) -->
+<g stroke="#1a0206" stroke-width="3" fill="url(#nl)">
+<path d="M166 318 Q186 306 208 318 Q212 338 188 348 Q164 340 166 318 Z"/>
+<path d="M106 286 Q124 276 144 288 Q146 306 126 312 Q106 306 106 286 Z"/>
+<path d="M228 294 Q248 284 268 296 Q270 314 250 320 Q228 314 228 294 Z"/>
+<path d="M290 256 Q306 248 322 258 Q322 274 306 278 Q290 272 290 256 Z"/>
+<path d="M40 232 Q54 222 68 232 Q70 254 54 258 Q40 250 40 232 Z"/>
+</g>
+<g fill="#ffffff" opacity=".35"><ellipse cx="182" cy="320" rx="8" ry="3"/><ellipse cx="120" cy="288" rx="6" ry="2.5"/><ellipse cx="244" cy="298" rx="6" ry="2.5"/></g>
+</svg>
+<div class="ng-flash"></div>
+<svg class="ng-crack" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><g stroke="#ff2a3a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M200 150 L140 90 L110 96 L60 40"/><path d="M200 150 L260 80 L300 70 L350 20"/><path d="M200 150 L120 190 L60 230"/><path d="M200 150 L280 200 L330 260"/><path d="M200 150 L205 60"/><path d="M200 150 L190 260"/><path d="M140 90 L150 50"/><path d="M280 200 L330 190"/></g></svg>
+</div>
+<script>
+// PASTtoGO：まちがえた時の演出。設定でオフにできる（この端末に保存）
+window.pastNgFx=()=>{try{if(localStorage.getItem('pastNgFxOff')==='1')return;}catch(e){}
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||document.hidden)return;
+  const fx=document.getElementById('ngFx');if(!fx)return;
+  fx.classList.remove('on');void fx.offsetWidth;fx.classList.add('on');
+  setTimeout(()=>{document.body.classList.add('ng-shake');setTimeout(()=>document.body.classList.remove('ng-shake'),330);},190);
+  clearTimeout(window.pastNgFxT);window.pastNgFxT=setTimeout(()=>fx.classList.remove('on'),520);};
+document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('ngFxToggle');if(!c)return;
+  try{c.checked=localStorage.getItem('pastNgFxOff')!=='1';}catch(e){}
+  c.addEventListener('change',()=>{try{localStorage.setItem('pastNgFxOff',c.checked?'0':'1');}catch(e){} if(c.checked)window.pastNgFx();});});
+</script>
 </body>
 </html>
