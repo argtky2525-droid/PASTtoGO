@@ -7,7 +7,7 @@
 <script>
 window.toGOSeasonTheme=(()=>{
   const params=new URLSearchParams(location.search),legacy=params.get('xmas'),preview=params.get('season');
-  const seasonForDate=(date=new Date())=>{const month=date.getMonth(),day=date.getDate();return month===10&&day>=15||month===11&&day<=25?'xmas':month===11&&day>=26?'winter':month===0&&day<=7?'newyear':'';};
+  const seasonForDate=()=>'';// PASTtoGO：季節の飾りは使わない（?season=xmas で試すことはできる）
   const overridden=legacy==='0'||legacy==='1'||['xmas','winter','newyear','off'].includes(preview);
   let forcedSeason='';
   if(legacy==='0'||preview==='off')forcedSeason='';
@@ -1543,7 +1543,7 @@ window.toGOSeasonTheme.setSeasonClasses(window.toGOSeasonTheme.resolveSeason());
 </div>
 <header>
   <div class="head-row">
-    <div class="logo">過去問マスター<small>学内試験</small></div>
+    <div class="logo">PASTtoGO<small>過去問マスター</small></div>
     <div class="head-spacer"></div>
     <div class="timer-chip" id="timerChip">⏱ <span id="timerVal">0.0</span>s</div>
     <button class="ghost-btn hidden" id="routeBackBtn" type="button">ルートへ</button>
@@ -1565,7 +1565,7 @@ window.toGOSeasonTheme.setSeasonClasses(window.toGOSeasonTheme.resolveSeason());
       <button type="button" id="whatsNewClose" aria-label="お知らせを閉じる">×</button>
     </aside>
     <div class="hero">
-      <h1>歯科CBT対策<br><span id="bookTitle">問題集1</span></h1>
+      <h1>学内試験 過去問<br><span id="bookTitle">問題集1</span></h1>
       <p id="qcount">読み込み中…</p>
     </div>
 
