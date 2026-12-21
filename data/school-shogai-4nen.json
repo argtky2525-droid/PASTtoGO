@@ -1,0 +1,1623 @@
+[
+ {
+  "uid": "SHO4-001",
+  "display_no": "001",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "離乳初期の食事介助では舌根部に食べ物を置くとよい。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "離乳初期は舌の前方部で捕食させるのが基本。スプーンは下唇に置き、上唇が閉じてくるのを待って抜く。舌根部に置くと捕食・咀嚼の練習にならず、むせや誤嚥の原因になる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x35.jpg",
+    "caption": "講義 9_小児の摂食機能障害 p.41"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x36.jpg",
+    "caption": "講義 9_小児の摂食機能障害 p.42"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-002",
+  "display_no": "002",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "総人口に対する知的障害者の割合は約5%程度である。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "知的障害児・者は約126.8万人で、総人口に対する割合は約1.01%（疫学調査では発生率約1%）。5%ではない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x37.jpg",
+    "caption": "講義 1_障害者の歯科治療（1） p.5"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-003",
+  "display_no": "003",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "全介助を要するADL（日常生活動作）の場合、本人磨きの指導を行う。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "ADL全介助（発達年齢1歳代）の場合は、介助磨きの指導が主体。本人磨きを指導するのは、簡単な部位を磨ける部分介助（発達年齢3歳代）から。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x43.jpg",
+    "caption": "講義 8_保健指導 p.3"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-004",
+  "display_no": "004",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "小児への抗菌薬の予防投与はアモキシシリン経口で 20 mg/kg である。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "感染性心内膜炎予防のアモキシシリン経口投与は、成人2 g、小児50 mg/kg（処置の30〜60分前）。20 mg/kg は、ペニシリンアレルギー時のクリンダマイシンの小児量。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x44.jpg",
+    "caption": "講義 7_歯科治療時に配慮すべき疾患 p.11"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-005",
+  "display_no": "005",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "筋ジストロフィーの歯列には開咬が見られる。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "筋ジストロフィーでは、舌の仮性肥大（巨舌）により開咬がみられる。歯列弓の拡大、前歯の唇側傾斜、歯間空隙も特徴。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "正（A）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x48.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.8"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-006",
+  "display_no": "006",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "筋萎縮性側索硬化症（ALS）はミオパチーに分類される。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "ミオパチー（筋原性筋萎縮症）は筋そのものの疾患で、筋ジストロフィーが代表。ALS は運動ニューロンが障害される神経原性疾患で、ミオパチーではない。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "スライドにはミオパチー＝筋原性（筋ジストロフィー）の記載のみで、ALS が神経原性であることは書かれていない（一般的な知識による）。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x49.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.7"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-007",
+  "display_no": "007",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "抗てんかん薬とカルバマゼピンの併用には注意が必要である。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "カルバマゼピンは主な抗てんかん薬の一つ（三叉神経痛の治療薬としても使われる）。抗てんかん薬どうしの併用は、血中濃度が変動しやすく注意が必要。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "スライドにはカルバマゼピンが抗てんかん薬であることの記載のみで、「併用時の注意」は書かれていない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "正（A）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x53.jpg",
+    "caption": "講義 6_神経・運動障害2 脳血管障害後遺症・てんかん p.22"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-008",
+  "display_no": "008",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "発達年齢が4歳以上になると、歯科治療時に適応行動を維持できる可能性は高くなる。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "暦年齢だけで協力性を判断するのは難しく、発達検査で発達段階を把握することが大切。歯科治療に適応できる目安は、一般に発達年齢3歳以上とされる。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "「4歳」が誤りとなる根拠（目安は3歳）はスライドに見つからなかった。模範回答と一般的な目安による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x54.jpg",
+    "caption": "講義 10_行動調整1 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-009",
+  "display_no": "009",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "TSD法（Tell-Show-Do法）では、診療手順をパターン化・スケジュール化することに重点を置いている。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "TSD法は「言って・見せて・やらせる」で不安を減らす現実的脱感作法。診療手順のパターン化・スケジュール化は、自閉スペクトラム症（ASD）への対応（TEACCH の考え方）。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x58.jpg",
+    "caption": "講義 10_行動調整1 p.8"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x59.jpg",
+    "caption": "講義 2_発達障害の種類と特性 p.8"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-010",
+  "display_no": "010",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "静脈内鎮静法と比較して、亜酸化窒素（笑気）吸入鎮静法は呼吸および循環への影響が少ない。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "亜酸化窒素吸入鎮静法は安全性が高く、導入・覚醒が速く、呼吸・循環に及ぼす影響が少ない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "正（A）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x60.jpg",
+    "caption": "講義 11_行動調整2 p.3"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-011",
+  "display_no": "011",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "聴覚障害者の移動支援には筆談が有効である。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "聴覚障害者との意思疎通では、重要事項の伝達に筆談や絵カードを併用する。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "スライドには筆談がコミュニケーション手段として載っているが、「移動支援」についての記載はない。答えは模範回答による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "正（A）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x64.jpg",
+    "caption": "講義 4_感覚障害 p.11"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-012",
+  "display_no": "012",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "自閉スペクトラム症の特徴として衝動的行動がある。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "衝動性は注意欠如多動症（ADHD）の特徴（不注意・多動性・衝動性）。ASD の特徴は、対人反応の欠如、言語発達の遅れ、限定的な興味や常同行動など。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x65.jpg",
+    "caption": "講義 2_発達障害の種類と特性 p.10"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x66.jpg",
+    "caption": "講義 2_発達障害の種類と特性 p.7"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-013",
+  "display_no": "013",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "脳性麻痺児には先天欠如が頻繁に見られる。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "脳性麻痺の口腔症状は、口腔清掃不良によるう蝕・歯周炎、エナメル質形成不全、不随意運動による咬耗、開咬など。先天欠如が多いのは Down 症候群。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x70.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.4"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x71.jpg",
+    "caption": "講義 2_発達障害の種類と特性 p.3"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-014",
+  "display_no": "014",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "自閉スペクトラム症児は聴覚情報優位である。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "ASD 児は視覚情報優位で、カードなどの視覚支援が有効。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x72.jpg",
+    "caption": "講義 2_発達障害の種類と特性 p.8"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x73.jpg",
+    "caption": "講義 10_行動調整1 p.4"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-015",
+  "display_no": "015",
+  "section": "正誤問題（問1〜15）",
+  "category": "正しければA、誤りならE",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "身体障害者程度等級で最重度は7級である。",
+  "choices": {
+   "A": "正しい",
+   "E": "誤っている"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "身体障害者障害程度等級は1級〜7級で、1級が最重度。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "誤（E）（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x77.jpg",
+    "caption": "講義 1_障害者の歯科治療（1） p.4"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-016",
+  "display_no": "016",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "てんかんの強直間代発作（大発作）が歯科治療中に起きた場合の対応について正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "発作の開始時間を確認する。",
+   "B": "咬舌を防ぐため開口器を挿入する。",
+   "C": "発作時は直ちにジアゼパムを投与する。",
+   "D": "発作終了後筋緊張が解除すれば治療を再開する。",
+   "E": "症状が継続し重積発作に移行した場合は筋弛緩薬を静脈内投与する。"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "大発作への対応：口腔内の器具をすべて除去（必要ならバイトブロック）→ 開始時間の確認 → 手足の損傷防止 → 呼吸・チアノーゼの確認 → 顔を横に向ける…。発作後は以後の歯科治療を行わない。ジアゼパムは重積発作で使う抗てんかん薬。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x78.jpg",
+    "caption": "講義 6_神経・運動障害2 脳血管障害後遺症・てんかん p.20"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x79.jpg",
+    "caption": "講義 6_神経・運動障害2 脳血管障害後遺症・てんかん p.21"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-017",
+  "display_no": "017",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "脳性麻痺の分類で最も頻度が高いのはどれか。1つ選べ。",
+  "choices": {
+   "A": "痙直型",
+   "B": "固縮型",
+   "C": "失調型",
+   "D": "低緊張型",
+   "E": "アテトーゼ型"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "脳性麻痺で最も多いのは痙直型（70〜80%）。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x84.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-018",
+  "display_no": "018",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "周産期に起こる障害はどれか。1つ選べ。",
+  "choices": {
+   "A": "脊髄損傷",
+   "B": "二分脊椎",
+   "C": "脳性麻痺",
+   "D": "てんかん",
+   "E": "関節リウマチ"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "脳性麻痺の原因は周生期（新生児仮死、低酸素性脳障害、核黄疸など）が約70〜80%で最も多い。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x88.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.2"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x89.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-019",
+  "display_no": "019",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "脳血管障害後遺症患者の歯科治療において注意すべきものはどれか、1つ選べ。",
+  "choices": {
+   "A": "過度な開口による顎関節症を呈しやすい。",
+   "B": "麻痺を有する患者はセミファーラー位で行う。",
+   "C": "麻痺側にマンシェットを装着し血圧をモニターする。",
+   "D": "脱落しにくいよう多くの支台装置を用いた床義歯を設計する。",
+   "E": "抗凝固剤服用中の患者は、観血処置に際し1週前より抗凝固剤を休薬する。"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "脳血管障害後遺症の患者は、麻痺や嚥下障害があり誤嚥しやすい。複雑な形態の床義歯は避ける。抗凝固薬・抗血小板薬は原則休薬せず、局所止血法を徹底する。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "B「セミファーラー位」とC「マンシェットの装着側」はスライドに記載がない。D・E はスライドで否定できるが、B を正解とする根拠は模範回答による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x93.jpg",
+    "caption": "講義 6_神経・運動障害2 脳血管障害後遺症・てんかん p.12"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x94.jpg",
+    "caption": "講義 6_神経・運動障害2 脳血管障害後遺症・てんかん p.13"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x95.jpg",
+    "caption": "講義 7_歯科治療時に配慮すべき疾患 p.14"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-020",
+  "display_no": "020",
+  "section": "選択問題（問16〜40）",
+  "category": "2つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "筋ジストロフィー患者の歯科診療中に留意すべきなのはどれか。2つ選べ。",
+  "choices": {
+   "A": "呼吸",
+   "B": "振戦",
+   "C": "心拍",
+   "D": "窒息",
+   "E": "過開口"
+  },
+  "answer": "AD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, D",
+    "text": "スライドの「歯科治療中の注意点」は 1. 呼吸不全、2. 心不全（不整脈・突然死、ECG・SpO2 のモニタリング必須）。予後の欄に「誤嚥や窒息」もある。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "回答集では判断保留。toGO では模範回答の A・D を正解にしている。ただしスライドの注意点では心不全（C 心拍）が2番目に挙がっており、A・C の可能性もある。授業での正解を確認してほしい。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・D（回答集は判断保留）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x99.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.8"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x100.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.8"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-021",
+  "display_no": "021",
+  "section": "選択問題（問16〜40）",
+  "category": "3つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "発達期の摂食嚥下障害の対応について正しいのはどれか。3つ選べ。",
+  "choices": {
+   "A": "多職種連携が必要である。",
+   "B": "自分で食べる意欲を育てる。",
+   "C": "原因となる疾患の特徴を理解する。",
+   "D": "患児より保護者への支援を優先する。",
+   "E": "摂食嚥下機能獲得の過程は健康な小児と異なる。"
+  },
+  "answer": "ABC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, B, C",
+    "text": "小児の摂食嚥下障害では、原因疾患の特徴の理解、食べる意欲を育てること、多職種による継続的な連携が必要。支援の対象は患児と家族の両方で、機能獲得は健常児と同じ発達の順序をたどる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・B・C（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x104.jpg",
+    "caption": "講義 9_小児の摂食機能障害 p.18"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x105.jpg",
+    "caption": "講義 9_小児の摂食機能障害 p.19"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x106.jpg",
+    "caption": "講義 9_小児の摂食機能障害 p.12"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-022",
+  "display_no": "022",
+  "section": "選択問題（問16〜40）",
+  "category": "2つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "聴覚障害がみられる症候群はどれか。2つ選べ。",
+  "choices": {
+   "A": "Apert 症候群",
+   "B": "Down 症候群",
+   "C": "Turner 症候群",
+   "D": "Goldenhar 症候群",
+   "E": "Sturge-Weber 症候群"
+  },
+  "answer": "BD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, D",
+    "text": "Down 症候群は難聴の頻度が約60%と高い。Goldenhar 症候群は耳介変形・難聴を伴う。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・D（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x110.jpg",
+    "caption": "講義 4_感覚障害 p.10"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x111.jpg",
+    "caption": "講義 13_小児学まとめ p.32"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-023",
+  "display_no": "023",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "経口摂取機能の獲得不全で触覚過敏がみられるのはどれか。1つ選べ。",
+  "choices": {
+   "A": "哺乳期",
+   "B": "離乳初期",
+   "C": "離乳中期",
+   "D": "離乳後期",
+   "E": "離乳完了期"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "経口摂取準備期（哺乳のみの時期）に問題があると、口腔周囲の感覚の過敏がみられる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x112.jpg",
+    "caption": "講義 9_小児の摂食機能障害 p.35"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x113.jpg",
+    "caption": "講義 9_小児の摂食機能障害 p.36"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-024",
+  "display_no": "024",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "11歳の男児。上顎の前歯が生えてこないことを主訴として来院した。初診時の口腔内写真と及びエックス線画像を別に示す。疑われる疾患はどれか。1つ選べ。\n（※問題の口腔内写真・エックス線画像は別冊のため未収録。）",
+  "choices": {
+   "A": "くる病",
+   "B": "骨形成不全症",
+   "C": "軟骨無形成症",
+   "D": "外胚葉異形成症",
+   "E": "鎖骨頭蓋異骨症"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "鎖骨頭蓋骨異形成症（鎖骨頭蓋異骨症）は、鎖骨の欠損・形成不全、頭蓋縫合部の骨化遅延、歯の萌出遅延（永久歯の埋伏と多数の埋伏過剰歯）が特徴。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x117.jpg",
+    "caption": "講義 13_小児学まとめ p.13"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-025",
+  "display_no": "025",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "自閉スペクトラム症児の歯科治療でTEACCH法が有効なのはどれか。1つ選べ。",
+  "choices": {
+   "A": "会話能力の向上",
+   "B": "触覚過敏の緩和",
+   "C": "治療順序の理解",
+   "D": "聴覚過敏の軽減",
+   "E": "疼痛閾値の上昇"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "TEACCH は、環境を構造化（物理的構造化・スケジュールの構造化・ワークシステム）して見通しを持たせる方法。治療順序の理解に有効。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x118.jpg",
+    "caption": "講義 10_行動調整1 p.5"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x119.jpg",
+    "caption": "講義 10_行動調整1 p.5"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-026",
+  "display_no": "026",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "自閉スペクトラム症患者に対し、治療中に行った対応法の写真を別に示す。この対応法で正しいのはどれか。1つ選べ。\n（※問題の写真は別冊のため未収録。）",
+  "choices": {
+   "A": "場所の構造化",
+   "B": "モデリング法",
+   "C": "タイムアウト法",
+   "D": "フラッティング法",
+   "E": "スケジュールの構造化"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "スケジュールの構造化＝予定されているスケジュールを図や表に作成して示す方法（TEACCH の構造化の一つ）。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x123.jpg",
+    "caption": "講義 2_発達障害の種類と特性 p.9"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x119.jpg",
+    "caption": "講義 10_行動調整1 p.5"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-027",
+  "display_no": "027",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "知的能力障害のある患者に対して前歯部のブラッシングを目標に別に示した模式図に示したトレーニングを行うことにした。用いた行動療法で最も適切なのはどれか。1つ選べ。\n（※問題の模式図は別冊のため未収録。）",
+  "choices": {
+   "A": "カウント法",
+   "B": "タイムアウト法",
+   "C": "シェイピング法",
+   "D": "ボイスコントロール法",
+   "E": "トークンエコノミー法"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "シェイピング法＝目標行動に至るまでの行動をスモールステップに分け、順に達成させて最終的に目標行動を獲得させる方法。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x128.jpg",
+    "caption": "講義 10_行動調整1 p.11"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x129.jpg",
+    "caption": "講義 10_行動調整1 p.11"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-028",
+  "display_no": "028",
+  "section": "選択問題（問16〜40）",
+  "category": "2つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "亜酸化窒素（笑気）吸入鎮静法の適応する患者はどれか。2つ選べ。",
+  "choices": {
+   "A": "気胸",
+   "B": "口呼吸",
+   "C": "嘔吐反射",
+   "D": "歯科恐怖",
+   "E": "妊娠初期"
+  },
+  "answer": "CD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, D",
+    "text": "亜酸化窒素吸入鎮静法は不安・恐怖・緊張を減らす方法で、歯科恐怖や嘔吐反射の強い患者が適応。鼻マスクで吸入するため、鼻呼吸ができない（口呼吸）と十分な効果が得られない。気胸・妊娠初期は禁忌。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は B・D（口呼吸を含む）だが、スライドに「鼻呼吸が出来ないと充分な効果が得られない」とあるため、口呼吸は適応ではない。C・D とした（嘔吐反射を適応、気胸・妊娠初期を禁忌とする点はスライドに記載がなく、一般的な知識による）。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・D（回答集と食い違い）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x60.jpg",
+    "caption": "講義 11_行動調整2 p.3"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x130.jpg",
+    "caption": "講義 11_行動調整2 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-029",
+  "display_no": "029",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "筋緊張の強い脳性麻痺患者への行動調整はどれか。1つ選べ。",
+  "choices": {
+   "A": "応用行動分析",
+   "B": "反射抑制体位",
+   "C": "タイムアウト法",
+   "D": "オペラント条件付け",
+   "E": "ハンドオーバーマウス法"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "筋緊張の強い脳性麻痺患者には、Bobath の反射抑制体位（姿勢緊張調整パターン）が有効。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x134.jpg",
+    "caption": "講義 3_神経・運動障害1 肢体不自由 p.4"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x135.jpg",
+    "caption": "講義 5_小児の口腔疾患と成長発育まとめ p.23"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-030",
+  "display_no": "030",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "障害児の歯科治療における行動調整法と障害の組み合わせで正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "カウント法 ― 視覚障害",
+   "B": "フラッディング法 ― 自閉スペクトラム症",
+   "C": "トークンエコノミー法 ― コミュニケーション障害",
+   "D": "ボイスコントロール法 ― 聴覚障害",
+   "E": "ハンドオーバーマウス法 ― 知的能力障害"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "視覚障害者には、聴覚・触覚を利用し、言葉がけと接触で状況を説明しながら進める。カウント法（数を数えて見通しを持たせる）は聴覚を使うので視覚障害に適する。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "カウント法そのものはスライドに記載がない。答えは模範回答による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x139.jpg",
+    "caption": "講義 10_行動調整1 p.3"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x140.jpg",
+    "caption": "講義 10_行動調整1 p.3"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-031",
+  "display_no": "031",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "自閉スペクトラム症児に対する歯科治療時の対応で適切なのはどれか。1つ選べ。",
+  "choices": {
+   "A": "代用語を用いる。",
+   "B": "言葉での説明を多用する。",
+   "C": "絵カードを用いて説明する。",
+   "D": "Bobath の反射抑制体位で診療を行う。",
+   "E": "非言語的コミュニケーションを用いる。"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "ASD 児には、絵カードなど目で見てわかる視覚支援が有効。代用語・言葉での説明の多用は理解されにくく、非言語的コミュニケーションは ASD の苦手分野。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x73.jpg",
+    "caption": "講義 10_行動調整1 p.4"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x141.jpg",
+    "caption": "講義 10_行動調整1 p.4"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-032",
+  "display_no": "032",
+  "section": "選択問題（問16〜40）",
+  "category": "2つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "自閉スペクトラム症児における口腔所見と原因の組合せで正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "う蝕 ― 偏食",
+   "B": "歯周炎 ― 異食",
+   "C": "歯肉退縮 ― 拒食",
+   "D": "不正咬合 ― 意思疎通不良",
+   "E": "歯の外傷 ― 自傷行為"
+  },
+  "answer": "AE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, E",
+    "text": "ASD の歯科的特徴：う蝕誘発能の高い食べ物への固執（偏食）、自傷行為による口唇の裂傷・歯の破折、異食・異常習癖による咬耗・摩耗など。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・E（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x145.jpg",
+    "caption": "講義 2_発達障害の種類と特性 p.8"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-033",
+  "display_no": "033",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "自閉スペクトラム症児への歯科治療時に視覚支援を行う対応法はどれか。1つ選べ。",
+  "choices": {
+   "A": "TEACCH 法",
+   "B": "タイムアウト法",
+   "C": "フラッディング法",
+   "D": "レスポンスコスト法",
+   "E": "ハンドオーバーマウス法"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "TEACCH は、物理的構造化・スケジュールの構造化など、視覚的にわかりやすく環境を整える方法。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答では A と C の両方に赤線があるが、1つ選ぶ問題で、C フラッディング法は視覚支援ではないため A とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C（回答集と食い違い）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x119.jpg",
+    "caption": "講義 10_行動調整1 p.5"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x73.jpg",
+    "caption": "講義 10_行動調整1 p.4"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-034",
+  "display_no": "034",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "感染性心内膜炎予防のための抗菌薬投与のタイミングとして最も適切なのはいつか。1つ選べ。",
+  "choices": {
+   "A": "治療1日前",
+   "B": "治療直前（30〜60分前）",
+   "C": "治療中",
+   "D": "治療後2時間",
+   "E": "いつでもよい"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "アモキシシリンは処置の30〜60分前に投与する。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x44.jpg",
+    "caption": "講義 7_歯科治療時に配慮すべき疾患 p.11"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-035",
+  "display_no": "035",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "Hugh-Jones 分類による呼吸機能評価で「休み休みでなければ50m以上歩けない」に該当するのはどれか。1つ選べ。",
+  "choices": {
+   "A": "I 度",
+   "B": "II 度",
+   "C": "III 度",
+   "D": "IV 度",
+   "E": "V 度"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "Hugh-Jones 分類 IV 度＝休み休みでなければ50m以上歩けない。V 度は会話・着替えでも息切れ。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x152.jpg",
+    "caption": "講義 7_歯科治療時に配慮すべき疾患 p.25"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-036",
+  "display_no": "036",
+  "section": "選択問題（問16〜40）",
+  "category": "2つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "ファロー四徴症について正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "右心房肥大",
+   "B": "左心室肥大",
+   "C": "大動脈騎乗",
+   "D": "肺動脈弁開大",
+   "E": "心室中隔欠損"
+  },
+  "answer": "CE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, E",
+    "text": "ファロー四徴症＝心室中隔欠損・肺動脈狭窄・大動脈騎乗・右室肥大。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は A・E だが、スライドの四徴は右「室」肥大で、A の右「心房」肥大は含まれない。大動脈騎乗（C）が含まれるので C・E とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・E（回答集と食い違い）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x153.jpg",
+    "caption": "講義 7_歯科治療時に配慮すべき疾患 p.6"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-037",
+  "display_no": "037",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "障害者のノーマライゼーションはどれか。1つ選べ。",
+  "choices": {
+   "A": "身体障害の回復",
+   "B": "急性期病院の整備",
+   "C": "経済的支援の推進",
+   "D": "社会経済活動への参加",
+   "E": "継続的な保健医療の充実"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "ノーマライゼーション＝障害のある者が障害のない者と同等に生活し活動する社会を目指す理念（社会経済活動への参加）。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x157.jpg",
+    "caption": "講義 1_障害者の歯科治療（1） p.7"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x158.jpg",
+    "caption": "講義 1_障害者の歯科治療（1） p.7"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-038",
+  "display_no": "038",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "障害児の保護者の心理変化の図を別に示す。V.（→）に当てはまるのはどれか。1つ選べ。\n（※問題の図は別冊のため未収録。）",
+  "choices": {
+   "A": "再建",
+   "B": "順応",
+   "C": "否認",
+   "D": "ショック",
+   "E": "悲嘆と怒り"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "Drotar の障害受容段階説：I ショック → II 否認 → III 悲嘆と怒り → IV 順応 → V 再建。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x159.jpg",
+    "caption": "講義 10_行動調整1 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-039",
+  "display_no": "039",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "Down 症候群の先天性心疾患の合併率として正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "1〜5%",
+   "B": "5〜10%",
+   "C": "10〜20%",
+   "D": "20〜30%",
+   "E": "40〜50%"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "Down 症候群は約半数に先天性心疾患を伴う。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x163.jpg",
+    "caption": "講義 2_発達障害の種類と特性 p.3"
+   }
+  ]
+ },
+ {
+  "uid": "SHO4-040",
+  "display_no": "040",
+  "section": "選択問題（問16〜40）",
+  "category": "1つ選ぶ",
+  "subject": "障害者の歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "セルフケアの指導場面で、身体的プロンプト（促進）に該当するのはどれか。1つ選べ。",
+  "choices": {
+   "A": "即時に褒める。",
+   "B": "行動の手本を示す。",
+   "C": "視覚素材を利用する。",
+   "D": "手を添えて行動を誘導する。",
+   "E": "スモールステップで目標を設定する。"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "プロンプトには言語的・視覚的・身体的がある。手を添えて行動を身体的に誘導するのが身体的プロンプト。視覚素材の利用は視覚的プロンプト、手本を示すのはモデリング。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D（一致）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/shogai-4nen/x168.jpg",
+    "caption": "講義 8_保健指導 p.5"
+   },
+   {
+    "src": "assets/school/shogai-4nen/x169.jpg",
+    "caption": "講義 8_保健指導 p.5"
+   }
+  ]
+ }
+]

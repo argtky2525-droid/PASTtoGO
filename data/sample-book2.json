@@ -1,0 +1,64 @@
+[
+  {
+    "uid": "S2-001",
+    "display_no": "001",
+    "section": "S-2 サンプル臨床",
+    "category": "S-2-1)",
+    "subject": "保存",
+    "guide_ref": "",
+    "has_image": false,
+    "question": "（サンプル）う蝕の主な原因菌として知られるのはどれか。",
+    "choices": {
+      "A": "Streptococcus mutans",
+      "B": "Escherichia coli",
+      "C": "Staphylococcus aureus",
+      "D": "Candida albicans",
+      "E": "Helicobacter pylori"
+    },
+    "answer": "A",
+    "explanation_intro": "",
+    "explanation": [
+      {
+        "mark": "○",
+        "labels": "A",
+        "text": "ミュータンスレンサ球菌はう蝕の代表的な原因菌である。"
+      },
+      {
+        "mark": "✗",
+        "labels": "B, C, D, E",
+        "text": "う蝕の主な原因菌ではない。"
+      }
+    ]
+  },
+  {
+    "uid": "S2-002",
+    "display_no": "002",
+    "section": "S-2 サンプル臨床",
+    "category": "S-2-1)",
+    "subject": "衛生",
+    "guide_ref": "",
+    "has_image": false,
+    "question": "（サンプル）フッ化物の主な作用で正しいのはどれか。",
+    "choices": {
+      "A": "歯質の耐酸性向上",
+      "B": "歯肉の角化抑制",
+      "C": "唾液分泌の減少",
+      "D": "象牙質の溶解",
+      "E": "歯石の形成促進"
+    },
+    "answer": "A",
+    "explanation_intro": "",
+    "explanation": [
+      {
+        "mark": "○",
+        "labels": "A",
+        "text": "フッ化物はフルオロアパタイトの形成などで歯質の耐酸性を高める。"
+      },
+      {
+        "mark": "✗",
+        "labels": "B, C, D, E",
+        "text": "フッ化物の作用ではない。"
+      }
+    ]
+  }
+]

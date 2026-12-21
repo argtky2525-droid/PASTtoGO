@@ -1,0 +1,94 @@
+[
+  {
+    "uid": "S1-001",
+    "display_no": "001",
+    "section": "S-1 サンプル基礎",
+    "category": "S-1-1)",
+    "subject": "解剖",
+    "guide_ref": "",
+    "has_image": false,
+    "question": "（サンプル）永久歯の総数（第三大臼歯を含む）はどれか。",
+    "choices": {
+      "A": "20本",
+      "B": "24本",
+      "C": "28本",
+      "D": "32本",
+      "E": "36本"
+    },
+    "answer": "D",
+    "explanation_intro": "",
+    "explanation": [
+      {
+        "mark": "○",
+        "labels": "D",
+        "text": "第三大臼歯を含めると永久歯は32本である。"
+      },
+      {
+        "mark": "✗",
+        "labels": "A, B, C, E",
+        "text": "20本は乳歯の数、28本は第三大臼歯を除いた数である。"
+      }
+    ]
+  },
+  {
+    "uid": "S1-002",
+    "display_no": "002",
+    "section": "S-1 サンプル基礎",
+    "category": "S-1-1)",
+    "subject": "解剖",
+    "guide_ref": "",
+    "has_image": false,
+    "question": "（サンプル）乳歯の総数はどれか。",
+    "choices": {
+      "A": "16本",
+      "B": "20本",
+      "C": "24本",
+      "D": "28本"
+    },
+    "answer": "B",
+    "explanation_intro": "",
+    "explanation": [
+      {
+        "mark": "○",
+        "labels": "B",
+        "text": "乳歯は上下左右5本ずつ、計20本である。"
+      },
+      {
+        "mark": "✗",
+        "labels": "A, C, D",
+        "text": "誤り。"
+      }
+    ]
+  },
+  {
+    "uid": "S1-003",
+    "display_no": "003",
+    "section": "S-1 サンプル基礎",
+    "category": "S-1-2)",
+    "subject": "生理",
+    "guide_ref": "",
+    "has_image": false,
+    "question": "（サンプル）唾液の主な消化酵素はどれか。",
+    "choices": {
+      "A": "ペプシン",
+      "B": "リパーゼ",
+      "C": "アミラーゼ",
+      "D": "トリプシン",
+      "E": "ラクターゼ"
+    },
+    "answer": "C",
+    "explanation_intro": "ここは explanation_intro（解説冒頭の総括文）のサンプル。",
+    "explanation": [
+      {
+        "mark": "○",
+        "labels": "C",
+        "text": "唾液にはデンプンを分解するアミラーゼが含まれる。"
+      },
+      {
+        "mark": "✗",
+        "labels": "A, B, D, E",
+        "text": "主に胃・膵臓・小腸で働く酵素である。"
+      }
+    ]
+  }
+]
