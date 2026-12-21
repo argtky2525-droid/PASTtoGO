@@ -19,6 +19,7 @@ window.toGOSeasonTheme=(()=>{
   return {overridden,seasonForDate,currentSeason,setSeasonClasses,resolveSeason};
 })();
 window.toGOSeasonTheme.setSeasonClasses(window.toGOSeasonTheme.resolveSeason());
+try{if(localStorage.getItem('pastDarkMode')==='1')document.documentElement.classList.add('gore');}catch(e){}
 </script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -1010,7 +1011,7 @@ window.toGOSeasonTheme.setSeasonClasses(window.toGOSeasonTheme.resolveSeason());
 #ngFx.on{display:block;}
 #ngFx .ng-dark{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(70,0,10,.6),rgba(0,0,0,.88));opacity:0;}
 #ngFx .ng-flash{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(255,30,40,.75),rgba(150,0,10,.25) 45%,transparent 70%);opacity:0;mix-blend-mode:screen;}
-#ngFx .ng-hand{position:absolute;left:50%;top:0;width:min(96vw,560px);transform:translate(-50%,-115%);filter:drop-shadow(0 18px 18px rgba(0,0,0,.6));}
+#ngFx .ng-hand{position:absolute;left:50%;top:4%;width:min(100vw,600px);height:auto;transform:translate(-50%,-115%);filter:drop-shadow(0 18px 18px rgba(0,0,0,.6));}
 #ngFx .ng-crack{position:absolute;left:50%;top:44%;width:min(92vw,520px);transform:translate(-50%,-50%) scale(.6);opacity:0;}
 #ngFx.on .ng-dark{animation:ngDark .5s linear forwards;}
 #ngFx.on .ng-hand{animation:ngHand .5s cubic-bezier(.55,0,.6,1) forwards;}
@@ -1023,6 +1024,101 @@ body.ng-shake .app,body.ng-shake main,body.ng-shake #quiz{animation:ngShake .16s
 @keyframes ngCrack{0%,36%{opacity:0;transform:translate(-50%,-50%) scale(.6)}42%{opacity:1;transform:translate(-50%,-50%) scale(1)}80%{opacity:.8}100%{opacity:0;transform:translate(-50%,-50%) scale(1.04)}}
 @keyframes ngShake{0%{transform:translate(0,0)}25%{transform:translate(-7px,4px)}50%{transform:translate(6px,-5px)}75%{transform:translate(-4px,-3px)}100%{transform:translate(0,0)}}
 @media (prefers-reduced-motion:reduce){#ngFx{display:none!important}body.ng-shake .app,body.ng-shake main,body.ng-shake #quiz{animation:none!important}}
+</style>
+<style id="goreTheme">
+/* PASTtoGO：ダークテーマ（赤いうろこ模様・黒・紫の差し色） */
+html.gore{
+  --green:#b0000f;--green-d:#ff3344;--green-l:#e0101f;--ink:#f7f2f3;--muted:#b8a3a7;
+  --line:#3a0a10;--bg:#070203;--card:#0e0406;--correct:#3ddc84;--correct-bg:#0f2a1c;
+  --wrong:#ff4d5e;--wrong-bg:#3a0a12;--amber:#ffb347;--amber-bg:#2e1d08;
+  --violet:#ff2a3a;--violet-d:#2a0006;
+  --scale:radial-gradient(circle at 50% 0,transparent 0 52%,rgba(20,0,4,.85) 56%,rgba(255,60,70,.45) 60%,transparent 64%) 0 0/22px 14px,
+          radial-gradient(circle at 50% 0,transparent 0 52%,rgba(20,0,4,.85) 56%,rgba(255,60,70,.45) 60%,transparent 64%) 11px 7px/22px 14px,
+          linear-gradient(160deg,#b3000f,#5c0008 55%,#1c0003);
+  --shadow:0 2px 8px rgba(0,0,0,.5),0 10px 30px rgba(0,0,0,.45);
+  color-scheme:dark;
+}
+html.gore body{background:radial-gradient(ellipse 80% 45% at 15% 8%,rgba(170,0,15,.45),transparent 70%),radial-gradient(ellipse 70% 40% at 90% 35%,rgba(120,0,10,.4),transparent 70%),radial-gradient(ellipse 90% 50% at 40% 75%,rgba(150,0,12,.35),transparent 70%),radial-gradient(ellipse 60% 30% at 80% 100%,rgba(200,0,20,.35),transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);}
+/* 画面の左右のふち：うろこ模様の筐体 */
+html.gore body::before,html.gore body::after{content:'';position:fixed;top:0;bottom:0;width:9px;z-index:30;pointer-events:none;background:var(--scale);box-shadow:0 0 12px rgba(193,18,31,.6);}
+html.gore body::before{left:0;border-right:2px solid var(--violet-d);}
+html.gore body::after{right:0;border-left:2px solid var(--violet-d);}
+html.gore header{background:var(--scale);border-bottom:2px solid #000;box-shadow:0 3px 0 var(--violet-d),0 8px 22px rgba(0,0,0,.6);backdrop-filter:none;-webkit-backdrop-filter:none;}
+html.gore .logo{color:#fff;text-shadow:0 0 6px #ff2a3a,0 2px 0 #000,0 0 14px rgba(155,77,255,.7);letter-spacing:.02em;}
+html.gore .logo small{color:#ffd6db;}
+html.gore header .ghost-btn,html.gore .ghost-btn{background:rgba(0,0,0,.45);border:1px solid rgba(255,120,130,.55);color:#fff;}
+html.gore .timer-chip{background:rgba(0,0,0,.5);color:#fff;border-color:rgba(155,77,255,.6);}
+html.gore .pbar{background:rgba(0,0,0,.55);}
+html.gore .pbar>i{background:linear-gradient(90deg,var(--violet-d),var(--violet),#ff4d5e);box-shadow:0 0 8px rgba(155,77,255,.8);}
+/* ホームの見出し */
+html.gore #home .hero{position:relative;margin:18px 0 10px;padding:22px 18px;border-radius:18px;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.75)),var(--scale);border:2px solid #000;box-shadow:inset 0 0 0 2px rgba(155,77,255,.55),inset 0 0 30px rgba(0,0,0,.8),0 10px 26px rgba(0,0,0,.6);}
+html.gore .hero h1{color:#fff;text-shadow:0 0 8px #ff2a3a,0 3px 0 #000,0 0 22px rgba(155,77,255,.6);}
+html.gore #home .hero #qcount{color:#ffd6db;}
+/* カード類：黒い面に赤と紫のふち */
+html.gore .card,html.gore .stat,html.gore .mode,html.gore .setting,html.gore .game-guide,html.gore .whats-new,html.gore .rank-badge,
+html.gore .study-time-card,html.gore .study-time-panel,html.gore .study-time-books div,html.gore .rank,html.gore .ana-item,html.gore .empty,
+html.gore .rev-item,html.gore .litem,html.gore .section-start-note,html.gore .section-mode-box,html.gore .level-up-card,html.gore .previous-answer,
+html.gore .question-progress,html.gore #offlineBulkSave,html.gore .imgnote,html.gore .lsec .cnt{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:var(--shadow);}
+html.gore .card,html.gore .level-up-card{border:1px solid #4a1626;box-shadow:inset 0 1px 0 rgba(255,80,95,.25),0 0 0 1px #000,0 10px 28px rgba(0,0,0,.55);}
+html.gore .mode .ic,html.gore .ana-item .no,html.gore .litem .lno,html.gore .rev-no{background:#2a0f1b;color:#ff8a96;}
+html.gore .mode:active{background:#20101a;}
+html.gore .book-switch{background:#0f080c;border:1px solid var(--line);}
+html.gore .book-tab{color:var(--muted);}
+html.gore .book-tab.on{background:var(--scale);color:#fff;border:2px solid #000;box-shadow:0 0 0 2px var(--violet-d),0 0 14px rgba(193,18,31,.55);text-shadow:0 1px 0 #000;}
+html.gore .book-tab.on span{color:#ffd6db;}
+html.gore #schoolVolumeSelector button{background:#150c11;color:var(--ink);border-color:var(--line);}
+html.gore #schoolVolumeSelector button.on{border-color:var(--violet);box-shadow:0 0 10px rgba(155,77,255,.5);}
+html.gore #schoolVolumeSelector button span{color:var(--muted);}
+html.gore .game-card{background:linear-gradient(145deg,#1a0a12,#2a0c17 60%,#12060b);border:1px solid var(--violet-d);color:var(--ink);box-shadow:0 0 18px rgba(155,77,255,.25);}
+html.gore .level-orb{background:linear-gradient(145deg,#ff4d5e,#c1121f 60%,#5a0710);color:#fff;box-shadow:0 0 16px rgba(193,18,31,.6);}
+html.gore .tag,html.gore .tag.sub{background:#24101b;color:#e8b6ff;border-color:#4a1a5e;}
+html.gore .fav-btn{background:#150c11;border-color:var(--line);color:var(--muted);}
+html.gore .fav-btn.on{background:#2a1405;color:#ffb347;}
+/* 問題と選択肢 */
+html.gore #qText{color:#fff;}
+html.gore .choice{background:#120a0f;color:var(--ink);border:1.5px solid #3b1622;}
+html.gore .choice .key{background:#2a0f1b;color:#ff8a96;border-color:#4a1626;}
+html.gore .choice.sel{background:#2a0c1a;border-color:var(--violet);box-shadow:0 0 0 1px var(--violet),0 0 14px rgba(155,77,255,.45);}
+html.gore .choice.sel .key{background:var(--violet-d);color:#fff;}
+html.gore .choice.correct{background:#0f2a1c;border-color:#3ddc84;}
+html.gore .choice.wrong{background:#3a0a12;border-color:#ff4d5e;}
+html.gore .verdict .tm,html.gore .xp-gain{background:#24101b;color:#e8b6ff;}
+html.gore .confrow button,html.gore .skip-btn,html.gore .btn.sec,html.gore .fbtn{background:#150c11;color:var(--ink);border-color:var(--line);}
+html.gore .btn,html.gore #nextBtn{background:linear-gradient(180deg,#e0303e,#9a0d1c);color:#fff;border:1px solid #000;box-shadow:0 0 0 1px var(--violet-d),0 6px 18px rgba(193,18,31,.45);text-shadow:0 1px 0 #000;}
+html.gore #nextBtn:disabled{background:#2a1a20;color:#7a6670;box-shadow:none;}
+html.gore .exp-item{color:var(--ink);}
+html.gore .rbar,html.gore .plan-mastery-bar{background:#24101b;}
+html.gore .setting input{background:#0f080c;color:var(--ink);border-color:var(--line);}
+html.gore .image-zoom-toolbar button,html.gore #imageZoomClose{background:#150c11;color:var(--ink);}
+html.gore .toast{background:#1a0a12;color:#fff;border:1px solid var(--violet-d);}
+html.gore .footer{background:linear-gradient(180deg,rgba(10,6,8,0),rgba(10,6,8,.92) 35%);border-top:0;}
+html.gore .footer .inner{background:transparent;}
+html.gore .btn.sec{background:#150c11;color:var(--ink);border:1px solid var(--violet-d);box-shadow:none;}
+html.gore .logo{display:flex;align-items:center;gap:6px;}
+.logo-img{height:30px;width:auto;display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.6));}
+.hero-logo{display:block;width:100%;max-width:420px;height:auto;margin:-4px auto 10px;}
+@media(max-width:420px){.logo-img{height:28px}}
+html.gore .logo{text-shadow:0 0 8px rgba(255,255,255,.6),0 2px 0 #000;}
+html.gore .hero h1{text-shadow:0 0 10px rgba(255,0,20,.9),0 3px 0 #000;}
+html.gore #home .hero{box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),inset 0 0 40px rgba(0,0,0,.85),0 0 30px rgba(180,0,15,.45);}
+html.gore .choice.sel{background:linear-gradient(90deg,#3a0008,#120204);border-color:#fff;box-shadow:0 0 0 1px #fff,0 0 16px rgba(255,30,45,.6);}
+html.gore .choice.sel .key{background:#fff;color:#8a0010;}
+html.gore .tag,html.gore .tag.sub{background:#1c0306;color:#ffd0d4;border-color:#5a0a12;}
+html.gore .pbar>i{background:linear-gradient(90deg,#5c0008,#ff2a3a,#fff);box-shadow:0 0 8px rgba(255,40,55,.9);}
+html.gore .book-tab.on{box-shadow:0 0 0 1px rgba(255,255,255,.5),0 0 16px rgba(200,0,20,.6);}
+html.gore .game-card{background:linear-gradient(145deg,#140306,#240409 60%,#0a0103);border-color:#5a0a12;box-shadow:0 0 18px rgba(180,0,15,.3);}
+html.gore body::before,html.gore body::after{box-shadow:0 0 14px rgba(200,0,20,.7);}
+html.gore .logo small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34vw;display:inline-block;vertical-align:middle;}
+html.gore .logo{min-width:0;flex:1 1 auto;overflow:hidden;}
+html.gore .logo-img{filter:drop-shadow(0 0 4px rgba(255,30,45,.55));}
+html.gore .hero-logo{filter:drop-shadow(0 0 10px rgba(255,20,40,.5)) drop-shadow(0 4px 6px rgba(0,0,0,.8));}
+.dark-mode-btn{display:block;width:100%;margin:22px 0 8px;padding:16px;border-radius:14px;border:2px solid #000;font-size:16px;font-weight:900;letter-spacing:.1em;cursor:pointer;
+  color:#fff;text-shadow:0 1px 0 #000;background:radial-gradient(circle at 50% 0,transparent 0 52%,rgba(15,0,3,.9) 56%,rgba(255,60,70,.45) 60%,transparent 64%) 0 0/22px 14px,radial-gradient(circle at 50% 0,transparent 0 52%,rgba(15,0,3,.9) 56%,rgba(255,60,70,.45) 60%,transparent 64%) 11px 7px/22px 14px,linear-gradient(160deg,#b3000f,#5c0008 55%,#1c0003);box-shadow:0 6px 18px rgba(120,0,10,.35);}
+html.gore .dark-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;border:2px solid #1D4ED8;box-shadow:0 0 14px rgba(255,255,255,.25);}
+.logo{display:flex;align-items:center;gap:6px;min-width:0;flex:1 1 auto;overflow:hidden;}
+.logo small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40vw;}
+html:not(.gore) .logo-img,html:not(.gore) .hero-logo{display:none;}
+html.gore .logo-text{display:none;}
 </style>
 </head>
 <body>
@@ -1563,7 +1659,7 @@ body.ng-shake .app,body.ng-shake main,body.ng-shake #quiz{animation:ngShake .16s
 </div>
 <header>
   <div class="head-row">
-    <div class="logo">PASTtoGO<small>過去問マスター</small></div>
+    <div class="logo"><img class="logo-img" src="logo-head.png" alt="PASTtoGO"><span class="logo-text">PASTtoGO</span><small>過去問マスター</small></div>
     <div class="head-spacer"></div>
     <div class="timer-chip" id="timerChip">⏱ <span id="timerVal">0.0</span>s</div>
     <button class="ghost-btn hidden" id="routeBackBtn" type="button">ルートへ</button>
@@ -1585,7 +1681,7 @@ body.ng-shake .app,body.ng-shake main,body.ng-shake #quiz{animation:ngShake .16s
       <button type="button" id="whatsNewClose" aria-label="お知らせを閉じる">×</button>
     </aside>
     <div class="hero">
-      <h1>学内試験 過去問<br><span id="bookTitle">問題集1</span></h1>
+      <img class="hero-logo" src="logo.png" alt="PASTtoGO"><h1>学内試験 過去問<br><span id="bookTitle">問題集1</span></h1>
       <p id="qcount">読み込み中…</p>
     </div>
 
@@ -1751,7 +1847,7 @@ body.ng-shake .app,body.ng-shake main,body.ng-shake #quiz{animation:ngShake .16s
 
     <div class="setting">
       <label><input type="checkbox" id="ngFxToggle" checked> まちがえた時の演出</label>
-      <div class="note">まちがえると、上から手が落ちてくる演出（0.5秒）が出ます。</div>
+      <div class="note">赤黒モードのとき、まちがえると上から手が落ちてくる演出（0.5秒）が出ます。</div>
     </div>
 
     <div class="setting">
@@ -1767,6 +1863,7 @@ body.ng-shake .app,body.ng-shake main,body.ng-shake #quiz{animation:ngShake .16s
       <button class="ghost-btn" id="clearResumeBtn">中断データを消す</button>
     </div>
     </div>
+    <button type="button" id="darkModeBtn" class="dark-mode-btn">赤黒モードにする</button>
   </section>
 
   <!-- STUDY PLAN -->
@@ -7801,56 +7898,13 @@ initXmasThemeRuntime();
 </script>
 <script>(()=>{let n=0;const t=setInterval(()=>{n++;if(window.cbtAppReady&&typeof switchBook==='function'){clearInterval(t);try{if(activeBook!=='school1')switchBook('school1');}catch(e){}}if(n>100)clearInterval(t);},100);})();</script>
 <div id="ngFx" aria-hidden="true"><div class="ng-dark"></div>
-<svg class="ng-hand" viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<radialGradient id="hs" cx="45%" cy="35%" r="70%"><stop offset="0" stop-color="#ffd3c4"/><stop offset=".55" stop-color="#eaa08f"/><stop offset="1" stop-color="#b2675c"/></radialGradient>
-<radialGradient id="hf" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="#ffc9b8"/><stop offset=".6" stop-color="#e2917f"/><stop offset="1" stop-color="#a65a50"/></radialGradient>
-<radialGradient id="bz" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5b2a4a" stop-opacity=".75"/><stop offset="1" stop-color="#5b2a4a" stop-opacity="0"/></radialGradient>
-<radialGradient id="nl" cx="45%" cy="35%" r="65%"><stop offset="0" stop-color="#6a1020"/><stop offset="1" stop-color="#22030a"/></radialGradient>
-<linearGradient id="wr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a0d"/><stop offset="1" stop-color="#b8706a"/></linearGradient>
-</defs>
-<g stroke="#3a1518" stroke-width="4" stroke-linejoin="round">
-<!-- wrist -->
-<path d="M150 0 L270 0 L280 70 L140 70 Z" fill="url(#wr)"/>
-<!-- palm/back of hand -->
-<path d="M120 60 Q200 30 290 62 Q340 100 334 170 Q326 230 280 250 L130 252 Q80 230 78 170 Q76 100 120 60 Z" fill="url(#hs)"/>
-<!-- thumb -->
-<path d="M96 120 Q48 140 36 200 Q30 250 56 268 Q82 280 94 250 Q100 220 118 196 Z" fill="url(#hf)"/>
-<!-- pinky -->
-<path d="M292 170 Q330 190 336 236 Q340 270 318 282 Q296 290 284 262 Q276 236 262 214 Z" fill="url(#hf)"/>
-<!-- ring -->
-<path d="M234 196 Q276 206 284 262 Q290 312 262 328 Q232 340 220 304 Q212 270 206 236 Z" fill="url(#hf)"/>
-<!-- index -->
-<path d="M110 186 Q146 190 156 246 Q164 296 140 316 Q112 332 98 296 Q90 262 86 226 Z" fill="url(#hf)"/>
-<!-- middle (front, biggest) -->
-<path d="M160 200 Q210 196 222 262 Q232 326 200 350 Q166 370 150 326 Q142 290 140 246 Z" fill="url(#hf)"/>
-</g>
-<!-- bruises at fingertips & knuckles -->
-<g fill="url(#bz)">
-<ellipse cx="186" cy="232" rx="30" ry="20"/><ellipse cx="126" cy="222" rx="24" ry="16"/><ellipse cx="250" cy="228" rx="24" ry="16"/><ellipse cx="302" cy="200" rx="18" ry="13"/>
-<ellipse cx="60" cy="236" rx="18" ry="22"/><ellipse cx="190" cy="312" rx="22" ry="16"/><ellipse cx="260" cy="296" rx="18" ry="14"/>
-</g>
-<!-- knuckle creases -->
-<g fill="none" stroke="#8a4a46" stroke-width="3" stroke-linecap="round" opacity=".8">
-<path d="M164 270 Q186 278 210 268"/><path d="M104 254 Q124 262 146 254"/><path d="M220 262 Q242 270 266 260"/><path d="M274 232 Q290 240 310 234"/>
-<path d="M150 110 Q170 150 166 196"/><path d="M200 100 Q206 150 196 198"/><path d="M250 106 Q246 150 244 196"/>
-</g>
-<!-- nails (fingertips curled toward viewer) -->
-<g stroke="#1a0206" stroke-width="3" fill="url(#nl)">
-<path d="M166 318 Q186 306 208 318 Q212 338 188 348 Q164 340 166 318 Z"/>
-<path d="M106 286 Q124 276 144 288 Q146 306 126 312 Q106 306 106 286 Z"/>
-<path d="M228 294 Q248 284 268 296 Q270 314 250 320 Q228 314 228 294 Z"/>
-<path d="M290 256 Q306 248 322 258 Q322 274 306 278 Q290 272 290 256 Z"/>
-<path d="M40 232 Q54 222 68 232 Q70 254 54 258 Q40 250 40 232 Z"/>
-</g>
-<g fill="#ffffff" opacity=".35"><ellipse cx="182" cy="320" rx="8" ry="3"/><ellipse cx="120" cy="288" rx="6" ry="2.5"/><ellipse cx="244" cy="298" rx="6" ry="2.5"/></g>
-</svg>
+<img class="ng-hand" src="ng-hand.png" alt="">
 <div class="ng-flash"></div>
 <svg class="ng-crack" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><g stroke="#ff2a3a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M200 150 L140 90 L110 96 L60 40"/><path d="M200 150 L260 80 L300 70 L350 20"/><path d="M200 150 L120 190 L60 230"/><path d="M200 150 L280 200 L330 260"/><path d="M200 150 L205 60"/><path d="M200 150 L190 260"/><path d="M140 90 L150 50"/><path d="M280 200 L330 190"/></g></svg>
 </div>
 <script>
 // PASTtoGO：まちがえた時の演出。設定でオフにできる（この端末に保存）
-window.pastNgFx=()=>{try{if(localStorage.getItem('pastNgFxOff')==='1')return;}catch(e){}
+window.pastNgFx=()=>{if(!document.documentElement.classList.contains('gore'))return;try{if(localStorage.getItem('pastNgFxOff')==='1')return;}catch(e){}
   if(matchMedia('(prefers-reduced-motion: reduce)').matches||document.hidden)return;
   const fx=document.getElementById('ngFx');if(!fx)return;
   fx.classList.remove('on');void fx.offsetWidth;fx.classList.add('on');
@@ -7859,6 +7913,18 @@ window.pastNgFx=()=>{try{if(localStorage.getItem('pastNgFxOff')==='1')return;}ca
 document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('ngFxToggle');if(!c)return;
   try{c.checked=localStorage.getItem('pastNgFxOff')!=='1';}catch(e){}
   c.addEventListener('change',()=>{try{localStorage.setItem('pastNgFxOff',c.checked?'0':'1');}catch(e){} if(c.checked)window.pastNgFx();});});
+</script>
+<script>
+// 赤黒モードの切り替え（この端末に保存）。オンにすると、まちがえた時の手の演出もオンにする
+(()=>{const btn=document.getElementById('darkModeBtn');if(!btn)return;
+  const label=()=>{btn.textContent=document.documentElement.classList.contains('gore')?'白と青のモードに戻す':'赤黒モードにする';};
+  label();
+  btn.addEventListener('click',()=>{const on=!document.documentElement.classList.contains('gore');
+    document.documentElement.classList.toggle('gore',on);
+    try{localStorage.setItem('pastDarkMode',on?'1':'0');if(on)localStorage.setItem('pastNgFxOff','0');}catch(e){}
+    const c=document.getElementById('ngFxToggle');if(c&&on)c.checked=true;
+    label();window.scrollTo({top:0,behavior:'smooth'});});
+})();
 </script>
 </body>
 </html>
