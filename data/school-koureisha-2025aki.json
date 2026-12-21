@@ -1,0 +1,2042 @@
+[
+ {
+  "uid": "KOUREI25-001",
+  "display_no": "001",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "SOAP記載法で正しいのはどれか。3つ選べ。",
+  "choices": {
+   "A": "P(Plan)は計画である。",
+   "B": "O(Objective)は主観である。",
+   "C": "A(Assessment)は治療内容である。",
+   "D": "S(Subjective)は患者の訴えである。",
+   "E": "POS(Problem Oriented System)である。"
+  },
+  "answer": "ADE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, D, E",
+    "text": "SOAP は POS (問題指向型システム) の記録法。S＝主観的情報 (患者の訴え)、O＝客観的情報 (所見・検査)、A＝評価、P＝計画。bは「客観」、cは「評価」が正しい。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・D・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x26.jpg",
+    "caption": "講義 ①高齢患者の臨床評価と診療方針の決定1 p.3"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x27.jpg",
+    "caption": "講義 ①高齢患者の臨床評価と診療方針の決定1 p.3"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-002",
+  "display_no": "002",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "バーセル指数 (Bl: Barthel Index) で行う評価はどれか。3つ選べ。",
+  "choices": {
+   "A": "食事",
+   "B": "入浴",
+   "C": "会話",
+   "D": "回避行動",
+   "E": "トイレ動作"
+  },
+  "answer": "ABE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, B, E",
+    "text": "バーセル指数は「できるADL」を評価する。食事・移乗・整容・トイレ動作・入浴・歩行・階段昇降・更衣・排便 * 排尿の10項目。会話 * 回避行動は含まれない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・B・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x28.jpg",
+    "caption": "講義 ①高齢患者の臨床評価と診療方針の決定1 p.5"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x29.jpg",
+    "caption": "講義 〇高齢患者の臨床評価と診療方針の決定1 p.5"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-003",
+  "display_no": "003",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "手段的日常生活動作(IADL: Instrumental Activities of Daily Living)に含まれるのはどれか。3つ選べ。",
+  "choices": {
+   "A": "会話",
+   "B": "洗滝",
+   "C": "調理",
+   "D": "買い物",
+   "E": "階段昇降"
+  },
+  "answer": "BCD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C, D",
+    "text": "IADL (Lawton & Brody) は電話・買い物・食事の準備 (調理) ・家事・洗濯・移動 (乗り物)・服薬管理・金銭管理。会話・階段昇降は含まれない (階段昇降はバーセル指数の項目)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C・D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x35.jpg",
+    "caption": "講義 ①高齢患者の臨床評価と診療方針の決定1 p.7"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-004",
+  "display_no": "004",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "BDR指標の評価項目はどれか。3つ選べ。",
+  "choices": {
+   "A": "うがい",
+   "B": "歯磨き",
+   "C": "義歯洗浄",
+   "D": "舌の挙上",
+   "E": "義歯着脱"
+  },
+  "answer": "ABE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, B, E",
+    "text": "BDR指標 (寝たきり者の口腔清掃の自立度判定基準) は B＝Brushing (歯磨き)、D＝Denture wearing (義歯着脱)、R＝mouth Rinsing (うがい) の3項目。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "添付のスライドには BDR 指標の記載が見つからなかった。解答は一般的な定義と模範回答による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・B・E 一致"
+   }
+  ],
+  "explanation_images": []
+ },
+ {
+  "uid": "KOUREI25-005",
+  "display_no": "005",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "SGA(Subjective Global Assessment)の評価項目にあるのはどれか。3つ選べ。",
+  "choices": {
+   "A": "体重変化",
+   "B": "歩行速度",
+   "C": "認知機能",
+   "D": "消化器症状",
+   "E": "食物摂取の変化"
+  },
+  "answer": "ADE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, D, E",
+    "text": "SGA の病歴項目は、体重の変化・食物摂取量の変化・消化器症状・身体機能 (ADL) ・基礎疾患とストレス。歩行速度・認知機能は項目にない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・D・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x39.jpg",
+    "caption": "講義 4高齢者に多い全身疾患と歯科治療時の注意 p.44"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x40.jpg",
+    "caption": "講義 高齢者の栄養管理 p.11"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-006",
+  "display_no": "006",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "栄養評価で正しいのはどれか。3つ選べ。。",
+  "choices": {
+   "A": "BMIは身体計測指標である。",
+   "B": "体重変動は栄養指標となる。",
+   "C": "SGAは主観的包括的アセスメントである。",
+   "D": "血清アルブミンの半減期は2〜3日である。",
+   "E": "血清アルブミンの低栄養基準値は3.5mg/dLである。"
+  },
+  "answer": "ABC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, B, C",
+    "text": "BMI は身体計測指標として最もよく用いられ、体重の変動は有効な栄養指標。 SGA は主観的包括的アセスメント。血清アルブミンの半減期は17〜23日 (2〜3日はトランスサイレチン)、低栄養基準は 3.5 g/dL 未満 (mg/dL ではない)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・B・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x41.jpg",
+    "caption": "講義 ①高齢患者の臨床評価と診療方針の決定1 p.13"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x42.jpg",
+    "caption": "講義 ①高齢患者の臨床評価と診療方針の決定1 p.13"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x43.jpg",
+    "caption": "講義 ①高齢患者の臨床評価と診療方針の決定1 p.14"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-007",
+  "display_no": "007",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "高齢者で低下するのはどれか。2つ選べ。",
+  "choices": {
+   "A": "骨密度",
+   "B": "空腹時血糖",
+   "C": "収縮期血圧",
+   "D": "血清アルブミン値",
+   "E": "血清クレアチニン値"
+  },
+  "answer": "AD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, D",
+    "text": "加齢で骨密度は低下し、血清アルブミン (栄養指標) は低値になる。クレアチニン・空腹時血糖は高値になり、動脈硬化で収縮期血圧は上昇する。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x48.jpg",
+    "caption": "講義 4高齢者に多い全身疾患と歯科治療時の注意 p.6"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x49.jpg",
+    "caption": "講義 4高齢者に多い全身疾患と歯科治療時の注意 p.54"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-008",
+  "display_no": "008",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "高齢者で介護が必要となる原因で最も多いのはどれか。1つ選べ。",
+  "choices": {
+   "A": "心不全",
+   "B": "脳梗塞",
+   "C": "糖尿病",
+   "D": "認知症",
+   "E": "骨粗鬆症"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "平成30年から介護が必要となる原因のトップは、脳血管疾患から認知症に変わった。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x50.jpg",
+    "caption": "講義 4高齢者に多い全身疾患と歯科治療時の注意 p.10"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-009",
+  "display_no": "009",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "認知症の中核症状はどれか。2つ選べ。",
+  "choices": {
+   "A": "失禁",
+   "B": "失認",
+   "C": "暴言",
+   "D": "簡答",
+   "E": "記憶障害"
+  },
+  "answer": "BE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, E",
+    "text": "中核症状＝記憶障害・見当識障害・失行・失語・失認・遂行機能障害。徘徊・妄想・暴言・失禁などは BPSD (行動・心理症状)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x54.jpg",
+    "caption": "講義 4高齢者に多い全身疾患と歯科治療時の注意 p.30"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-010",
+  "display_no": "010",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "発語明瞭度検査で正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "「サ」行を用いる。",
+   "B": "5段階評価を行う。",
+   "C": "視覚的に評価する。",
+   "D": "日本語10音節の検査語表を用いる。",
+   "E": "複数の言語聴覚士が聴取して評価する。"
+  },
+  "answer": "AE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, E",
+    "text": "補綴の発音明瞭度試験では「サ」行を用いる。日本語100音節の検査語表を読ませ、複数 (5〜10名) の言語聴覚士が聴取して評価する。視覚ではなく聴覚的に評価し、10音節ではなく100音節。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "b「5段階評価」は、スライドでは発話明瞭度検査 (自由会話などの聴覚的評価) の方法として載っているため紛らわしい。模範回答どおり A・E とし"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x58.jpg",
+    "caption": "講義 ②高齢患者の臨床評価と診療方針の決定2 p.8"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x59.jpg",
+    "caption": "講義 ②高齢患者の臨床評価と診療方針の決定2 p.7"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-011",
+  "display_no": "011",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "オーラルディアドコキネシスで正しいのはどれか。3つ選べ。",
+  "choices": {
+   "A": "「カ」は歯茎音である。",
+   "B": "「パ」は両唇音である。",
+   "C": "「タ」は軟口蓋音である。",
+   "D": "加齢に伴い値が小さくなる。",
+   "E": "6回/秒以上を健常値とする。"
+  },
+  "answer": "BDE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, D, E",
+    "text": "「パ」＝両唇音 (口唇)、「タ」＝歯茎音 (舌の前方)、「カ」＝軟口蓋音 (舌の後方)。基準は各音 6回/秒以上で、加齢とともに回数が減る。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・D・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x63.jpg",
+    "caption": "講義 ②高齢患者の臨床評価と診療方針の決定2 p.9"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x64.jpg",
+    "caption": "講義 ②高齢患者の臨床評価と診療方針の決定2 p.9"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x65.jpg",
+    "caption": "講義 ②高齢患者の臨床評価と診療方針の決定2 p.9"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x66.jpg",
+    "caption": "講義 ②高齢患者の臨床評価と診療方針の決定2 p.10"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-012",
+  "display_no": "012",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ・模範回答と食い違い",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "味覚障害の原因となるのはどれか。3つ選べ。",
+  "choices": {
+   "A": "多剤服用",
+   "B": "嚥下障害",
+   "C": "口腔乾燥",
+   "D": "亜鉛摂取量の増加",
+   "E": "亜鉛排泄量の増加"
+  },
+  "answer": "ACE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C, E",
+    "text": "味覚障害の原因は、加齢による感覚低下よりも、亜鉛摂取量の不足・多剤服用・唾液分泌量の低下 (口腔乾燥) ・全身疾患による亜鉛排泄量の増加が多い。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は A・B・C だが、スライドには「亜鉛排泄量の増加」(e) が原因として明記され、「嚥下障害」(b) は載っていない。スライドに合わせて A・C・E とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・B・C 食い違いあり"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x70.jpg",
+    "caption": "講義 ②高齢患者の臨床評価と診療方針の決定2 p.11"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-013",
+  "display_no": "013",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "Tooth Wearで正しいのはどれか。3つ選べ。",
+  "choices": {
+   "A": "知覚過敏の原因となる。",
+   "B": "attritionは酸によって生ずる。",
+   "C": "abrasionは歯ブラシによって生ずる。",
+   "D": "erosionは歯と歯の接触により生ずる。",
+   "E": "abfractionは歯頸部にかかる応力により生ずる。"
+  },
+  "answer": "ACE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C, E",
+    "text": "Tooth Wear で象牙質が露出すると知覚過敏が生じる。咬耗 (attrition) ＝歯と歯の接触、摩耗 (abrasion) ＝歯とそれ以外の物質 (歯ブラシなど)、酸蝕 (erosion) ＝酸性物質、楔状欠損 (abfraction) ＝歯頸部にかかる応力。b・d は説明が入れ替わっている。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x74.jpg",
+    "caption": "講義 ③高齢者歯科の臨床1 p.3"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-014",
+  "display_no": "014",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "高齢者に対する義歯治療で正しいのはどれか。3つ選べ。",
+  "choices": {
+   "A": "強固な維持力",
+   "B": "着脱しやすい設計",
+   "C": "修理が容易な設計",
+   "D": "不潔域の少ない設計",
+   "E": "審美性を最優先とした設計"
+  },
+  "answer": "BCD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C, D",
+    "text": "高齢者の義歯は、着脱しやすい設計、不潔域の少ないシンプルな設計、増歯など修理が容易な設計にする。支台装置に強すぎる維持力は与えない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x75.jpg",
+    "caption": "講義 ③高齢者歯科の臨床1 p.6"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x76.jpg",
+    "caption": "講義 ③高齢者歯科の臨床1 p.6"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-015",
+  "display_no": "015",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "白板症で正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "男性に多い。",
+   "B": "前癌病変である。",
+   "C": "細菌感染が原因である。",
+   "D": "アシクロビルを投与する。",
+   "E": "神経支配領域に一致して水疱が生じる。"
+  },
+  "answer": "AB",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, B",
+    "text": "白板症は前癌病変で男性に多い。原因は喫煙・不適合補綴物などの刺激。アシクロビル投与・神経支配領域に一致する水疱は帯状疱疹。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x80.jpg",
+    "caption": "講義 ③高齢者歯科の臨床1 p.16"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-016",
+  "display_no": "016",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "毛舌(黒毛舌)の原因となるのはどれか。3つ選べ。",
+  "choices": {
+   "A": "脳梗塞",
+   "B": "カンジダ菌",
+   "C": "菌交代現象",
+   "D": "口腔乾燥症",
+   "E": "アルツハイマー病"
+  },
+  "answer": "BCD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C, D",
+    "text": "毛舌 (黒毛舌) は、カンジダ菌などの産生色素や、抗菌薬・副腎皮質ホルモン薬による菌交代現象、唾液分泌の低下 (口腔乾燥) などで生じる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x84.jpg",
+    "caption": "講義 ③高齢者歯科の臨床1 p.17"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-017",
+  "display_no": "017",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "ARONJについて正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "慢性骨髄炎である。",
+   "B": "開口障害により生ずる。",
+   "C": "フレイル患者に多発する。",
+   "D": "滲出性口腔粘膜炎である。",
+   "E": "ビスホスホネート投与患者に生ずる。"
+  },
+  "answer": "AE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, E",
+    "text": "ARONJ はビスホスホネートなどの骨吸収抑制薬を投与されている患者に生じ、病理組織学的には骨壊死を伴った慢性骨髄炎である。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x85.jpg",
+    "caption": "講義 ③高齢者歯科の臨床1 p.20"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x86.jpg",
+    "caption": "講義 ③高齢者歯科の臨床1 p.21"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-018",
+  "display_no": "018",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "認知症の中核症状はどれか。3つ選べ。",
+  "choices": {
+   "A": "簡答",
+   "B": "構音障害",
+   "C": "記憶障害",
+   "D": "見当識障害",
+   "E": "実行機能障害"
+  },
+  "answer": "CDE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, D, E",
+    "text": "中核症状＝記憶障害・見当識障害・失行・失語・失認・遂行 (実行) 機能障害。徘徊は BPSD、構音障害は中核症状ではない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x54.jpg",
+    "caption": "講義 4高齢者に多い全身疾患と歯科治療時の注意 p.30"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-019",
+  "display_no": "019",
+  "section": "高齢者・在宅歯科治療",
+  "category": "4つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "口腔咽頭吸引が必要な場面はどれか。すべて選べ。。",
+  "choices": {
+   "A": "ムセがおこった。",
+   "B": "口腔機能管理中。",
+   "C": "呼吸音が変化した。",
+   "D": "バブリング音を聴取した。",
+   "E": "動脈血酸素飽和度が低下した。"
+  },
+  "answer": "ACDE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C, D, E",
+    "text": "口腔咽頭吸引が必要な場面 : 洗浄水が咽頭に落下した、動脈血酸素飽和度が低下した、呼吸音が変化した、バブリング音を聴取した、血圧変動、顔色・表情の変化、ムセがおこった。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x94.jpg",
+    "caption": "講義 ④高齢者歯科の臨床2 p.18"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-020",
+  "display_no": "020",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "DNR(Do Not Resuscitate)に該当するのはどれか。2つ選べ。",
+  "choices": {
+   "A": "点滴を行わない。",
+   "B": "栄養補給を行わない。",
+   "C": "人工透析を行わない。",
+   "D": "心肺蘇生を行わない。",
+   "E": "人工呼吸を行わない。"
+  },
+  "answer": "DE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D, E",
+    "text": "DNR は「心停止しても心肺蘇生を行わない」という指示。心肺蘇生には人工呼吸が含まれるため d・e。点滴・栄養補給・人工透析は延命処置だが DNR の対象ではない。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "e「人工呼吸」は、心肺蘇生に人工呼吸が含まれることから判断した (スライドに直接の記載はない)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x95.jpg",
+    "caption": "講義 ⑧介護技術・緩和ケア p.13"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-021",
+  "display_no": "021",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "パルスオキシメータで検出されるものはどれか。2つ選べ。",
+  "choices": {
+   "A": "体温",
+   "B": "呼吸数",
+   "C": "脈拍数",
+   "D": "意識レベル",
+   "E": "動脈血酸素飽和度(SpO₂)"
+  },
+  "answer": "CE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, E",
+    "text": "パルスオキシメータは経皮的動脈血酸素飽和度 (SpO₂) と脈拍数を測定する。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x99.jpg",
+    "caption": "講義 ⑦高齢者の歯科治療時の管理 p.5"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x100.jpg",
+    "caption": "講義 ⑦高齢者の歯科治療時の管理 p.7"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-022",
+  "display_no": "022",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "両側性に生ずる麻痺はどれか。3つ選べ。",
+  "choices": {
+   "A": "両麻痺",
+   "B": "片麻痺",
+   "C": "対麻痺",
+   "D": "単麻痺",
+   "E": "四肢麻痺"
+  },
+  "answer": "ACE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C, E",
+    "text": "両側性の麻痺＝対麻痺 (左右の下肢)・両麻痺 (上下肢、上肢は軽い) ・四肢麻痺。片麻痺は同側の上下肢、単麻痺は上下肢の一肢のみ。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x104.jpg",
+    "caption": "講義 ⑧介護技術・緩和ケア p.1"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-023",
+  "display_no": "023",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "摂食嚥下の5期モデルで食物の認知が行われるのはどれか。1つ選べ。",
+  "choices": {
+   "A": "先行",
+   "B": "準備期",
+   "C": "口腔期",
+   "D": "咽頭期",
+   "E": "食道期"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "先行期(認知期) は、食物を食品として認知し口に運ぶ段階。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x105.jpg",
+    "caption": "講義 ⑪摂食喉下リハビリテーション1 p.7"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-024",
+  "display_no": "024",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "摂食嚥下のプロセスモデルで正しいのはどれか。3つ選べ。",
+  "choices": {
+   "A": "命令嚥下と呼ばれる。",
+   "B": "液体嚥下と呼ばれる。",
+   "C": "咀嚼嚥下と呼ばれる。",
+   "D": "第1期移送では食物を臼歯部へ運ぶ。",
+   "E": "第Ⅱ期移送では咀嚼中に食品の一部を咽頭に送る。"
+  },
+  "answer": "CDE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, D, E",
+    "text": "プロセスモデルは固形食品の嚥下のモデル (命令嚥下・液体嚥下は5期モデル)。第Ⅰ期移送で食物を臼歯部へ運び、咀嚼中に一部の食塊を咽頭へ送り込む (第Ⅱ期移送)。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "D 「臼歯部へ運ぶ」はスライドに文言がなく、プロセスモデルの一般的な説明による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x109.jpg",
+    "caption": "講義 ⑪摂食足下リハビリテーション1 p.7"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x110.jpg",
+    "caption": "講義 ⑪摂食喉下リハビリテーション1 p.9"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-025",
+  "display_no": "025",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "嚥下について正しいのはどれか。3つ選べ。",
+  "choices": {
+   "A": "鼻咽腔閉鎖が起こる。",
+   "B": "上咽頭で食塊形成が行われる。",
+   "C": "嚥下反射時には呼吸が停止する。",
+   "D": "喉頭挙上により食道入口部は閉鎖する。",
+   "E": "嚥下後呼吸の90%が呼気から開始される。"
+  },
+  "answer": "ACE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C, E",
+    "text": "嚥下時は鼻咽腔閉鎖が起こり、嚥下反射の間は呼吸が止まる (0.3〜1秒)。嚥下後呼吸の90%は呼気から始まる。食塊形成は口腔で行われ、喉頭挙上により食道入口部は開大する。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "なし（問13〜25は模範回答なし）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x111.jpg",
+    "caption": "講義 ⑪摂食中下リハビリテーション1 p.10"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x112.jpg",
+    "caption": "講義 ⑪摂食暴下リハビリテーション1 p.10"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-026",
+  "display_no": "026",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ・模範回答と食い違い",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "誤嚥しやすい姿勢はどれか。1つ選べ。",
+  "choices": {
+   "A": "座位",
+   "B": "仰臥位",
+   "C": "頭部屈曲位",
+   "D": "頸部屈曲位",
+   "E": "頸部回旋姿勢"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "座位は食事の基本姿勢で、頭部屈曲位・頸部屈曲位は誤嚥しにくい姿勢、頸部回旋は通過障害がある側を避ける代償姿勢。残る仰臥位が誤嚥しやすい（頸部が伸展すると喉頭挙上が制限される）。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は A (座位) だが、スライドでは座位は望ましい姿勢として扱われている。「誤嚥しやすい姿勢」と直接書いたスライドはなく、消去法で B とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A 食い違いあり"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x116.jpg",
+    "caption": "講義 ⑪摂食忠下リハビリテーション1 p.11"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x117.jpg",
+    "caption": "講義 ⑫摂食喉下リハビリテーション2 p.23"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-027",
+  "display_no": "027",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "摂食嚥下の5期モデルで正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "準備期→先行期→咽頭期→口腔期→食道期",
+   "B": "準備期→先行期→咽頭期→食道期→口腔期",
+   "C": "先行期→口腔期→準備期→咽頭期→食道期",
+   "D": "先行期→口腔期→咽頭期→準備期→食道期",
+   "E": "先行期→準備期→口腔期→咽頭期→食道期"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "5期モデルは 先行期 → 準備期 → 口腔期 → 咽頭期 → 食道期。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x121.jpg",
+    "caption": "講義 ⑪摂食距下リハビリテーション1 p.7"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-028",
+  "display_no": "028",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "摂食嚥下障害を疑う症状はどれか。3つ選べ。",
+  "choices": {
+   "A": "食後の嗄声。",
+   "B": "認知機能の低下。",
+   "C": "咀嚼時間の延長。",
+   "D": "食事中のむせ込み。",
+   "E": "食事時間の短縮。"
+  },
+  "answer": "ACD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C, D",
+    "text": "摂食嚥下障害を疑う症状 : 食後の声・咀嚼時間の延長・食事中のむせ込み・食事時間の延長など。食事時間は短縮ではなく延長する。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C・D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x122.jpg",
+    "caption": "講義 ⑪摂食忠下リハビリテーション1 p.17"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-029",
+  "display_no": "029",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "令和4年において日本人の死因の第1位となった原因はどれか。1つ選べ。",
+  "choices": {
+   "A": "肺炎",
+   "B": "老豪",
+   "C": "心疾患",
+   "D": "悪性新生物",
+   "E": "脳血管疾患"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "令和4年 (2022年) の死因の第1位は悪性新生物 (24.6%)。老衰は第3位。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x126.jpg",
+    "caption": "講義 ⑪摂食忠下リハビリテーション1 p.15"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-030",
+  "display_no": "030",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "摂食・嚥下障害のスクリーニングテストはどれか。3つ選べ。",
+  "choices": {
+   "A": "VF",
+   "B": "VE",
+   "C": "MWST",
+   "D": "RSST",
+   "E": "EAT-10"
+  },
+  "answer": "CDE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, D, E",
+    "text": "スクリーニングテスト：質問票（EAT-10）・RSST・MWST・フードテスト・咳テスト・頸部聴診など。VF・VE は精密検査。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C・D・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x131.jpg",
+    "caption": "講義 ⑪摂食距下リハビリテーション1 p.17"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x132.jpg",
+    "caption": "講義 ⑪摂食喉下リハビリテーション1 p.17"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x133.jpg",
+    "caption": "講義 ⑫摂食忠下リハビリテーション2 p.35"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-031",
+  "display_no": "031",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "マラスムス型の低栄養について正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "小児に多い。",
+   "B": "体重減少はあまりない。",
+   "C": "エネルギーの欠乏が強い。",
+   "D": "低アルブミン血症が生じる。",
+   "E": "タンパク質の欠乏が起こる。"
+  },
+  "answer": "CE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, E",
+    "text": "マラスムス型は慢性的なタンパク質とエネルギーの欠乏で、特にエネルギーの欠乏が強い。体重は減るが血清アルブミンは大きく低下しない。小児に多く、体重減少が少なく低アルブミン血症を呈するのはクワシオルコル型。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x137.jpg",
+    "caption": "講義 ⑭高齢者の栄養管理 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-032",
+  "display_no": "032",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "日本摂食嚥下リハビリテーション学会の摂食嚥下調整食分類2021で「2一2」に相当するのはどれか。1つ選べ。",
+  "choices": {
+   "A": "食品の認知ができる。",
+   "B": "押しつぶす力、すり潰す力がある。",
+   "C": "食塊形成に関する能力がある。",
+   "D": "捕食後、送り込む力がある。",
+   "E": "嚥下能力のみ残存している。"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "学会分類2021 のピラミッドで「2-2」は「食塊形成に関する能力がある人」。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x138.jpg",
+    "caption": "講義 ⑭高齢者の栄養管理 p.5"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-033",
+  "display_no": "033",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "歯科訪問診療の意義について適切なものはどれか。3つ選べ。",
+  "choices": {
+   "A": "患者の生活支援を達成する。",
+   "B": "長期的な医療計画をもとに実施する。",
+   "C": "依頼に応じて緊急対応にて実施する。",
+   "D": "外来診療を患者宅や施設等で実施する。",
+   "E": "患者の生活全体を把握し患者および家族を理解する。"
+  },
+  "answer": "ABE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, B, E",
+    "text": "歯科訪問診療の意義 : 長期的な医療計画をもとに実施する、生活の場で行う診療で患者の生活支援を達成する、患者の生活全体を把握し患者および家族を理解する。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・B・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x142.jpg",
+    "caption": "講義 ⑨在宅歯科治療・歯科訪問診療1 p.4"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-034",
+  "display_no": "034",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "介護保険の第1号被保険者はどれか。1つ選べ。",
+  "choices": {
+   "A": "40歳以上",
+   "B": "40歳て64歳",
+   "C": "65歳以上",
+   "D": "65歳て74歳",
+   "E": "75歳以上"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "第1号被保険者は65歳以上、第2号被保険者は40〜64歳で医療保険に加入している人。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x146.jpg",
+    "caption": "講義 ⑨在宅歯科治療・歯科訪問診療1 p.34"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-035",
+  "display_no": "035",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ・模範回答と食い違い",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "超高齢社会に求められる歯科医療の需要はどれか。2つ選べ。",
+  "choices": {
+   "A": "充墳",
+   "B": "歯冠修復",
+   "C": "治療中心型",
+   "D": "治療・管理・連携型",
+   "E": "口腔機能の維持・回復"
+  },
+  "answer": "DE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D, E",
+    "text": "スライドでは、治療中心型 (充填・歯冠修復・義歯) は減少し、治療・管理・連携型と口腔機能の維持・回復の需要が増える図になっている。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答はc・D だが、スライドでは「治療中心型」は下向き矢印 (需要減少) で、「口腔機能の維持・回復」が上の段に示されている。スライドに合わせて D・E とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C・D 食い違いあり"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x147.jpg",
+    "caption": "講義 ⑨在宅歯科治療・歯科訪問診療1 p.40"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-036",
+  "display_no": "036",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "訪問歯科診療で使用されるポータブル機器はどれか。2つ選べ。",
+  "choices": {
+   "A": "MRI装置",
+   "B": "全身麻酔装置",
+   "C": "心電図モニター",
+   "D": "ポータブルユニット",
+   "E": "携帯型エックス線撮影装置"
+  },
+  "answer": "DE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D, E",
+    "text": "訪問歯科診療で用いるポータブル機器 : ポータブルユニット (切削・超音波スケーラー・吸引) とポータブルレントゲン (携帯型エックス線撮影装置)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x151.jpg",
+    "caption": "講義 Print.pdf(歯科訪問診療2) p.8"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x152.jpg",
+    "caption": "講義 Print.pdf(歯科訪問診療2) p.8"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-037",
+  "display_no": "037",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "在宅での口腔ケア支援においてケアマネジャーと連携する目的はどれか。1つ選べ。",
+  "choices": {
+   "A": "処方箋発行",
+   "B": "医療費の徴収",
+   "C": "医療保険の審査",
+   "D": "病院での入院治療指示",
+   "E": "介護保険サービス利用調整"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "介護支援専門員 (ケアマネジャー) は、介護保険サービスやその他の社会資源のケアマネジメントを行う。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x153.jpg",
+    "caption": "講義 ⑨在宅歯科治療・歯科訪問診療1 p.62"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-038",
+  "display_no": "038",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "68歳の女性。言葉がもつれるという主訴で来院した。 3年前に脳梗塞に罹患したが寛解したという。初診で声を聴いたところ開鼻声があったため、「あー」発声時を鼻息鏡で評価すると鏡が曇った。考えられる障害はどれか。1つ選べ。",
+  "choices": {
+   "A": "舌の感覚障害",
+   "B": "喉頭調節の障害",
+   "C": "閉塞性呼吸障害",
+   "D": "左側上肢の運動障害",
+   "E": "鼻咽腔閉鎖機能障害"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "開鼻声があり、「あー」発声時に鼻息鏡が曇る (鼻漏出) → 鼻咽腔閉鎖機能障害。講義で同じ問題 (問1) が出ている。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": []
+ },
+ {
+  "uid": "KOUREI25-039",
+  "display_no": "039",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ・判断保留",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "アクシデントにあたる事例はどれか。2つ選べ。",
+  "choices": {
+   "A": "治療中に探針で自分の指を傷つけた。",
+   "B": "治療中に患者が異なることに気づいた。",
+   "C": "治療中にデンタルミラーを床に落とした。",
+   "D": "歯科ユニットを誤操作したために自動停止した。",
+   "E": "レジン充填の手順を忘れたのでマニュアルを確認した。"
+  },
+  "answer": "BC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C",
+    "text": "スライドの定義 : インシデント＝患者に実施される前に発見された、または実施されたが影響が軽微な事象 (レベル0〜3a)。アクシデント＝濃厚な処置・治療を要した事象、永続的な障害、死亡 (レベル3b〜5)。医療事故には医療従事者が被害者の場合も含む。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "回答集では判断保留。アプリでは模範回答の B・C を正解にしている。模範回答は B・C だが、スライドの定義 (患者への影響度レベル) では、どの選択肢がアクシデントにあたるか決めきれない。従事者の負傷 (a) を医療事故とみなすかどうかでも答えが変わるので、授業での解答を確認してほしい。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C（回答集は判断保留）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x162.jpg",
+    "caption": "講義 ⑦高齢者の歯科治療時の管理 p.1"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x163.jpg",
+    "caption": "講義 ⑦高齢者の歯科治療時の管理 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-040",
+  "display_no": "040",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "「ハインリッヒの法則」を示した括弧に入る適切な数値はどれか。1つ選べ。\n1件の重大事故が起こる背後には、（　）件の軽微な事故が起きており、さらに300件のヒヤリハットが起きている。",
+  "choices": {
+   "A": "9",
+   "B": "19",
+   "C": "29",
+   "D": "39",
+   "E": "49"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "ハインリッヒの法則：1件の重大事故の背後に29件の軽微な事故、300件のヒヤリハットがある（1：29：300）。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "添付のスライドにはハインリッヒの法則の記載が見つからなかった。解答は一般的な定義と模範回答による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C 一致"
+   }
+  ],
+  "explanation_images": []
+ },
+ {
+  "uid": "KOUREI25-041",
+  "display_no": "041",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "パルスオキシメータが症状の検出に有効なのはどれか。1つ選べ。",
+  "choices": {
+   "A": "上気道閉塞",
+   "B": "異常絞扼反射",
+   "C": "過換気症候群",
+   "D": "くも膜下出血",
+   "E": "本態性高血圧症"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "パルスオキシメータは SpO₂ (動脈血中のヘモグロビンのうち酸素と結合している割合) と脈拍数を継続的に測る。上気道閉塞では低酸素となり SpO₂ が低下するため検出に有効。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x100.jpg",
+    "caption": "講義 ⑦高齢者の歯科治療時の管理 p.7"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x164.jpg",
+    "caption": "講義 ⑦高齢者の歯科治療時の管理 p.10"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-042",
+  "display_no": "042",
+  "section": "高齢者・在宅歯科治療",
+  "category": "3つ選ぶ・模範回答と食い違い",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "包括的栄養評価に用いるのはどれか。3つ選べ。",
+  "choices": {
+   "A": "SGA",
+   "B": "MUST",
+   "C": "MMSE",
+   "D": "HDS-R",
+   "E": "MNA-SF"
+  },
+  "answer": "ABE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, B, E",
+    "text": "包括的栄養評価 (栄養スクリーニング) には SGA・MUST・NRS-2002・MNA-SF・CONUT がある。MMSE・HDS-Rは認知機能の検査。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は A・C・E (MMSE を含む) だが、スライドでは MUST が包括的栄養評価として挙げられ、MMSE は認知機能のスクリーニング検査。スライドに合わせて A・B・E とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C・E 食い違いあり"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x168.jpg",
+    "caption": "講義 ⑲⑭高齢者の栄養写理 p.6"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x169.jpg",
+    "caption": "講義 ⑭高齢者の栄養管理 p.6"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x170.jpg",
+    "caption": "講義 ⑭高齢者の栄養管理 p.11"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-043",
+  "display_no": "043",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "ポリファーマシーの説明で正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "医療者の指示どおりに服薬しない状況。",
+   "B": "6種類以上の薬の服用で副作用が多い。",
+   "C": "多剤併用による有害な事象が生じている状態。",
+   "D": "認知機能の低下により服薬管理が困難な状態。",
+   "E": "処方されている薬の内容を理解していない状況。"
+  },
+  "answer": "BC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C",
+    "text": "6種類以上の薬の服用で副作用が多いことが知られており、多剤併用の中で組み合わせが有害事象につながるものを「ポリファーマシー」と呼ぶ。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x175.jpg",
+    "caption": "講義 ⑤ p.3"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x176.jpg",
+    "caption": "講義 ⑤ p.3"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-044",
+  "display_no": "044",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "「患者が積極的に治療方針の決定に参加し、その決定に従って治療を受けること」を意味するのはどれか。1 つ選べ。",
+  "choices": {
+   "A": "インフォームド・コンセント",
+   "B": "コンプライアンス",
+   "C": "クリニカルパス",
+   "D": "カウンセリング",
+   "E": "アドヒアランス"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "服用アドヒアランス＝患者が積極的に治療方針の決定に参加し、その決定に従って治療を受けること。服薬コンプライアンス＝患者が薬剤規定どおりに服薬すること。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x177.jpg",
+    "caption": "講義 ⑤ p.3"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-045",
+  "display_no": "045",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "静的(器質的)嚥下障害として正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "外傷",
+   "B": "脳梗塞",
+   "C": "口腔がん",
+   "D": "パーキンソン病",
+   "E": "筋萎縮性側索硬化症"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "静的 (器質的) 障害＝嚥下関連器官の腫瘍 (口腔がん)・炎症・外傷・手術後・食道憩室など。脳梗塞・パーキンソン病・ALS は動的 (機能的) 障害。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x181.jpg",
+    "caption": "講義 ⑫摂食喉下リハビリテーション2 p.4"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-046",
+  "display_no": "046",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ・模範回答と食い違い",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "口唇閉鎖ができないために食べこぼしをする患者がいる。この食べこぼしに関係する神経はどれか。2つ選べ。",
+  "choices": {
+   "A": "舌下神経",
+   "B": "舌咽神経",
+   "C": "三叉神経",
+   "D": "顔面神経",
+   "E": "迷走神経"
+  },
+  "answer": "CD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, D",
+    "text": "口唇の知覚神経は三叉神経(上顎・下顎神経)、運動神経は顔面神経。口唇閉鎖ができない食べこぼしにはこの2つが関係する。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は B・C (舌咽神経を含む) だが、スライドでは口唇は「知覚 : 三叉神経、運動 : 顔面神経」とされている。スライドに合わせて C・D とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C 食い違いあり"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x185.jpg",
+    "caption": "講義 ⑫摂食忠下リハビリテーション2 p.29"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-047",
+  "display_no": "047",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "嚥下内視鏡検査(VE)の説明として正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "被曝の問題はない。",
+   "B": "在宅ではできない。",
+   "C": "口腔期が観察できない。",
+   "D": "高齢者にはできない。",
+   "E": "ホワイトアウトは起こらない。"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "VE は内視鏡で咽頭を直接見る検査で、被曝がなく在宅やベッドサイドでも可能。欠点は嚥下の瞬間が見えないこと(ホワイトアウト) と、準備期・口腔期・食道期を観察できないこと。被曝は VF の欠点。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x186.jpg",
+    "caption": "講義 ⑫摂食喉下リハビリテーション2 p.65"
+   },
+   {
+    "src": "assets/school/koureisha-2025aki/x187.jpg",
+    "caption": "講義 ⑥拓食虹下リハビリテーション2 p.61"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-048",
+  "display_no": "048",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "喉頭侵入の説明として正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "舌背に試料または食品が残留する。",
+   "B": "嚥下反射が惹起される前に咽頭に流入する。",
+   "C": "試料または食品が上咽頭、鼻腔に逆流する。",
+   "D": "咳嗽反射は伴わず、声帯を超えて気道に流入する。",
+   "E": "喉頭腔に入るが、声帯を超えず気管には侵入しない。"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "喉頭侵入＝喉頭腔に入るが声帯を超えない。声帯を超えると誤嚥。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/koureisha-2025aki/x191.jpg",
+    "caption": "講義 ⑫摂食忠下リハビリテーション2 p.73"
+   }
+  ]
+ },
+ {
+  "uid": "KOUREI25-049",
+  "display_no": "049",
+  "section": "高齢者・在宅歯科治療",
+  "category": "1つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "摂食嚥下リハビリテーションにおける嚥下代償法の説明として正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "食形態を調整する方法である。",
+   "B": "体位や姿勢を調整する方法である。",
+   "C": "装置を用いて鼻咽腔を閉鎖する方法である。",
+   "D": "食品を使用しない訓練を実施する方法である。",
+   "E": "鼻あるいは口から胃まで挿入されたチューブや胃瘻などで胃や腸に栄養を送る方法である。"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "嚥下代償法は、体位や姿勢の調整などで嚥下機能を補い、誤嚥を減らす方法。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "添付のスライドには嚥下代償法の記載が見つからなかった（嚥下訓練を扱う講義が含まれていない可能性）。解答は模範回答による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": []
+ },
+ {
+  "uid": "KOUREI25-050",
+  "display_no": "050",
+  "section": "高齢者・在宅歯科治療",
+  "category": "2つ選ぶ",
+  "subject": "高齢者・在宅歯科治療",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "喉頭が十分に挙上しない場合に実施する訓練はどれか。2つ選べ。",
+  "choices": {
+   "A": "頸部回旋法",
+   "B": "息こらえ嚥下",
+   "C": "頭部挙上訓練",
+   "D": "アイスマッサージ",
+   "E": "メンデルソン手技"
+  },
+  "answer": "CE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, E",
+    "text": "喉頭挙上が不十分な場合は、舌骨上筋群を鍛える頭部挙上訓練 (シャキア訓練) や、喉頭挙上を保持するメンデルソン手技を行う。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "添付のスライドには嚥下訓練の記載が見つからなかった。解答は一般的な知識と模範回答による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C・E 一致"
+   }
+  ],
+  "explanation_images": []
+ }
+]

@@ -1,0 +1,2083 @@
+[
+ {
+  "uid": "MASUI25-001",
+  "display_no": "001",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ・模範回答と食い違い",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "血管拡張作用を有する局所麻酔薬はどれか。2つ選べ。",
+  "choices": {
+   "A": "コカイン塩酸塩",
+   "B": "リドカイン塩酸塩",
+   "C": "ロピバカイン塩酸塩",
+   "D": "メピバカイン塩酸塩",
+   "E": "プロピトカイン塩酸塩"
+  },
+  "answer": "BE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, E",
+    "text": "スライドの表で「血管拡張能」を見ると、リドカインは強い、プロピトカインは弱い (それでも拡張作用はある)。コカイン・メピバカイン・ロピバカイン・レボブピバカインは「×収縮」、つまり血管収縮作用をもつ。だから血管収縮薬を添加しないで使える。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は A (コカイン) を選んでいるが、コカインは血管収縮作用をもつ局所麻酔薬の代表 (スライドp.13・p.38)。拡張作用ではないので、この回答集では B・E とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・E 食い違いあり"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x55.jpg",
+    "caption": "講義 第1回 局所麻酔薬 p.12"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x56.jpg",
+    "caption": "講義 第1回 局所麻酔薬 p.13"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x62.jpg",
+    "caption": "講義 第1回 局所麻酔薬 p.38"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-002",
+  "display_no": "002",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "歯科用プロピトカイン塩酸塩について正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "エステル型である。",
+   "B": "3%の濃度で使用されている。",
+   "C": "フェリプレシンが添加されている。",
+   "D": "血管収縮薬含有の基準最高容量は 1000 mgである。",
+   "E": "メトヘモグロビン血症は 1,000 mg以上の使用で生じる。"
+  },
+  "answer": "BC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C",
+    "text": "プロピトカインはアミド型。歯科用は 3% (30 mg/mL) で、血管収縮薬してフェリプレシン 0.03 単位/mL を添加。基準最高容量は血管収縮薬ありで 600 mg (なしで 400 mg)。メトヘヘモグロビン血症は600 mg 以上で起こりうる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x55.jpg",
+    "caption": "講義 第1回 局所麻酔薬 p.12"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x67.jpg",
+    "caption": "講義 第1回 局所麻酔薬 p.25"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-003",
+  "display_no": "003",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "メトヘモグロビン血症について正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "チアノーゼがみられる。",
+   "B": "局所麻酔薬アレルギーである。",
+   "C": "治療薬はメチレンブルーである。",
+   "D": "リドカイン 600 mg以上の投与で生じる。",
+   "E": "パルスオキシメーターの測定値が高くなる。"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "プロピトカインの代謝産物 o-トルイジンが Hb の2価鉄を3価に酸化してメトヘモグロビンをつくる。メトヘモグロビンは酸素と結合しないのでチアノーゼが出る。治療はメチレンブルー静注。原因はプロピトカイン 600 mg 以上で、リドカインではない。アレルギーでもない。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "eのパルスオキシメーターについてはスライドに記載なし。一般に、メトヘモグロビン血症では SpO₂ が実際の酸素化と合わず、85% 前後の値を示すことが多いとされる (測定値が高くなる、とは言えない)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x67.jpg",
+    "caption": "講義 第1回 局所麻酔薬 p.25"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-004",
+  "display_no": "004",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "アドレナリンの併用によって血圧低下が生じるのはどれか。1つ選べ。",
+  "choices": {
+   "A": "β遮断薬",
+   "B": "α遮断薬",
+   "C": "MAO 阻害薬",
+   "D": "三環系抗うつ薬",
+   "E": "アトロピン硫酸塩水和物"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "α遮断薬 (プラゾシン)・フェノチアジン系 (クロルプロマジン) ・ブチロフェノン系 (ハロペリドール) を併用すると、アドレナリンのα作用が打ち消されてβ₂作用 (血管拡張) が優位になり、血圧が下がる (アドレナリン反転)。β遮断薬ではα作用が優位になって血圧上昇・徐脈。三環系抗うつ薬・MAO阻害薬では血圧上昇。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x71.jpg",
+    "caption": "講義 第1回 局所麻酔薬 p.47"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-005",
+  "display_no": "005",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "アナフィラキシーショックの治療薬はどれか。2つ選べ。",
+  "choices": {
+   "A": "アドレナリン",
+   "B": "ニカルジピン塩酸塩",
+   "C": "メチルプレドニゾロン",
+   "D": "アトロピン硫酸塩水和物",
+   "E": "ロキソプロフェンナトリウム"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "第一選択はアドレナリン (0.01 mg/kg、成人最大 0.5 mg、小児最大 0.3 mg) の大腿外側筋注。第二選択はH₁抗ヒスタミン薬、β₂刺激薬、グルココルチコイド (メチルプレドニゾロンなど)。ニカルジピンは降圧薬、アトロピンは徐脈の治療薬、ロキソプロフェンは NSAIDs で、アナフィラキシーの治療薬ではない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x75.jpg",
+    "caption": "講義 第3回 歯科診療における偶発症① p.29"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x76.jpg",
+    "caption": "講義 第3回 歯科診療における偶発症① p.33"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x80.jpg",
+    "caption": "講義 第3回 歯科診療における偶発症① p.30"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-006",
+  "display_no": "006",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "20歳の男性。上顎右側の歯痛を主訴として来院した。 1型糖尿病である。正午前の歯科治療中に気分不快と動悸を訴え、発汗、振戦および意識レベルが低下した。血糖値は 40mg/dL である。まず投与すべき薬物はどれか。1つ選べ。",
+  "choices": {
+   "A": "ブドウ糖",
+   "B": "アスピリン",
+   "C": "インスリン",
+   "D": "ニトログリセリン",
+   "E": "エフェドリン塩酸塩"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "1型糖尿病の患者が昼食前に、交感神経症状 (発汗・振戦・動悸) と意識レベル低下を起こし、血糖 40mg/dL。インスリンの効きすぎや食事前の空腹による低血糖なので、まずブドウ糖を投与する。インスリンを投与すると悪化する。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A 一致"
+   }
+  ],
+  "explanation_images": []
+ },
+ {
+  "uid": "MASUI25-007",
+  "display_no": "007",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "仰臥位低血圧症候群で正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "心拍出量が減少する。",
+   "B": "静脈還流量が増加する。",
+   "C": "子宮血流量が減少する。",
+   "D": "上大静脈が圧迫される。",
+   "E": "妊娠前期に認められる。"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "妊娠末期の妊婦が仰臥位になると、増大した子宮が下大静脈を圧迫する。静脈還流量が減って心拍出量が減り、血圧が下がる。子宮血流量も減って胎児が低酸素になる。対処は左側臥位。b (静脈還流量は減る)、d (圧迫されるのは下大静脈)、e (起こるのは妊娠末期) は誤り。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "スライド本文は「下大動脈を圧迫」となっているが、図の説明は「子宮が下大静脈を圧迫する」。下大静脈が正しい。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x86.jpg",
+    "caption": "講義 第4回 歯科診療における偶発症② p.66"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-008",
+  "display_no": "008",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "Japan Coma Scale 〈JCS〉 による意識レベルを評価するために行うのはどれか。2つ選べ。",
+  "choices": {
+   "A": "痛み刺激",
+   "B": "温度刺激",
+   "C": "呼びかけ",
+   "D": "咽頭反射の確認",
+   "E": "対光反射の確認"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "JCS は「どの刺激で覚醒するか」で評価する。刺激しないでも覚醒 (Ⅰ桁)、呼びかけなどの刺激で覚醒 (Ⅱ桁)、痛み刺激でも覚醒しない (Ⅲ桁)。評価に使うのは呼びかけと痛み刺激。118回D42 とほぼ同じ問題。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x90.jpg",
+    "caption": "講義 第6回 ショック p.17"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x91.jpg",
+    "caption": "講義 第6回 ショック p.15"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-009",
+  "display_no": "009",
+  "section": "歯科麻酔学",
+  "category": "3つ選ぶ・判断保留",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "植え込み型ペースメーカーと電磁干渉する歯科医療機器はどれか。3つ選べ。",
+  "choices": {
+   "A": "レーザーメス",
+   "B": "超音波スケーラー",
+   "C": "頭部X線規格撮影",
+   "D": "歯科重合用光照射器",
+   "E": "電気的根管長測定器"
+  },
+  "answer": "BDE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, D, E",
+    "text": "スライドでは、ペースメーカーと電磁干渉する歯科用電子機器として、①機器から漏れる電磁界の干渉(レーザーメス、可視光線照射器)、②口腔内に直接通電する干渉 (電気的根管長測定器、電気歯髄診断器、超音波スケーラー) が挙がっている。可視光線照射器は歯科重合用光照射器のこと。頭部 X 線規格撮影は該当しない。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "スライドのとおりだとa・B・D・E の4つが当てはまり、「3つ選べ」と合わない。模範回答はb・D・E (レーザーメスを外している) で、外す根拠はスライドにない。歯科用電子機器とペースメーカーの研究 (科研費11771250) では、高周波メス・超音波スケーラー・可視光線照射器で干渉の可能性が報告されている。暫定でb・D・E とし、担当の先生への確認をすすめる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・D・E（スライドだけでは決めきれない）"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x95.jpg",
+    "caption": "講義 第4回 歯科診療における偶発症② p.21"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-010",
+  "display_no": "010",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": true,
+  "fixed_order": true,
+  "question": "75歳の男性。下顎右側第一大臼歯の自発痛を主訴として来院した。抜歯のためアドレナリン含有 2%リドカイン塩酸塩で局所麻酔を行った直後に気分不快と胸痛を訴えた。意識レベルは低下し、呼吸数 26 回分で気道閉塞を認めない。ニトログリセリンを投与したが改善しない。このときの生体情報モニタ画面の写真を別に示す。発生したのはどれか。1つ選べ。",
+  "choices": {
+   "A": "狭心症",
+   "B": "心室頻拍",
+   "C": "急性心筋梗塞",
+   "D": "心室性期外収縮",
+   "E": "Ⅰ度房室ブロック"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "高齢男性で、局所麻酔直後に胸痛と意識レベル低下。ニトログリセリンが効かず、モニタは ST 上昇・血圧 76/40 mmHg。狭心症 (ST 低下、10分以内に治まり、ニトロが効く) ではなく、急性心筋梗塞(20分以上続く、ST 上昇、ニトロ無効)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C 一致"
+   }
+  ],
+  "explanation_images": [],
+  "image": "assets/school/masui-2025aki/q10.jpg"
+ },
+ {
+  "uid": "MASUI25-011",
+  "display_no": "011",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "血管迷走神経反射の症状はどれか。1つ選べ。",
+  "choices": {
+   "A": "喘鳴",
+   "B": "徐脈",
+   "C": "発熱",
+   "D": "血圧上昇",
+   "E": "皮膚の紅斑"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "血管迷走神経反射は、痛み・緊張・不安で迷走神経が緊張し、血圧低下と徐脈 (循環抑制) を起こす。歯科診療中の全身的偶発症で最も多い。顔面蒼白・冷汗・悪心なども出る。喘鳴・皮膚の紅斑はアナフィラキシー、血圧上昇は違う。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x102.jpg",
+    "caption": "講義 第4回 歯科診療における偶発症② p.38"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-012",
+  "display_no": "012",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "過換気症候群で低下するのはどれか。1つ選べ。",
+  "choices": {
+   "A": "体温",
+   "B": "心拍数",
+   "C": "収縮期血圧",
+   "D": "動脈血酸素飽和度",
+   "E": "動脈血二酸化炭素分圧"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "過換気で動脈血二酸化炭素分圧 (PaCO₂) が下がり、pH が上がる (呼吸性アルカローシス)。脳血管が収縮して頭痛・失神、イオン化 Ca が減って助産師の手 (テタニー様痙攣) が出る。心拍数は上がる(頻脈)。SpO₂ は下がらない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x107.jpg",
+    "caption": "講義 第4回 歯科診療における偶発症② p.41"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-013",
+  "display_no": "013",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "歯科治療中の成人男性が口腔内に落下した異物により発声できなくなったため 119 番通報した。意識はある。直ちに行うのはどれか。2つ選べ。",
+  "choices": {
+   "A": "胸骨圧迫",
+   "B": "人工呼吸",
+   "C": "背部叩打法",
+   "D": "AED の稼働",
+   "E": "腹部突き上げ法"
+  },
+  "answer": "CE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C, E",
+    "text": "声が出せない・咳が不十分なら窒息と判断して 119 番通報。反応があるうちは背部叩打法・腹部突き上げ法 (ハイムリック法) ・胸部突き上げ法を2つ以上組み合わせて行う (妊婦は腹部突き上げを行わない)。反応がなくなったらCPR (胸骨圧迫から) に切り替える。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x111.jpg",
+    "caption": "講義 第4回 歯科診療における偶発症② p.57"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x112.jpg",
+    "caption": "講義 第4回 歯科診療における偶発症② p.58"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-014",
+  "display_no": "014",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "深部静脈血栓症の既往がある患者の歯科治療中に特に注意すべき症状はどれか。2つ選べ。",
+  "choices": {
+   "A": "胸痛",
+   "B": "喘鳴",
+   "C": "冷汗",
+   "D": "発熱",
+   "E": "呼吸困難"
+  },
+  "answer": "AE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, E",
+    "text": "深部静脈血栓症の血栓が剥がれて肺動脈に詰まると、肺血栓塞栓症 (心外閉塞・拘束性ショック) になる。症状は胸痛と息切れ (呼吸困難)。116A51 と同じ問題。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x113.jpg",
+    "caption": "講義 第6回 ショック p.37"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x114.jpg",
+    "caption": "講義 第5回 ショック p.36"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-015",
+  "display_no": "015",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ・模範回答と食い違い",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "ショックと判断するのはどれか。2つ選べ。",
+  "choices": {
+   "A": "体温 37.5℃",
+   "B": "心拍数 85回/分",
+   "C": "呼吸数 10 回/分",
+   "D": "意識レベル JCS Ⅲ-100",
+   "E": "収縮期血圧 85mmHg"
+  },
+  "answer": "DE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D, E",
+    "text": "ショックの判断基準は「大項目 (血圧低下 : 収縮期血圧 90 mmHg 未満など) ＋小項目3つ以上」。e の収縮期血圧 85 mmHg は大項目、d の JCS Ⅲ-100 は小項目の意識障害 (JCS Ⅱ桁以上) に当たる。心拍数は 100 回/分以上か 60 回/分未満で小項目なので、85 回/分は正常。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は B (心拍数 85 回/分) を選んでいるが、スライドの基準では 85 回/分は小項目に当たらない。この回答集では D・E とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・E 食い違いあり"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x118.jpg",
+    "caption": "講義 第5回 ショック p.14"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-016",
+  "display_no": "016",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "高齢者では、交感神経刺激薬 (アドレナリンやノルアドレナリン) に対する反応が若年者と比較してどう変化するか。正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "とても強くなる。",
+   "B": "少し強くなる。",
+   "C": "変わらない。",
+   "D": "弱くなる。",
+   "E": "ほとんど反応しなくなる。"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "高齢者は動脈硬化で血圧変動が大きくなる一方、β受容体の感受性が下がり、交感神経系の反応性が鈍くなる。交感神経刺激薬への反応は弱くなる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x122.jpg",
+    "caption": "講義 第10回 高齢者の麻酔管理 p.9"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-017",
+  "display_no": "017",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "高齢者の薬物代謝で特徴的なのはどれか。1つ選べ。",
+  "choices": {
+   "A": "肝血流量が低下する。",
+   "B": "腎クリアランスが増加する。",
+   "C": "分布容積が減少する。",
+   "D": "タンパク結合率が増加する。",
+   "E": "半減期が短縮する。"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "高齢者は肝機能・肝血流量が減って肝クリアランスが下がり、薬物代謝が遅れる (半減期は延長)。ネフロン数が減って腎機能も下がる (腎クリアランスは低下)。脂溶性薬の分布容積は増える。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "D (タンパク結合率) はスライドに記載なし。一般に、高齢者は血漿アルブミンが減ってタンパク結合率が下がり、遊離型の薬物が増えるとされる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x123.jpg",
+    "caption": "講義 第8回 術中全身管理 p.16"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x124.jpg",
+    "caption": "講義 第10回 高齢者の麻酔管理 p.8"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-018",
+  "display_no": "018",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "日本における 65 歳以上人口の割合として最も近いものはどれか。1つ選べ。",
+  "choices": {
+   "A": "約10%",
+   "B": "約20%",
+   "C": "約30%",
+   "D": "約40%",
+   "E": "約50%"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "65歳以上が総人口に占める割合 (高齢化率) は約 30% (2024年、高齢社会白書)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x128.jpg",
+    "caption": "講義 第10回 高齢者の麻酔管理 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-019",
+  "display_no": "019",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ・模範回答と食い違い",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "高齢者で特に注意すべき術後合併症として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "無気肺",
+   "B": "肝硬変",
+   "C": "低ナトリウム血症",
+   "D": "COPD",
+   "E": "脂肪塞栓"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "高齢者の麻酔合併症は、心血管系 (心不全・不整脈)、呼吸器系 (無気肺・低酸素)、神経系 (せん妄・POCD)。術後肺炎も多い。術後に気をつける呼吸器合併症として当てはまるのは無気肺。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "模範回答は D (COPD) だが、COPD は手術の前からある慢性疾患 (術前合併症・リスク因子) で、術後に新たに起こる合併症ではない。スライドの記載に合うのは A の無気肺なので、この回答集では A とした。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 食い違いあり"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x132.jpg",
+    "caption": "講義 第10回 高齢者の麻酔管理 p.41"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x133.jpg",
+    "caption": "講義 第10回 高齢者の麻酔管理 p.12"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-020",
+  "display_no": "020",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "術後認知機能障害(POCD)のリスクとして最も重要なものはどれか。1つ選べ。",
+  "choices": {
+   "A": "低栄養",
+   "B": "女性",
+   "C": "低学歴",
+   "D": "認知症の既往",
+   "E": "高身長"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "軽度認知障害 (MCI) や認知症があると、術後せん妄・術後認知機能障害 (POCD) のリスクが大きく上がる。スライドのリスク因子のピラミッドでも「高齢・認知症」が最も重要な基礎因子。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x134.jpg",
+    "caption": "講義 第10回 高齢者の麻酔管理 p.10"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x135.jpg",
+    "caption": "講義 第10回 高齢者の麻酔管理 p.31"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-021",
+  "display_no": "021",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "インシデント報告の目的として最も適切なものはどれか。1つ選べ。",
+  "choices": {
+   "A": "患者への説明資料にする。",
+   "B": "個人の責任を追及する。",
+   "C": "組織全体で再発防止を図る。",
+   "D": "報道対応のために保存する。",
+   "E": "医療者の評価に利用する。"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "医療事故は個人の責任ではなくシステムの問題として捉え、再発防止を目的に報告する (報告＝叱責ではなく報告＝貢献)。個人の責任追及や評価に使うと報告が減ってしまう。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x139.jpg",
+    "caption": "講義 第13回 歯科麻酔(医療安全) p.7"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x140.jpg",
+    "caption": "講義 第13回 歯科麻酔(医療安全) p.33"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-022",
+  "display_no": "022",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "ハインリッヒの法則として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "重大事故は偶然で決まる。",
+   "B": "医療には当てはまらない。",
+   "C": "実証されていない理論である。",
+   "D": "1 件の重大事故の裏に 29 件のインシデントがある。",
+   "E": "1 件の重大事故の裏に 1 件の軽微事故がある。"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "ハインリッヒの法則 : 1件の重大事故の背後に 29 件の軽微な事故、300 件のヒヤリ・ハットがある。医療安全でも使われる考え方。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "法則での「29」は軽微な事故 (アクシデント)。D の「29 件のインシデント」は厳密には言い換えになっているが、他の4つは明らかに誤りなので d。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x141.jpg",
+    "caption": "講義 第13回 歯科麻酔(医療安全) p.5"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-023",
+  "display_no": "023",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "チェックリスト導入の効果として適切なのはどれか。1つ選べ。",
+  "choices": {
+   "A": "経験者には不要である。",
+   "B": "手順の漏れを防止できる。",
+   "C": "インシデントが増加する。",
+   "D": "作業効率が低下する。",
+   "E": "エラーをゼロにできる。"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "チェックリストに確認項目 (部位確認など) を組み込み、確認の手順を決めておくと、手順の漏れ・確認忘れを防げる。経験者でも必要。エラーをゼロにはできない (人は間違えることを前提にした対策)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x145.jpg",
+    "caption": "講義 第13回 歯科麻酔(医療安全) p.43"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-024",
+  "display_no": "024",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "フェイルセーフの考え方として最も正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "人が間違えても間違えられないようにする。",
+   "B": "失敗しても危険に繋がらないように設計する。",
+   "C": "エラーを見つけたら警告音を鳴らす。",
+   "D": "操作手順を複雑にしてミスを減らす。",
+   "E": "ミスの原因を分析する方法である。"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "フェイルセーフ＝失敗しても安全側に働く設計 (例 : 倒れると止まる電気ストーブ、扉が閉まらないと動かないエレベーター)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x150.jpg",
+    "caption": "講義 第13回 歯科麻酔(医療安全) p.40"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-025",
+  "display_no": "025",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "フールプルーフの考え方として最も正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "人が間違えても間違えられないようにする。",
+   "B": "失敗しても危険に繋がらないように設計する。",
+   "C": "エラーを見つけたら警告音を鳴らす。",
+   "D": "操作手順を複雑にしてミスを減らす。",
+   "E": "ミスの原因を分析する方法である。"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "フールプルーフ＝そもそも間違えられない設計 (例 : ふたを閉めないと回らない洗濯機、向きが決まっている電池)。問24 のフェイルセーフとセットで覚える。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x150.jpg",
+    "caption": "講義 第13回 歯科麻酔(医療安全) p.40"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-026",
+  "display_no": "026",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "医療安全における「インシデント」の説明として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "患者の苦情",
+   "B": "医療訴訟",
+   "C": "死亡事故",
+   "D": "危険があった出来事",
+   "E": "報道された事故"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "インシデント＝医療を行う上で実際に起こった、または起こりそうになった好ましくないすべての事例(ヒヤリ・ハットやアクシデントを含む)。そのうち患者に有害な影響が出たものがアクシデント (医療事故)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x154.jpg",
+    "caption": "講義 第13回 歯科麻酔(医療安全) p.4"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-027",
+  "display_no": "027",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "口腔外科手術後の一般的な痛みへの対処として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "氷で冷やす。",
+   "B": "何もしない。",
+   "C": "うがいをする。",
+   "D": "麻薬だけを使う。",
+   "E": "NSAIDs やアセトアミノフェンを併用する。"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "術後の痛みには、アセトアミノフェンなど非オピオイド系鎮痛薬を積極的に使い、NSAIDs も組み合わせる (局所麻酔・神経ブロックも活用)。オピオイドは最小限にとどめる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x158.jpg",
+    "caption": "講義 第10回 高齢者の麻酔管理 p.33"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x159.jpg",
+    "caption": "講義 第12回 小児の麻酔管理 p.48"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-028",
+  "display_no": "028",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "口腔外科手術で注意すべき気道管理上の特徴はどれか。1つ選べ。",
+  "choices": {
+   "A": "経鼻気管挿管は禁忌である。",
+   "B": "術野と気道が一致している。",
+   "C": "麻酔科医が、手術中に気道に容易にアクセスできる。",
+   "D": "経口気管挿管は禁忌である。",
+   "E": "ラリンジアルマスクエアウェイのみ使用する。"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "口腔外科手術の最大の特徴は、術野と気道が重なっていること。そのため麻酔科医は手術中に気道に近づきにくく、術前・術中・術後の気道管理が最重要になる。経鼻挿管が多いが、経口挿管が禁忌なわけではない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x160.jpg",
+    "caption": "講義 第5回 口腔外科手術と全身麻酔 p.2"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-029",
+  "display_no": "029",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "血管迷走神経反射の発症が疑われたときの初期対応として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "座位にする。",
+   "B": "歩行させる。",
+   "C": "水分を与える。",
+   "D": "水平仰臥位にする。",
+   "E": "酸素投与する。"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "血管迷走神経反射では、水平位またはトレンデレンブルグ位 (下肢挙上) にして静脈還流を増やす。臥位にすると症状が軽くなるのが特徴。徐脈にはアトロピンを静注する。座位・歩行は悪化させる。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "酸素投与も行ってよい処置だが、初期対応としてまず行うのは体位 (水平仰臥位)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x102.jpg",
+    "caption": "講義 第4回 歯科診療における偶発症② p.38"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x164.jpg",
+    "caption": "講義 第3回 歯科診療における偶発症① p.28"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-030",
+  "display_no": "030",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "口腔外科手術でよく用いられる経鼻挿管の合併症として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "鼻腔からの出血",
+   "B": "甲状腺損傷",
+   "C": "腹部膨満",
+   "D": "横隔神経麻痺",
+   "E": "副鼻腔炎"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "経鼻挿管では、鼻出血や鼻腔内の組織を気管内に押し込むリスクがある。ほかに、チューブが細く呼気抵抗が大きい、鼻腔でカフが傷つく、などの注意点がある。アデノイド肥大がある小児でも鼻出血に注意。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x165.jpg",
+    "caption": "講義 第5回 口腔外科手術と全身麻酔 p.7"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x166.jpg",
+    "caption": "講義 第12回 小児の麻酔管理 p.36"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-031",
+  "display_no": "031",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "麻酔前投薬の目的として適切なのはどれか。2つ選べ。",
+  "choices": {
+   "A": "術前の不安の軽減",
+   "B": "血圧の上昇",
+   "C": "円滑な麻酔導入",
+   "D": "術後感染の予防",
+   "E": "覚醒遅延の予防"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "麻酔前投薬の目的 : ①催眠・鎮静 (不安・恐怖を減らし、円滑な麻酔導入を図る)、②気道分泌の抑制、③有害神経反射の抑制、④誤嚥性肺炎の予防 (胃酸・胃液量を減らす)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x170.jpg",
+    "caption": "講義 第7回 周術期管理 p.25"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x171.jpg",
+    "caption": "講義 第11回 障害者の麻酔管理 p.41"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-032",
+  "display_no": "032",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "ASA-PS 分類について正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "ASA-PS Ⅰ は重篤な全身疾患を有する患者",
+   "B": "ASA-PS Ⅱ は軽度から中等度の全身疾患を有する患者",
+   "C": "ASA-PS Ⅲは正常で健康な患者",
+   "D": "術後に行う評価である。",
+   "E": "麻酔方法の決定に関連しない。"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "ASA-PS Ⅰ : 健康、Il : 軽度の全身疾患 (日常生活に制限なし)、Ⅲ : 重度の全身疾患、IV : 生命を脅かす重度の全身疾患、V : 瀕死、VI : 脳死ドナー。緊急手術は E を付ける。術前の全身状態の評価で、麻酔計画に関わる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x175.jpg",
+    "caption": "講義 第7回 周術期管理 p.11"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-033",
+  "display_no": "033",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "成人患者の全身麻酔前の絶飲食について正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "固形物は手術 2 時間前まで摂取を許可する。",
+   "B": "水分は手術 2 時間前まで摂取を許可する。",
+   "C": "牛乳は水分に含まれる。",
+   "D": "絶飲食は誤嚥を予防しない。",
+   "E": "すべての飲食物は手術 24 時間前から禁止。"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "清澄水 (水分) は手術2時間前まで。固形物は6時間以上前まで (普通食は8時間)。牛乳・人工乳は清澄水に含まれない (6時間前まで)。絶飲食の目的は嘔吐・誤嚥性肺炎の予防。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x176.jpg",
+    "caption": "講義 第7回 周術期管理 p.27"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x177.jpg",
+    "caption": "講義 第11回 障害者の麻酔管理 p.33"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-034",
+  "display_no": "034",
+  "section": "歯科麻酔学",
+  "category": "4つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "全身麻酔後の呼吸器合併症予防として適切なのはどれか。4つ選べ。",
+  "choices": {
+   "A": "長期臥床",
+   "B": "深呼吸の訓練",
+   "C": "早期離床",
+   "D": "動脈血酸素飽和度の監視",
+   "E": "体位変換"
+  },
+  "answer": "BCDE",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C, D, E",
+    "text": "早期離床 (肺が広がり、分泌物が出やすくなる)、体位変換 (分泌物の貯留を防ぐ)、深呼吸の訓練、SpO₂ の監視 (低酸素を早く見つける) が有用。長期臥床は無気肺・肺炎の原因になる。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "「深呼吸の訓練」はスライドに直接の記載はない。肺を広げて無気肺を防ぐという考え方からの判断。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C・D・E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x181.jpg",
+    "caption": "講義 第7回 周術期管理 p.48"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-035",
+  "display_no": "035",
+  "section": "歯科麻酔学",
+  "category": "3つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "挿管困難が予測される所見はどれか。3つ選べ。",
+  "choices": {
+   "A": "Mallampati 分類クラスⅠ",
+   "B": "開口障害",
+   "C": "頸部後屈制限",
+   "D": "甲状オトガイ間距離 3 cm",
+   "E": "良好な下顎の可動性"
+  },
+  "answer": "BCD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C, D",
+    "text": "挿管困難を予測する所見 : 改良 Mallampati 分類クラスⅢ以上、開口障害 (開口量3横指以下)、頸部の後屈制限、短い甲状オトガイ間距離 (3-3-2 ルール)。クラスⅠ や下顎の動きがよいのは挿管しやすい所見。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "・「甲状オトガイ間距離 6 cm 未満で困難」という数値はスライドにない (スライドは3-3-2 ルール)。3 cm はどちらで見ても短い。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C・D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x185.jpg",
+    "caption": "講義 第7回 周術期管理 p.32"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x186.jpg",
+    "caption": "講義 第7回 周術期管理 p.33"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-036",
+  "display_no": "036",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "パルスオキシメーターで測定できるのはどれか。2つ選べ。",
+  "choices": {
+   "A": "動脈血酸素飽和度",
+   "B": "ヘモグロビン濃度",
+   "C": "脈拍数",
+   "D": "血糖値",
+   "E": "体温"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "パルスオキシメーターは皮膚を通して、経皮的動脈血酸素飽和度 (SpO₂) と脈拍数を測る。ヘモグロビン濃度 (貧血)、血糖、体温は測れない。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x191.jpg",
+    "caption": "講義 第9回 モニタリング p.8"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x192.jpg",
+    "caption": "講義 第9回 モニタリング p.38"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-037",
+  "display_no": "037",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "終末呼気二酸化炭素分圧 (PETCO₂) について正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "正常値は 35-45 mmHg である。",
+   "B": "気管挿管の確認に有用である。",
+   "C": "血糖値の評価に用いる。",
+   "D": "動脈血酸素飽和度の評価に用いる。",
+   "E": "体温測定に用いる。"
+  },
+  "answer": "AB",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, B",
+    "text": "カプノメーターは呼気中の二酸化炭素分圧 (PETCO₂) を測る。正常値は 35〜45 mmHg。食道挿管では波形が出ない (0 mmHg) ので、挿管が成功したかの確認に使う。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x193.jpg",
+    "caption": "講義 第9回 モニタリング p.10"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x194.jpg",
+    "caption": "講義 第9回 モニタリング p.13"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-038",
+  "display_no": "038",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "静脈内鎮静法中に SpO₂ が 90%に低下した。下記の選択肢の中で最初に行うべき対応はどれか。 1つ選べ。",
+  "choices": {
+   "A": "手術の続行",
+   "B": "酸素投与",
+   "C": "昇圧薬投与",
+   "D": "輸液の中止",
+   "E": "鎮静薬の投与"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "静脈内鎮静中の SpO₂ 低下は、鎮静薬による呼吸抑制を疑う。まず酸素投与と、声をかけて深呼吸を促す。鎮静薬を追加すると呼吸抑制が悪化する。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x198.jpg",
+    "caption": "講義 第9回 モニタリング p.40"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x199.jpg",
+    "caption": "講義 第9回 モニタリング p.40"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-039",
+  "display_no": "039",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "成人のバイタルサインで正常範囲なのはどれか。2つ選べ。",
+  "choices": {
+   "A": "体温 38.5℃",
+   "B": "脈拍数 75 回/分",
+   "C": "呼吸数 18 回/分",
+   "D": "収縮期血圧 180 mmHg",
+   "E": "SpO₂ 85%"
+  },
+  "answer": "BC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C",
+    "text": "成人の目安 : 体温 36〜37℃台、脈拍数 60〜100 回/分、呼吸数 12〜20 回/分、収縮期血圧 140 mmHg未満、 SpO₂ 96% 以上。 38.5℃は発熱、 180 mmHg は高血圧、 85% は低酸素。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "講義スライドにある成人の数値は、心拍数 (100 以上・60 未満が異常) と SpO₂ (90% 以下が異常) だけ。体温・呼吸数・血圧の正常範囲はスライドに見つからず、一般的な基準による。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x118.jpg",
+    "caption": "講義 第5回 ショック p.14"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x203.jpg",
+    "caption": "講義 第5回 ショック p.8"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-040",
+  "display_no": "040",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "日帰り全身麻酔の適応として適切なのはどれか。2つ選べ。",
+  "choices": {
+   "A": "ASA-PS 分類クラス 1 - II の患者",
+   "B": "高度肥満患者 (BMI 40 以上)",
+   "C": "手術時間が 1-2 時間程度",
+   "D": "重症心疾患患者",
+   "E": "独居で術後の介助者がいない。"
+  },
+  "answer": "AC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, C",
+    "text": "日帰り全身麻酔の処置時間は2時間以内が目安 (2時間以上は禁忌)。ASA-PS Ⅱ以上、気道確保が困難な患者 (高度肥満など)、責任をもって介護できる成人の付き添いがいない場合は禁忌。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x204.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.3"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x205.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.5"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x206.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.6"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-041",
+  "display_no": "041",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "全身麻酔の緩徐導入について正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "興奮期を認める。",
+   "B": "成人で行うことはない。",
+   "C": "入眠前に静脈路を確保する。",
+   "D": "セボフルランで入眠させる。",
+   "E": "プロポフォールで入眠させる。"
+  },
+  "answer": "AD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A, D",
+    "text": "緩徐導入は、高濃度セボフルラン (8%) などの吸入麻酔薬を吸わせて入眠させ、入眠後に静脈路を確保する方法。導入中に興奮期がある。小児に多いが、成人でも静脈路確保が難しければ行う。プロポフォールで入眠させるのは急速導入。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A・D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x210.jpg",
+    "caption": "講義 第12回 小児の麻酔管理 p.31"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x211.jpg",
+    "caption": "講義 第7回 周術期管理 p.28"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-042",
+  "display_no": "042",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "経口挿管で使用しない物はどれか。1つ選べ。",
+  "choices": {
+   "A": "スタイレット",
+   "B": "マギール管子",
+   "C": "ビデオ喉頭鏡",
+   "D": "バイトブロック",
+   "E": "カフ用シリンジ"
+  },
+  "answer": "B",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B",
+    "text": "マギール鉗子は経鼻挿管で使う器具 (口腔内に出てきたチューブの先をつかんで声門へ誘導する)。経口挿管では、スタイレット、バイトブロック、カフ用シリンジ、喉頭鏡 (ビデオ喉頭鏡) を使う。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "問題文の「マギール管子」はスライドの表記と同じ。正しい名称はマギール鉗子"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x215.jpg",
+    "caption": "講義 第12回 小児の麻酔管理 p.33"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-043",
+  "display_no": "043",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "小児の解剖学的特徴で正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "気管が長くて太い。",
+   "B": "体に対して頭が小さい。",
+   "C": "気管最狭部が声門部である。",
+   "D": "口腔内容積に対して舌が小さい。",
+   "E": "喉頭蓋は長くU字の形をしている。"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "小児は頭が大きい、首が短い、鼻腔が狭い、舌が大きい、気管が細く短い、気道の最狭窄部が声門下(輪状軟骨部)。 a〜d はすべて逆。残る e が正解。"
+   },
+   {
+    "mark": "※",
+    "labels": "注",
+    "text": "講義の中で表現が分かれている (p.4・p.5「喉頭蓋が短く、Ω型」、p.36「長くてU字の喉頭蓋」)。小児麻酔では一般に「長く、U字 (Ω型)」と表現される。a〜D が明らかに誤りなので e。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x216.jpg",
+    "caption": "講義 第12回 小児の麻酔管理 p.4"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x166.jpg",
+    "caption": "講義 第12回 小児の麻酔管理 p.36"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-044",
+  "display_no": "044",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "てんかん重積発作の既往のある患者に全身麻酔を行うこととした。正しいのはどれか。1つ選べ。",
+  "choices": {
+   "A": "緩徐導入が適している。",
+   "B": "鎮静にはセボフルランを用いる。",
+   "C": "てんかん発作時は降圧薬を用いる。",
+   "D": "周術期には抗てんかん薬を内服させる。",
+   "E": "術前間診でてんかん発作の誘因を確認する必要はない。"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "てんかん患者では、問診で発作の頻度・誘因・最終発作時期などを確認し、周術期も抗てんかん薬を続けて内服する。セボフルランはけいれんを誘発することがあるので避けたほうがよい (緩徐導入も不向き)。重積状態にはベンゾジアゼピン系の静注。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x220.jpg",
+    "caption": "講義 第11回 障害者の麻酔管理 p.17"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x221.jpg",
+    "caption": "講義 第11回 障害者の麻酔管理 p.43"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-045",
+  "display_no": "045",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "障害者の歯科治療における全身麻酔管理について正しいのはどれか。2つ選べ。",
+  "choices": {
+   "A": "術前検査を行うのは容易である。",
+   "B": "治療中に確実な気道確保が得られる。",
+   "C": "1 回の全身麻酔で多数歯の治療が可能である。",
+   "D": "入院による環境変化への対応は特に必要ない。",
+   "E": "治療中の体動を完全に抑制することは不可能である。"
+  },
+  "answer": "BC",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, C",
+    "text": "障害者の全身麻酔の利点 : 体動抑制で心理的外傷がない、体動を完全に抑制できる、確実な気道確保、短時間で多数歯の治療ができる。欠点 : 術前検査が難しい、経口摂取制限が難しい、入院による環境変化への対応が必要。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x225.jpg",
+    "caption": "講義 第11回 障害者の麻酔管理 p.40"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-046",
+  "display_no": "046",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "日帰り全身麻酔の特徴として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "治療の内容に制限はない。",
+   "B": "絶飲食の時間を正確に管理できる。",
+   "C": "入院下全身麻酔に比べて患者の医療費負担が大きい。",
+   "D": "術後合併症が発症した場合、対応に制限がある。",
+   "E": "入院下全身麻酔に比べて精神的負担が大きい。"
+  },
+  "answer": "D",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "D",
+    "text": "日帰り麻酔の欠点 : 摂食制限など術前管理が徹底しにくい、処置内容・時間に制約がある、術後合併症が起きたときの対応に制限がある、付き添いや帰宅後の看護体制が必要。利点は、精神的負担・拘束時間が少なく、医療費負担も軽いこと。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x226.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.2"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x204.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.3"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-047",
+  "display_no": "047",
+  "section": "歯科麻酔学",
+  "category": "2つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "日帰り全身麻酔の適応として正しいものはどれか。2つ選べ。",
+  "choices": {
+   "A": "感染症患者の抜歯",
+   "B": "歯科治療の協力が得られない重度知的能力障害を有する患者の抜歯",
+   "C": "人工透析を行っている患者の多数歯う蝕治療",
+   "D": "不随意運動の著しい脳性まひ患者のう蝕治療",
+   "E": "顎下部蜂窩織炎の切開排膿術"
+  },
+  "answer": "BD",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "B, D",
+    "text": "日帰り全身麻酔の適応 : 協力が得られない患者 (重度の知的能力障害・低年齢児)、鎮静法で管理が難しい歯科治療恐怖症・異常絞扼反射、局所麻酔薬アレルギー、不随意運動の著しい脳性麻痺、多数歯う蝕。感染症患者 (蜂窩織炎を含む) や人工透析患者 (ASA-PS Ⅲ以上) は入院下で行う。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "B・D 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x230.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.4"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x205.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.5"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-048",
+  "display_no": "048",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "日帰り全身麻酔の禁忌として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "局所麻酔薬アレルギーを有する患者",
+   "B": "1 時間以内に終了する健常小児のう蝕治療",
+   "C": "小下顎症の患者",
+   "D": "コントロール良好な高血圧の既往を有する患者",
+   "E": "異常絞扼反射を有する患者"
+  },
+  "answer": "C",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "C",
+    "text": "小下顎症は緊急時の気道確保が難しく、日帰り全身麻酔の禁忌。局所麻酔薬アレルギーと異常絞扼反射はむしろる適応。1時間以内の健常小児のう蝕治療、コントロール良好な高血圧 (ASA-PS Ⅱ) も適応になる。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "C 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x205.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.5"
+   },
+   {
+    "src": "assets/school/masui-2025aki/x230.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.4"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-049",
+  "display_no": "049",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "日帰り麻酔においてプロポフォールを使用する利点として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "静脈投与で麻酔深度調整がしやすい。",
+   "B": "術後鎮痛が長時間持続する。",
+   "C": "覚醒後の健忘効果が持続するため、患者の不安が軽減される。",
+   "D": "再分布が遅く覚醒が良好である。",
+   "E": "呼吸抑制がない。"
+  },
+  "answer": "A",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "A",
+    "text": "プロポフォールはシリンジポンプで調節しやすく、再分布と肝代謝・肝外代謝で覚醒が速い。制吐作用もある。鎮痛作用はほとんどなく、呼吸抑制はある。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "A 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x235.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.9"
+   }
+  ]
+ },
+ {
+  "uid": "MASUI25-050",
+  "display_no": "050",
+  "section": "歯科麻酔学",
+  "category": "1つ選ぶ",
+  "subject": "歯科麻酔学",
+  "guide_ref": "",
+  "has_image": false,
+  "fixed_order": true,
+  "question": "日帰り麻酔の帰宅基準として正しいものはどれか。1つ選べ。",
+  "choices": {
+   "A": "水分は少量摂取できるが、嘔気が断続的にみられる。",
+   "B": "疼痛があり NSAIDs が奏功しない。",
+   "C": "止血コントロールができていない。",
+   "D": "患者が帰宅を希望している。",
+   "E": "バイタルサインが安定し、自立歩行が可能である。"
+  },
+  "answer": "E",
+  "explanation_intro": "",
+  "explanation": [
+   {
+    "mark": "○",
+    "labels": "E",
+    "text": "帰宅基準は、活動性 (安定した歩行)、悪心・嘔吐、術後痛、外科的出血、バイタルサインの5項目を各0〜2点で採点し、10点満点中9点以上。患者の希望だけでは帰宅できない (成人の付き添いも必要)。"
+   },
+   {
+    "mark": "※",
+    "labels": "模範回答",
+    "text": "E 一致"
+   }
+  ],
+  "explanation_images": [
+   {
+    "src": "assets/school/masui-2025aki/x239.jpg",
+    "caption": "講義 第14回 日帰り麻酔 p.11"
+   }
+  ]
+ }
+]
