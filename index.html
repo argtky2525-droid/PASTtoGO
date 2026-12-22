@@ -1215,8 +1215,8 @@ html:not(.lucky) .lucky-only{display:none!important;}
 html:not(.lucky):not(.gore) .mode-only{display:none!important;}
 #goreOk{position:fixed;inset:0;z-index:9000;pointer-events:none;display:grid;place-items:center;opacity:0;visibility:hidden;background:radial-gradient(circle,rgba(0,0,0,.35),rgba(0,0,0,.8));transition:opacity .18s,visibility 0s linear .18s;}
 #goreOk.on{opacity:1;visibility:visible;transition:opacity .12s;}
-#goreOk video{width:min(92vw,520px);border-radius:14px;border:2px solid #ff2a3a;box-shadow:0 0 0 3px #000,0 0 26px 6px rgba(255,30,50,.7);transform:scale(.9);transition:transform .25s cubic-bezier(.2,.9,.3,1.3);}
-#goreOk.on video{transform:scale(1);}
+#goreOk img{width:min(92vw,520px);border-radius:14px;border:2px solid #ff2a3a;box-shadow:0 0 0 3px #000,0 0 26px 6px rgba(255,30,50,.7);transform:scale(.9);transition:transform .25s cubic-bezier(.2,.9,.3,1.3);}
+#goreOk.on img{transform:scale(1);}
 .lucky-mode-btn{display:block;width:100%;margin:0 0 8px;padding:16px;border-radius:14px;font-size:16px;font-weight:900;letter-spacing:.1em;cursor:pointer;color:#fff;
   background:linear-gradient(180deg,#ff6a4a,#e3101c 45%,#9a000c);border:3px solid #ffd23a;box-shadow:0 0 0 3px #8a0008,0 0 0 5px #d9dde2,0 6px 16px rgba(120,0,10,.35);text-shadow:0 2px 0 #6a0006;}
 html.lucky .lucky-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;border:2px solid #1D4ED8;box-shadow:0 0 14px rgba(255,255,255,.25);}
@@ -8131,14 +8131,15 @@ document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementByI
   const gore=()=>document.documentElement.classList.contains('gore');
   const load=()=>loading||(loading=(async()=>{try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();
     const ab=await (await fetch('gore-ok.mp3')).arrayBuffer();buf=await new Promise((ok,ng)=>ctx.decodeAudioData(ab,ok,ng));}catch(e){loading=null;}})());
-  const ensure=()=>{if(box)return;box=document.createElement('div');box.id='goreOk';
-    vid=document.createElement('video');vid.src='gore-ok.mp4';vid.muted=true;vid.playsInline=true;vid.setAttribute('playsinline','');vid.preload='auto';
-    box.appendChild(vid);document.body.appendChild(box);};
+  // 動画はスマホの省電力モードなどで止められることがあるので、動くWebP画像で出す
+  const ensure=()=>{if(box)return;box=document.createElement('div');box.id='goreOk';document.body.appendChild(box);
+    const pre=new Image();pre.src='gore-ok.webp';};
+  const freshImg=()=>{if(vid)vid.remove();vid=new Image();vid.alt='';vid.decoding='async';vid.src='gore-ok.webp';box.appendChild(vid);};
   // スマホはタップの中でしか音や動画を出せないので、タップのたびに準備する
   document.addEventListener('pointerdown',()=>{if(!gore()||off())return;ensure();load();try{ctx&&ctx.state==='suspended'&&ctx.resume();}catch(e){}},{passive:true});
   window.pastGoreOk=()=>{if(!gore()||off())return;ensure();
-    try{vid.currentTime=0;const pr=vid.play();pr&&pr.catch(()=>{});}catch(e){}
-    box.classList.add('on');clearTimeout(t);t=setTimeout(()=>{box.classList.remove('on');try{vid.pause();}catch(e){}},2950);
+    freshImg();
+    box.classList.add('on');clearTimeout(t);t=setTimeout(()=>{box.classList.remove('on');},2950);
     try{if(ctx&&buf){ctx.state==='suspended'&&ctx.resume();const s=ctx.createBufferSource(),g=ctx.createGain();g.gain.value=0.9;s.buffer=buf;s.connect(g).connect(ctx.destination);s.start();}
       else{const a=new Audio('gore-ok.mp3');a.volume=0.9;a.play().catch(()=>{});load();}}catch(e){}};
   document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('goreOkToggle');if(!c)return;
