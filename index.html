@@ -19,7 +19,7 @@ window.toGOSeasonTheme=(()=>{
   return {overridden,seasonForDate,currentSeason,setSeasonClasses,resolveSeason};
 })();
 window.toGOSeasonTheme.setSeasonClasses(window.toGOSeasonTheme.resolveSeason());
-try{if(localStorage.getItem('pastDarkMode')==='1')document.documentElement.classList.add('gore');}catch(e){}
+try{if(localStorage.getItem('pastDarkMode')==='1')document.documentElement.classList.add('gore');else if(localStorage.getItem('pastLuckyMode')==='1')document.documentElement.classList.add('lucky');}catch(e){}
 </script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -1128,6 +1128,94 @@ html.gore .dark-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;borde
 html:not(.gore) .logo-img,html:not(.gore) .hero-logo{display:none;}
 html.gore .logo-text{display:none;}
 </style>
+<style id="luckyTheme">
+/* アイムJモード（スロット筐体ふう：赤×金×銀メッキ・電飾・7セグ表示） */
+html.lucky{
+  --green:#e3101c;--green-d:#b0000c;--green-l:#ff3b3b;--ink:#1c0f08;--muted:#6b4a2a;
+  --line:#c9a54a;--bg:#c8000e;--card:#fffdf6;--correct:#0a9a3c;--correct-bg:#e8ffe9;
+  --wrong:#d0001a;--wrong-bg:#ffe8ea;--amber:#ffb400;--amber-bg:#fff3c4;
+  --chrome:linear-gradient(180deg,#ffffff 0%,#d9dde2 18%,#9aa1aa 45%,#eef1f4 55%,#b7bdc4 80%,#f6f7f9 100%);
+  --gold:linear-gradient(180deg,#fff6b0 0%,#ffd23a 30%,#d99a00 62%,#ffe27a 100%);
+  --star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 0l3 15 15-3-12 8 12 8-15-3-3 15-3-15-15 3 12-8-12-8 15 3z' fill='%23ffd23a'/%3E%3C/svg%3E");
+  --shadow:0 2px 0 rgba(0,0,0,.25),0 8px 18px rgba(80,0,0,.35);
+}
+html.lucky body{background:
+   var(--star) 18px 40px/34px 34px no-repeat, var(--star) calc(100% - 22px) 120px/44px 44px no-repeat,
+   var(--star) 30px 520px/26px 26px no-repeat, var(--star) calc(100% - 30px) 700px/30px 30px no-repeat,
+   radial-gradient(circle,rgba(255,220,80,.55) 0 1.5px,transparent 2.5px) 0 0/26px 26px,
+   radial-gradient(ellipse at 50% 0,#ff3a2a,#d4000e 45%,#8a0008);
+   background-attachment:fixed;color:var(--ink);}
+/* 左右のふち：銀メッキの筐体 */
+html.lucky body::before,html.lucky body::after{content:'';position:fixed;top:0;bottom:0;width:10px;z-index:30;pointer-events:none;background:linear-gradient(90deg,#7d848c,#f4f6f8 40%,#9aa1aa 70%,#d9dde2);}
+html.lucky body::before{left:0}html.lucky body::after{right:0;transform:scaleX(-1)}
+/* ヘッダー：銀メッキの帯＋電飾の豆電球 */
+html.lucky header{background:var(--chrome);border-bottom:3px solid #8a0008;box-shadow:0 4px 0 #ffd23a,0 8px 16px rgba(0,0,0,.35);backdrop-filter:none;-webkit-backdrop-filter:none;position:relative;}
+html.lucky header::after{content:'';position:absolute;left:0;right:0;bottom:-11px;height:6px;background:radial-gradient(circle,#fff8c0 0 2px,#ffb400 3px,transparent 4px) 0 0/14px 6px;filter:drop-shadow(0 0 3px #ffe066);}
+html.lucky .logo{color:#e3101c;font-weight:900;text-shadow:-1px -1px 0 #fff,1px 1px 0 #fff,2px 2px 0 #8a0008,0 0 6px rgba(255,210,58,.9);letter-spacing:.03em;}
+html.lucky .logo small{color:#3a2a10;text-shadow:none;}
+html.lucky header .ghost-btn,html.lucky .ghost-btn{background:linear-gradient(180deg,#2a2d31,#0c0d0f);border:2px solid #c9ced4;color:#ffd23a;font-weight:800;}
+/* 7セグ表示（タイマー・XP） */
+html.lucky .timer-chip,html.lucky .verdict .tm,html.lucky .xp-gain{background:#120a0a;color:#ff3030;border:2px solid #6b7178;font-family:ui-monospace,Menlo,monospace;font-weight:900;letter-spacing:.08em;text-shadow:0 0 6px #ff2020;}
+html.lucky .pbar{background:#120a0a;border:1px solid #9aa1aa;}
+html.lucky .pbar>i{background:var(--gold);box-shadow:0 0 8px #ffd23a;}
+/* ホームの見出し：赤い看板＋金のふち＋電飾 */
+html.lucky #home .hero{position:relative;margin:18px 0 10px;padding:24px 18px 20px;border-radius:20px;
+  background:url(lucky-777.png) center 58%/94% auto no-repeat,var(--star) 12px 12px/26px 26px no-repeat,var(--star) calc(100% - 12px) calc(100% - 12px)/30px 30px no-repeat,
+  repeating-conic-gradient(from 0deg at 50% 120%,#ff3b2a 0 6deg,#e3101c 6deg 12deg);
+  border:4px solid transparent;background-clip:padding-box;box-shadow:0 0 0 4px #ffd23a,0 0 0 7px #8a0008,0 0 0 10px #d9dde2,0 12px 26px rgba(0,0,0,.4);}
+html.lucky #home .hero::before{content:'';position:absolute;inset:6px;border-radius:14px;pointer-events:none;
+  background:radial-gradient(circle,#fff8c0 0 2.2px,#ffb400 3.2px,transparent 4.4px) 0 0/16px 16px;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:5px;filter:drop-shadow(0 0 3px #ffe066);}
+html.lucky .hero h1{color:#fff;text-shadow:-2px -2px 0 #8a0008,2px -2px 0 #8a0008,-2px 2px 0 #8a0008,2px 2px 0 #8a0008,0 4px 0 #ffd23a,0 0 14px rgba(255,240,150,.9);}
+html.lucky #home .hero #qcount,html.lucky .hero p{color:#fff3c4;font-weight:800;text-shadow:0 1px 0 #8a0008;}
+/* カード類：白いリール窓＋銀メッキのふち */
+html.lucky .card,html.lucky .stat,html.lucky .mode,html.lucky .setting,html.lucky .game-guide,html.lucky .whats-new,html.lucky .rank-badge,
+html.lucky .study-time-card,html.lucky .rank,html.lucky .ana-item,html.lucky .empty,html.lucky .rev-item,html.lucky .litem,
+html.lucky .question-progress,html.lucky .level-up-card,html.lucky .previous-answer,html.lucky .imgnote{background:var(--card);color:var(--ink);border:3px solid #b7bdc4;box-shadow:inset 0 0 0 2px #fff,inset 0 10px 18px rgba(0,0,0,.08),0 0 0 2px #6b7178,var(--shadow);}
+html.lucky .card{border-radius:16px;}
+html.lucky .book-switch{background:var(--chrome);border:2px solid #6b7178;}
+html.lucky .book-tab{color:#3a2a10;font-weight:800;}
+html.lucky .book-tab.on{background:linear-gradient(180deg,#ff4a3a,#c4000c);color:#fff;border:2px solid #ffd23a;box-shadow:0 0 0 2px #8a0008,0 0 12px rgba(255,210,58,.8);text-shadow:0 1px 0 #8a0008;}
+html.lucky .book-tab.on span{color:#fff3c4;}
+html.lucky #schoolVolumeSelector button{background:#fffdf6;color:var(--ink);border:2px solid #b7bdc4;}
+html.lucky #schoolVolumeSelector button.on{background:linear-gradient(180deg,#fff6c8,#ffe27a);border-color:#e3101c;box-shadow:0 0 0 2px #ffd23a,0 0 12px rgba(255,210,58,.9);}
+html.lucky .game-card{background:linear-gradient(180deg,#1b1d20,#060708);border:3px solid #b7bdc4;color:#fff;box-shadow:0 0 0 2px #6b7178,var(--shadow);}
+html.lucky .level-orb{background:radial-gradient(circle at 35% 30%,#fff 0 8%,#ff4a3a 22%,#c4000c 60%,#6a0006);color:#fff;border:3px solid #d9dde2;box-shadow:0 0 0 2px #6b7178,0 0 14px rgba(255,60,40,.6);}
+html.lucky .tag,html.lucky .tag.sub{background:#fff3c4;color:#8a0008;border-color:#d99a00;}
+html.lucky .mode .ic,html.lucky .ana-item .no,html.lucky .litem .lno{background:radial-gradient(circle at 35% 30%,#fff 0 10%,#ff4a3a 30%,#b0000c);color:#fff;border:2px solid #d9dde2;}
+/* 問題と選択肢：リールの窓とストップボタン */
+html.lucky #qText{color:#1c0f08;}
+html.lucky .choice{background:linear-gradient(180deg,#ffffff,#f3f0e6);color:var(--ink);border:2px solid #b7bdc4;box-shadow:inset 0 0 0 1px #fff,0 2px 0 #6b7178;}
+html.lucky .choice .key{background:radial-gradient(circle at 35% 30%,#fff 0 12%,#ff5a4a 30%,#c4000c 70%,#7a0006);color:#fff;border:3px solid #d9dde2;box-shadow:0 0 0 1px #6b7178,0 2px 4px rgba(0,0,0,.35);font-weight:900;}
+html.lucky .choice.sel{background:linear-gradient(180deg,#fff9d6,#ffe680);border-color:#e3101c;box-shadow:0 0 0 2px #ffd23a,0 0 16px rgba(255,210,58,.95);}
+html.lucky .choice.correct{background:linear-gradient(180deg,#f3fff3,#c8f7cf);border-color:#0a9a3c;}
+html.lucky .choice.wrong{background:#ffe8ea;border-color:#d0001a;}
+html.lucky .btn,html.lucky #nextBtn{background:linear-gradient(180deg,#ff6a4a,#e3101c 45%,#9a000c);color:#fff;font-weight:900;border:3px solid #ffd23a;box-shadow:0 0 0 3px #8a0008,0 0 0 6px #d9dde2,0 8px 16px rgba(0,0,0,.4);text-shadow:0 2px 0 #6a0006;border-radius:999px;}
+html.lucky #nextBtn:disabled{background:#c9c3b8;color:#7a6e60;border-color:#9aa1aa;box-shadow:0 0 0 3px #6b7178;}
+html.lucky .confrow button,html.lucky .skip-btn,html.lucky .btn.sec,html.lucky .fbtn{background:var(--chrome);color:#1c0f08;border:2px solid #6b7178;font-weight:800;}
+html.lucky .footer{background:linear-gradient(180deg,rgba(138,0,8,0),rgba(138,0,8,.95) 35%);border-top:0;}
+html.lucky .footer .inner{background:transparent;}
+html.lucky .verdict{font-weight:900;}
+/* 問題を解いている間、回答ボタンのまわりに看板を透かしで敷く */
+html.lucky body:has(#quiz:not(.hidden)) .footer{isolation:isolate;}
+html.lucky body:has(#quiz:not(.hidden)) .footer::before{content:'';position:absolute;left:0;right:0;bottom:0;top:-64px;z-index:-1;pointer-events:none;
+  background:url(lucky-banner.jpg) center 32%/cover no-repeat;opacity:.36;
+  -webkit-mask:linear-gradient(180deg,transparent 0,#000 28%);mask:linear-gradient(180deg,transparent 0,#000 28%);}
+html.lucky body:has(#quiz:not(.hidden)) #nextBtn:disabled{background:rgba(201,195,184,.72);}
+/* 正解したときの「toGO!」 */
+.lucky-lamp{position:fixed;left:50%;top:42%;width:min(78vw,320px);transform:translate(-50%,-50%) scale(0);opacity:0;z-index:9000;pointer-events:none;filter:drop-shadow(0 0 18px rgba(80,255,120,.75)) drop-shadow(0 8px 10px rgba(0,0,0,.45));}
+/* ヘッダーのロゴ：toGO for poor の看板 */
+html.lucky .logo{display:flex;align-items:center;gap:6px;}
+html.lucky .logo .logo-text,html.lucky .logo .logo-img{display:none!important;}
+html.lucky .logo::before{content:'';flex:0 0 auto;width:112px;height:47px;background:url(lucky-logo.png) left center/contain no-repeat;filter:drop-shadow(0 1px 1px rgba(0,0,0,.35));}
+
+.lucky-lamp.on{animation:luckyPop 1.25s cubic-bezier(.2,.9,.3,1.2) forwards;}
+@keyframes luckyPop{0%{opacity:0;transform:translate(-50%,-50%) scale(.2) rotate(-18deg)}18%{opacity:1;transform:translate(-50%,-50%) scale(1.12) rotate(4deg)}30%{transform:translate(-50%,-50%) scale(.96) rotate(-2deg)}40%{transform:translate(-50%,-50%) scale(1) rotate(0)}78%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.25)}}
+html:not(.lucky) .lucky-only{display:none!important;}
+.lucky-mode-btn{display:block;width:100%;margin:0 0 8px;padding:16px;border-radius:14px;font-size:16px;font-weight:900;letter-spacing:.1em;cursor:pointer;color:#fff;
+  background:linear-gradient(180deg,#ff6a4a,#e3101c 45%,#9a000c);border:3px solid #ffd23a;box-shadow:0 0 0 3px #8a0008,0 0 0 5px #d9dde2,0 6px 16px rgba(120,0,10,.35);text-shadow:0 2px 0 #6a0006;}
+html.lucky .lucky-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;border:2px solid #1D4ED8;box-shadow:0 0 14px rgba(255,255,255,.25);}
+</style>
 </head>
 <body>
 <div id="xmasSnow" aria-hidden="true"></div>
@@ -1863,6 +1951,11 @@ html.gore .logo-text{display:none;}
       <div class="note">赫眼モードで演出がオンのとき、手が落ちる瞬間に音が鳴ります。マナーモードでは鳴らないことがあります。</div>
     </div>
 
+    <div class="setting lucky-only">
+      <label><input type="checkbox" id="okFxToggle" checked> 正解したときの「toGO!」</label>
+      <div class="note">アイムJモードのとき、正解すると画面の真ん中に「toGO!」が出ます。</div>
+    </div>
+
     <div class="setting gore-only">
       <label><input type="checkbox" id="bgmToggle" checked> 問題を解いている間のBGM</label>
       <div class="note">赫眼モードで問題を解いている間、BGMがくり返し流れます。ホームなどに戻ると止まります。</div>
@@ -1882,6 +1975,7 @@ html.gore .logo-text{display:none;}
     </div>
     </div>
     <button type="button" id="darkModeBtn" class="dark-mode-btn">赫眼モードにする</button>
+    <button type="button" id="luckyModeBtn" class="lucky-mode-btn">アイムJモードにする</button>
   </section>
 
   <!-- STUDY PLAN -->
@@ -5248,6 +5342,7 @@ function submit(skip){
   const answerKeys=answerKeysOf(q),pickedKeys=[...String(picked||'')];
   answered=true;
   if(!skip&&!noback&&!correct&&typeof window.pastNgFx==='function')window.pastNgFx();
+  if(!skip&&!noback&&correct&&typeof window.pastOkFx==='function')window.pastOkFx();
   if(!skip&&!noback&&typeof xmasAnswerFx==='function')xmasAnswerFx(correct,correct?[...el('qChoices').querySelectorAll('.choice')].find(choice=>pickedKeys.includes(choice.dataset.key)):null);
 
   // 選択肢の見た目（連問モードは結果を隠す）
@@ -7999,15 +8094,29 @@ document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementByI
   c.addEventListener('change',()=>{try{localStorage.setItem('pastNgFxOff',c.checked?'0':'1');}catch(e){} if(c.checked)window.pastNgFx();});});
 </script>
 <script>
-// 赫眼モードの切り替え（この端末に保存）。オンにすると、まちがえた時の手の演出もオンにする
-(()=>{const btn=document.getElementById('darkModeBtn');if(!btn)return;
-  const label=()=>{btn.textContent=document.documentElement.classList.contains('gore')?'白と青のモードに戻す':'赫眼モードにする';};
+// 見た目のモード切り替え（この端末に保存）：通常／赫眼モード（gore）／アイムJモード（lucky）
+(()=>{const root=document.documentElement,g=document.getElementById('darkModeBtn'),l=document.getElementById('luckyModeBtn');if(!g)return;
+  const label=()=>{g.textContent=root.classList.contains('gore')?'白と青のモードに戻す':'赫眼モードにする';
+    if(l)l.textContent=root.classList.contains('lucky')?'白と青のモードに戻す':'アイムJモードにする';};
+  const set=mode=>{root.classList.toggle('gore',mode==='gore');root.classList.toggle('lucky',mode==='lucky');
+    try{localStorage.setItem('pastDarkMode',mode==='gore'?'1':'0');localStorage.setItem('pastLuckyMode',mode==='lucky'?'1':'0');
+      if(mode==='gore')localStorage.setItem('pastNgFxOff','0');if(mode==='lucky')localStorage.setItem('pastOkFxOff','0');}catch(e){}
+    const c=document.getElementById('ngFxToggle');if(c&&mode==='gore')c.checked=true;
+    const o=document.getElementById('okFxToggle');if(o&&mode==='lucky')o.checked=true;
+    label();window.pastBgmSync&&window.pastBgmSync();window.scrollTo({top:0,behavior:'smooth'});};
   label();
-  btn.addEventListener('click',()=>{const on=!document.documentElement.classList.contains('gore');
-    document.documentElement.classList.toggle('gore',on);
-    try{localStorage.setItem('pastDarkMode',on?'1':'0');if(on)localStorage.setItem('pastNgFxOff','0');}catch(e){}
-    const c=document.getElementById('ngFxToggle');if(c&&on)c.checked=true;
-    label();window.scrollTo({top:0,behavior:'smooth'});});
+  g.addEventListener('click',()=>set(root.classList.contains('gore')?'':'gore'));
+  l&&l.addEventListener('click',()=>set(root.classList.contains('lucky')?'':'lucky'));
+})();
+// アイムJモード：正解したときの「toGO!」
+(()=>{let img=null,t=null;
+  window.pastOkFx=()=>{if(!document.documentElement.classList.contains('lucky'))return;
+    try{if(localStorage.getItem('pastOkFxOff')==='1')return;}catch(e){}
+    if(!img){img=document.createElement('img');img.className='lucky-lamp';img.src='lucky-togo.png';img.alt='';document.body.appendChild(img);}
+    img.classList.remove('on');void img.offsetWidth;img.classList.add('on');clearTimeout(t);t=setTimeout(()=>img.classList.remove('on'),1300);};
+  document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('okFxToggle');if(!c)return;
+    try{c.checked=localStorage.getItem('pastOkFxOff')!=='1';}catch(e){}
+    c.addEventListener('change',()=>{try{localStorage.setItem('pastOkFxOff',c.checked?'0':'1');}catch(e){} if(c.checked)window.pastOkFx();});});
 })();
 </script>
 </body>
