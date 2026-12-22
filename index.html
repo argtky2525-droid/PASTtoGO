@@ -1212,6 +1212,7 @@ html.lucky .logo::before{content:'';flex:0 0 auto;width:112px;height:47px;backgr
 .lucky-lamp.on{animation:luckyPop 1.25s cubic-bezier(.2,.9,.3,1.2) forwards;}
 @keyframes luckyPop{0%{opacity:0;transform:translate(-50%,-50%) scale(.2) rotate(-18deg)}18%{opacity:1;transform:translate(-50%,-50%) scale(1.12) rotate(4deg)}30%{transform:translate(-50%,-50%) scale(.96) rotate(-2deg)}40%{transform:translate(-50%,-50%) scale(1) rotate(0)}78%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.25)}}
 html:not(.lucky) .lucky-only{display:none!important;}
+html:not(.lucky):not(.gore) .mode-only{display:none!important;}
 .lucky-mode-btn{display:block;width:100%;margin:0 0 8px;padding:16px;border-radius:14px;font-size:16px;font-weight:900;letter-spacing:.1em;cursor:pointer;color:#fff;
   background:linear-gradient(180deg,#ff6a4a,#e3101c 45%,#9a000c);border:3px solid #ffd23a;box-shadow:0 0 0 3px #8a0008,0 0 0 5px #d9dde2,0 6px 16px rgba(120,0,10,.35);text-shadow:0 2px 0 #6a0006;}
 html.lucky .lucky-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;border:2px solid #1D4ED8;box-shadow:0 0 14px rgba(255,255,255,.25);}
@@ -1956,9 +1957,14 @@ html.lucky .lucky-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;bor
       <div class="note">アイムJモードのとき、正解すると画面の真ん中に「toGO!」が出ます。</div>
     </div>
 
-    <div class="setting gore-only">
+    <div class="setting lucky-only">
+      <label><input type="checkbox" id="okSoundToggle" checked> 「toGO!」の効果音</label>
+      <div class="note">「toGO!」が出るときに音が鳴ります。マナーモードでは鳴らないことがあります。</div>
+    </div>
+
+    <div class="setting mode-only">
       <label><input type="checkbox" id="bgmToggle" checked> 問題を解いている間のBGM</label>
-      <div class="note">赫眼モードで問題を解いている間、BGMがくり返し流れます。ホームなどに戻ると止まります。</div>
+      <div class="note">赫眼モード・アイムJモードで問題を解いている間、BGMがくり返し流れます。ホームなどに戻ると止まります。</div>
     </div>
 
     <div class="setting">
@@ -8052,18 +8058,20 @@ window.pastNgFx=()=>{if(!document.documentElement.classList.contains('gore'))ret
   setTimeout(()=>{document.body.classList.add('ng-shake');setTimeout(()=>document.body.classList.remove('ng-shake'),330);},180);
   clearTimeout(window.pastNgFxT);window.pastNgFxT=setTimeout(()=>fx.classList.remove('on'),3130);};
 // 問題を解いている間のBGM（赫眼モードだけ・ループ再生）
-(()=>{let ctx=null,buf=null,src=null,gain=null,loading=null;
+(()=>{let ctx=null,src=null,srcMode='',gain=null;const bufs={},loading={};
+  const FILES={gore:'bgm.mp3',lucky:'lucky-bgm.mp3'};
   const off=()=>{try{return localStorage.getItem('pastBgmOff')==='1';}catch(e){return false;}};
-  const gore=()=>document.documentElement.classList.contains('gore');
+  const mode=()=>{const c=document.documentElement.classList;return c.contains('gore')?'gore':c.contains('lucky')?'lucky':'';};
+  const gore=()=>!!mode();
   const inQuiz=()=>{const q=document.getElementById('quiz');return !!q&&!q.classList.contains('hidden');};
   const want=()=>gore()&&!off()&&inQuiz()&&!document.hidden;
-  const load=()=>loading||(loading=(async()=>{try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();
-    gain=ctx.createGain();gain.gain.value=0.45;gain.connect(ctx.destination);
-    const ab=await (await fetch('bgm.mp3')).arrayBuffer();buf=await new Promise((ok,ng)=>ctx.decodeAudioData(ab,ok,ng));sync();}catch(e){loading=null;}})());
-  const start=()=>{if(src||!buf||!ctx)return;try{ctx.state==='suspended'&&ctx.resume();src=ctx.createBufferSource();src.buffer=buf;src.loop=true;src.connect(gain);
+  const load=()=>{const m=mode();if(!m)return;return loading[m]||(loading[m]=(async()=>{try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();
+    if(!gain){gain=ctx.createGain();gain.gain.value=0.45;gain.connect(ctx.destination);}
+    const ab=await (await fetch(FILES[m])).arrayBuffer();bufs[m]=await new Promise((ok,ng)=>ctx.decodeAudioData(ab,ok,ng));sync();}catch(e){loading[m]=null;}})());};
+  const start=()=>{const m=mode(),buf=bufs[m];if(src||!buf||!ctx)return;try{ctx.state==='suspended'&&ctx.resume();src=ctx.createBufferSource();srcMode=m;src.buffer=buf;src.loop=true;src.connect(gain);
     gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setValueAtTime(0,ctx.currentTime);gain.gain.linearRampToValueAtTime(0.45,ctx.currentTime+0.8);src.start();}catch(e){src=null;}};
   const stop=()=>{if(!src)return;const s=src;src=null;try{const t=ctx.currentTime;gain.gain.cancelScheduledValues(t);gain.gain.setValueAtTime(gain.gain.value,t);gain.gain.linearRampToValueAtTime(0,t+0.4);s.stop(t+0.45);}catch(e){}};
-  const sync=()=>{if(want()){if(!buf)load();else start();}else stop();};
+  const sync=()=>{if(src&&srcMode!==mode())stop();if(want()){if(!bufs[mode()])load();else start();}else stop();};
   // スマホはタップの中でしか音を出せないので、タップのたびに準備と再開をする
   document.addEventListener('pointerdown',()=>{if(!gore()||off())return;load();try{ctx&&ctx.state==='suspended'&&ctx.resume();}catch(e){}},{passive:true});
   document.addEventListener('click',()=>setTimeout(sync,60),true);
@@ -8108,12 +8116,25 @@ document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementByI
   g.addEventListener('click',()=>set(root.classList.contains('gore')?'':'gore'));
   l&&l.addEventListener('click',()=>set(root.classList.contains('lucky')?'':'lucky'));
 })();
+// アイムJモード：「toGO!」の効果音（Web Audioで遅れなく鳴らす）
+let okSound=()=>{};
+(()=>{let ctx=null,buf=null,loading=null;
+  const off=()=>{try{return localStorage.getItem('pastOkSoundOff')==='1';}catch(e){return false;}};
+  const load=()=>loading||(loading=(async()=>{try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();
+    const ab=await (await fetch('lucky-ok.mp3')).arrayBuffer();buf=await new Promise((ok,ng)=>ctx.decodeAudioData(ab,ok,ng));}catch(e){loading=null;}})());
+  document.addEventListener('pointerdown',()=>{if(!document.documentElement.classList.contains('lucky')||off())return;load();try{ctx&&ctx.state==='suspended'&&ctx.resume();}catch(e){}},{passive:true});
+  okSound=()=>{if(off())return;try{if(ctx&&buf){ctx.state==='suspended'&&ctx.resume();const s=ctx.createBufferSource(),g=ctx.createGain();g.gain.value=0.9;s.buffer=buf;s.connect(g).connect(ctx.destination);s.start();return;}}catch(e){}
+    try{const a=new Audio('lucky-ok.mp3');a.volume=0.9;a.play().catch(()=>{});}catch(e){} load();};
+  document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('okSoundToggle');if(!c)return;
+    try{c.checked=localStorage.getItem('pastOkSoundOff')!=='1';}catch(e){}
+    c.addEventListener('change',()=>{try{localStorage.setItem('pastOkSoundOff',c.checked?'0':'1');}catch(e){} if(c.checked){load();okSound();}});});
+})();
 // アイムJモード：正解したときの「toGO!」
 (()=>{let img=null,t=null;
   window.pastOkFx=()=>{if(!document.documentElement.classList.contains('lucky'))return;
     try{if(localStorage.getItem('pastOkFxOff')==='1')return;}catch(e){}
     if(!img){img=document.createElement('img');img.className='lucky-lamp';img.src='lucky-togo.png';img.alt='';document.body.appendChild(img);}
-    img.classList.remove('on');void img.offsetWidth;img.classList.add('on');clearTimeout(t);t=setTimeout(()=>img.classList.remove('on'),1300);};
+    img.classList.remove('on');void img.offsetWidth;img.classList.add('on');clearTimeout(t);t=setTimeout(()=>img.classList.remove('on'),1300);okSound();};
   document.addEventListener('DOMContentLoaded',()=>{const c=document.getElementById('okFxToggle');if(!c)return;
     try{c.checked=localStorage.getItem('pastOkFxOff')!=='1';}catch(e){}
     c.addEventListener('change',()=>{try{localStorage.setItem('pastOkFxOff',c.checked?'0':'1');}catch(e){} if(c.checked)window.pastOkFx();});});
