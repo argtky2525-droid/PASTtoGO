@@ -34,7 +34,10 @@ try{if(localStorage.getItem('pastDarkMode')==='1')document.documentElement.class
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<style>.book-tab[data-book=book1],.book-tab[data-book=book2]{display:none!important}
+<style>/* PASTtoGO：学内試験だけを使う。ほかの教材・レベル/ランク・ランキングは出さない */
+.book-tab:not([data-book=school]){display:none!important}
+.book-switch{display:none!important}
+.game-card,.game-guide,.xp-gain,#levelUp,#rankBtn,#leaderboard{display:none!important}
 /* PASTtoGOはGoogleログインだけを使う */
 #authGate #authEmailToggle,#authGate .auth-email,#authGate .auth-first-guide{display:none!important}</style>
 <style>
@@ -2800,7 +2803,7 @@ async function saveSchoolSettings(policy){
 // leave the previous JavaScript running indefinitely.
 const SERVICE_WORKER_BUILD='20261221-mock-tab-name';
 // Actual data access also requires verified email and Firestore rules.
-const LEADERBOARD_ENABLED=true;
+const LEADERBOARD_ENABLED=false;// PASTtoGO：みんなのランキングは使わない
 const BLOCKED_LOGIN_NOTICE_KEY='togo_blocked_login_notice_v1';
 const INACTIVITY_LIMIT_MS=7*24*60*60*1000;
 const ACTIVITY_WRITE_INTERVAL_MS=60*60*1000;
@@ -8080,7 +8083,7 @@ initXmasThemeRuntime();
   auth.onAuthStateChanged(handleAuthState);
 })();
 </script>
-<script>(()=>{let n=0;const t=setInterval(()=>{n++;if(window.cbtAppReady&&typeof switchBook==='function'){clearInterval(t);try{if(activeBook!=='school1')switchBook('school1');}catch(e){}}if(n>100)clearInterval(t);},100);})();</script>
+<script>(()=>{let n=0;const t=setInterval(()=>{n++;if(window.cbtAppReady&&typeof switchBook==='function'){clearInterval(t);try{if(!isSchoolBook(activeBook))switchBook('school1');}catch(e){}}if(n>100)clearInterval(t);},100);})();</script>
 <div id="ngFx" aria-hidden="true"><div class="ng-dark"></div>
 <img class="ng-hand" src="ng-hand.png" alt="">
 <div class="ng-flash"></div>
@@ -8218,6 +8221,10 @@ let okSound=()=>{};
     if(e.target.closest('#accessAdminBtn,#accessAdminRefresh'))setTimeout(render,300);
   });
 })();
+</script>
+<script>
+// PASTtoGO：ログイン後などにほかの教材へ切り替わっても、学内試験に戻す
+setInterval(()=>{try{if(window.cbtAppReady&&typeof activeBook!=='undefined'&&!isSchoolBook(activeBook)&&!document.getElementById('quiz')?.classList.contains('hidden')===false)switchBook('school1');}catch(e){}},1000);
 </script>
 </body>
 </html>
