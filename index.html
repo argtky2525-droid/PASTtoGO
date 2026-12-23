@@ -1692,7 +1692,7 @@ html.lucky .lucky-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;bor
   <div id="blockedLoginOverlay" hidden><p id="blockedLoginMessage">このアカウントのアクセスは停止されています。</p><button type="button" id="blockedLoginBack">ログイン画面に戻る</button></div>
   <div class="auth-card">
     <div class="auth-brand">過去問マスター<span>学内試験</span></div>
-    <p class="auth-lead">友達だけの限定アプリです。<br>許可されたメールアドレスでログインしてください。</p>
+    <p class="auth-lead">友達だけの限定アプリです。<br>許可されたメールアドレスでログインしてください。</p><p class="auth-lead" style="font-size:12px;color:#52647F;margin-top:-12px">※学習状況（回答数・正答率・利用日）は管理者が確認できます。</p>
     <div id="gbtn" style="display:flex;justify-content:center;min-height:44px;"></div>
     <button type="button" class="auth-email-toggle" id="authEmailToggle">ホーム画面アプリと同じメール・パスワードでログイン</button>
     <div class="auth-email" id="authEmailBox">
@@ -2345,6 +2345,13 @@ html.lucky .lucky-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;bor
       <input type="file" id="privateMockFiles" accept=".json" multiple>
       <button type="button" class="ghost-btn" id="privateMockImportButton">取り込む</button>
       <p id="privateMockImportStatus" class="mock-note" role="status"></p>
+    </div>
+    <div class="setting" id="studyAdminBox">
+      <b>利用者の学習状況</b>
+      <p class="mock-note">名前・最後に使った日・回答数・正答率。名前を押すと、科目ごとの成績とよく間違える問題が出ます。</p>
+      <button type="button" class="ghost-btn" id="studyAdminLoad">学習状況を読み込む</button>
+      <p id="studyAdminStatus" class="mock-note" role="status"></p>
+      <div id="studyAdminList"></div>
     </div>
     <div class="setting" id="allowAdminBox">
       <b>ログインを許可するアカウント</b>
@@ -7209,6 +7216,28 @@ initXmasThemeRuntime();
     }
     return false;
   }
+  // 管理画面：利用者の学習状況（管理者だけ）
+  window.pastStudyAdmin={
+    async load(){
+      const user=auth.currentUser;if(!canManageUsers(user))throw Error('管理者専用です');
+      const [profiles,activities]=await Promise.all([db.collection('users').get({source:'server'}),db.collection('activity').get({source:'server'})]);
+      const seen=new Map();activities.forEach(d=>seen.set(d.id,timestampMillis(d.data().lastSeenAt)));
+      const rows=[];
+      for(const d of profiles.docs){
+        let data=d.data();
+        try{if(data.progressDataV2||data.progressDataV1!==undefined){const ref=db.collection('users').doc(d.id);data={...data,...await readCloudProgress(ref,{exists:true,data:()=>d.data()})};}}catch(e){console.warn('記録を読めません',d.id,e);}
+        const books={};let answered=0,correct=0;
+        for(const key of SCHOOL_BOOK_KEYS){
+          const b=data.books?.[key];if(!b)continue;
+          const sum=b.perQ?statsSummaryFor(b):b;const a=+sum.answered||0,c=Math.min(a,+sum.correct||0);
+          const wrong=Object.entries(b.perQ||{}).map(([uid,r])=>({uid,wrong:+(r.wrong||r.w||0),correct:+(r.correct||r.c||0)})).filter(x=>x.wrong>0).sort((x,y)=>y.wrong-x.wrong||x.correct-y.correct);
+          books[key]={answered:a,correct:c,wrong};answered+=a;correct+=c;
+        }
+        rows.push({uid:d.id,username:String(data.username||''),email:String(data.email||''),lastSeen:seen.get(d.id),answered,correct,books});
+      }
+      return rows.sort((a,b)=>(b.lastSeen||0)-(a.lastSeen||0));
+    }
+  };
   // 管理画面：ログインを許可するアカウントの追加・削除
   window.pastAllowAdmin={
     async list(){const snap=await db.collection('allowlist').get({source:'server'});const rows=[];snap.forEach(d=>rows.push({id:d.id,...d.data()}));return rows.sort((a,b)=>String(a.email).localeCompare(String(b.email)));},
@@ -8253,6 +8282,42 @@ let okSound=()=>{};
 <script>
 // PASTtoGO：ログイン後などにほかの教材へ切り替わっても、学内試験に戻す
 setInterval(()=>{try{if(window.cbtAppReady&&typeof activeBook!=='undefined'&&!isSchoolBook(activeBook)&&!document.getElementById('quiz')?.classList.contains('hidden')===false)switchBook('school1');}catch(e){}},1000);
+</script>
+<script>
+// 管理画面：利用者の学習状況の一覧と詳細
+(()=>{const $=id=>document.getElementById(id);
+  const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const pct=(c,a)=>a?Math.round(c/a*100)+'%':'—';
+  const day=ms=>{if(!ms)return '記録なし';const d=new Date(ms),now=new Date();const diff=Math.floor((new Date(now.toDateString())-new Date(d.toDateString()))/864e5);
+    const md=`${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;return diff===0?`今日 ${md.split(' ')[1]}`:diff===1?`昨日 ${md.split(' ')[1]}`:`${md}（${diff}日前）`;};
+  const qCache={};
+  async function questionsOf(book){if(qCache[book])return qCache[book];const m=new Map();
+    for(const f of BOOKS[book].files){try{const arr=await (await fetch(f)).json();arr.forEach(q=>m.set(q.uid,q));}catch(_){}}return qCache[book]=m;}
+  let rows=[];
+  async function load(){const st=$('studyAdminStatus');st.textContent='読み込み中…（人数が多いと少しかかります）';$('studyAdminList').innerHTML='';
+    try{rows=await window.pastStudyAdmin.load();st.textContent=rows.length?`${rows.length}人`:'まだ記録がある人はいません';render();}
+    catch(e){st.textContent='読み込めませんでした：'+(e.message||e);}}
+  function render(){
+    $('studyAdminList').innerHTML=rows.map((r,i)=>`<details class="study-row" data-i="${i}" style="border-top:1px solid var(--line);padding:8px 0">
+      <summary style="cursor:pointer;list-style:none;display:flex;gap:8px;align-items:center">
+        <div style="flex:1;min-width:0"><b>${esc(r.username||'（名前なし）')}</b><br><span class="mock-note" style="word-break:break-all">${esc(r.email)}</span></div>
+        <div style="text-align:right;font-size:12px;line-height:1.5"><b style="font-size:15px">${r.answered}</b>問 / 正答率 <b>${pct(r.correct,r.answered)}</b><br><span class="mock-note">最終：${day(r.lastSeen)}</span></div>
+      </summary><div class="study-detail" style="padding:8px 2px 2px"></div></details>`).join('');
+  }
+  async function detail(box,r){
+    const parts=[];
+    for(const key of SCHOOL_BOOK_KEYS){const b=r.books[key];const t=BOOKS[key].title;
+      if(!b||!b.answered){parts.push(`<div style="padding:6px 0;border-top:1px dashed var(--line)"><b>${esc(t)}</b>　<span class="mock-note">まだ解いていません</span></div>`);continue;}
+      const qs=await questionsOf(key);
+      const top=b.wrong.slice(0,5).map(w=>{const q=qs.get(w.uid);const no=q?.display_no||w.uid;const txt=q?String(q.question).replace(/\s+/g,' ').slice(0,46):'';
+        return `<li style="margin:3px 0"><b>${esc(no)}</b> ×${w.wrong}${w.correct?` ○${w.correct}`:''}　<span class="mock-note">${esc(txt)}${txt.length>=46?'…':''}</span></li>`;}).join('');
+      parts.push(`<div style="padding:6px 0;border-top:1px dashed var(--line)"><b>${esc(t)}</b>　${b.answered}問・正答率 <b>${pct(b.correct,b.answered)}</b>
+        ${top?`<div class="mock-note" style="margin-top:4px">よく間違える問題</div><ul style="margin:2px 0 0;padding-left:18px;font-size:12px">${top}</ul>`:'<div class="mock-note">間違えた問題はありません</div>'}</div>`);}
+    box.innerHTML=parts.join('');
+  }
+  document.addEventListener('click',e=>{if(e.target.id==='studyAdminLoad')load();});
+  document.addEventListener('toggle',e=>{const d=e.target;if(!d.classList?.contains('study-row')||!d.open)return;const box=d.querySelector('.study-detail');if(box.dataset.done)return;box.dataset.done='1';box.textContent='読み込み中…';detail(box,rows[+d.dataset.i]).catch(()=>{box.textContent='読み込めませんでした';});},true);
+})();
 </script>
 </body>
 </html>
