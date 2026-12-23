@@ -1219,6 +1219,15 @@ html.lucky .logo::before{content:'';flex:0 0 auto;width:112px;height:47px;backgr
 @keyframes luckyPop{0%{opacity:0;transform:translate(-50%,-50%) scale(.2) rotate(-18deg)}18%{opacity:1;transform:translate(-50%,-50%) scale(1.12) rotate(4deg)}30%{transform:translate(-50%,-50%) scale(.96) rotate(-2deg)}40%{transform:translate(-50%,-50%) scale(1) rotate(0)}78%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.25)}}
 html:not(.lucky) .lucky-only{display:none!important;}
 html:not(.lucky):not(.gore) .mode-only{display:none!important;}
+.exam-cd{display:inline-block;margin-top:5px;padding:2px 9px;border-radius:999px;font-style:normal;font-size:11px;font-weight:900;background:#eaf2ff;color:#1D4ED8;white-space:nowrap;}
+.exam-cd.soon{background:#fff1e6;color:#c2410c;}
+.exam-cd.today{background:#e3101c;color:#fff;}
+.exam-cd.done{background:#eef0f3;color:#8a94a6;}
+#schoolVolumeSelector button span{display:block;}
+html.gore .exam-cd{background:#24101b;color:#ffb0b8;border:1px solid #4a1626;}
+html.gore .exam-cd.soon,html.gore .exam-cd.today{background:#b0000c;color:#fff;}
+html.lucky .exam-cd{background:#120a0a;color:#ff3030;border:1px solid #6b7178;font-family:ui-monospace,Menlo,monospace;text-shadow:0 0 5px #ff2020;}
+html.lucky .exam-cd.today{background:#e3101c;color:#fff;text-shadow:none;}
 #goreOk{position:fixed;inset:0;z-index:9000;pointer-events:none;display:grid;place-items:center;opacity:0;visibility:hidden;background:radial-gradient(circle,rgba(0,0,0,.35),rgba(0,0,0,.8));transition:opacity .18s,visibility 0s linear .18s;}
 #goreOk.on{opacity:1;visibility:visible;transition:opacity .12s;}
 #goreOk img{width:min(92vw,520px);border-radius:14px;border:2px solid #ff2a3a;box-shadow:0 0 0 3px #000,0 0 26px 6px rgba(255,30,50,.7);transform:scale(.9);transition:transform .25s cubic-bezier(.2,.9,.3,1.3);}
@@ -2466,12 +2475,12 @@ const BOOKS = {
 };
 // 学内試験：school:true の本がホームの「学内試験」タブに科目として並ぶ。科目を足すときはここに1行足す
 Object.assign(BOOKS,{
-  school1:{title:'障害者の歯科治療',subtitle:'4年 本試験',questionCount:40,files:["data/school-shogai-4nen.json"],school:true},
-  school2:{title:'口腔インプラント学',subtitle:'2025秋（穴埋め＋選択）',questionCount:80,files:["data/school-implant-2025aki.json"],school:true},
-  school3:{title:'歯科麻酔学',subtitle:'2025秋',questionCount:50,files:["data/school-masui-2025aki.json"],school:true},
-  school4:{title:'高齢者・在宅歯科治療',subtitle:'2025秋',questionCount:50,files:["data/school-koureisha-2025aki.json"],school:true},
-  school5:{title:'歯周組織疾患の病態と治療',subtitle:'2025秋（答えは推定）',questionCount:50,files:["data/school-perio-2025aki.json"],school:true},
-  school6:{title:'顎顔面補綴学',subtitle:'2025秋（穴埋め＋選択）',questionCount:27,files:["data/school-gakugan-2025aki.json"],school:true}
+  school1:{title:'障害者の歯科治療',subtitle:'4年 本試験',questionCount:40,files:["data/school-shogai-4nen.json"],school:true,examAt:'2027-01-15T15:40:00+09:00'},
+  school2:{title:'口腔インプラント学',subtitle:'2025秋（穴埋め＋選択）',questionCount:80,files:["data/school-implant-2025aki.json"],school:true,examAt:'2027-01-13T15:40:00+09:00'},
+  school3:{title:'歯科麻酔学',subtitle:'2025秋',questionCount:50,files:["data/school-masui-2025aki.json"],school:true,examAt:'2027-01-14T15:40:00+09:00'},
+  school4:{title:'高齢者・在宅歯科治療',subtitle:'2025秋',questionCount:50,files:["data/school-koureisha-2025aki.json"],school:true,examAt:'2027-01-12T15:40:00+09:00'},
+  school5:{title:'歯周組織疾患の病態と治療',subtitle:'2025秋（答えは推定）',questionCount:50,files:["data/school-perio-2025aki.json"],school:true,examAt:'2027-01-07T15:40:00+09:00'},
+  school6:{title:'顎顔面補綴学',subtitle:'2025秋（穴埋め＋選択）',questionCount:27,files:["data/school-gakugan-2025aki.json"],school:true,examAt:'2027-01-08T15:40:00+09:00'}
 });
 const ROUTE_BOOK_KEYS=['book1','book2'];
 const ANSWER_BOOK_KEYS=['answer1','answer2','answer3','answer4','answer5'];
@@ -5087,16 +5096,35 @@ function renderHome(refreshMockMeta=false){
 }
 
 // 学内試験の科目ボタン（BOOKS の school:true から作る）
+// テストまでのカウントダウン（日本時間の日付で数える）
+function examCountdownText(examAt){
+  if(!examAt)return {text:'',cls:''};
+  const exam=new Date(examAt);if(isNaN(exam))return {text:'',cls:''};
+  const jstDay=d=>Math.floor((d.getTime()+9*3600e3)/86400e3);
+  const now=new Date(),days=jstDay(exam)-jstDay(now);
+  const hm=exam.toLocaleTimeString('ja-JP',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit'});
+  const md=exam.toLocaleDateString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric'});
+  if(days<0||(days===0&&now>=new Date(exam.getTime()+60*60e3)))return {text:`${md} 試験終了`,cls:'done'};
+  if(days===0)return {text:`今日 ${hm}〜 本番！`,cls:'today'};
+  return {text:`${md} 本番まで あと${days}日`,cls:days<=3?'soon':''};
+}
+function updateExamCountdown(button){
+  const cd=button.querySelector('.exam-cd');if(!cd)return;
+  const r=examCountdownText(BOOKS[button.dataset.schoolBook]?.examAt);
+  cd.textContent=r.text;cd.className='exam-cd'+(r.cls?' '+r.cls:'');cd.hidden=!r.text;
+}
+setInterval(()=>document.querySelectorAll('[data-school-book]').forEach(updateExamCountdown),60e3);
 function renderSchoolVolumes(){
   const box=el('schoolVolumeSelector');if(!box)return;
   if(box.childElementCount!==SCHOOL_BOOK_KEYS.length){
     box.replaceChildren(...SCHOOL_BOOK_KEYS.map(book=>{
       const button=document.createElement('button');button.type='button';button.dataset.schoolBook=book;
       button.append(BOOKS[book].title);const sub=document.createElement('span');sub.textContent=BOOKS[book].subtitle||'';button.append(sub);
+      const cd=document.createElement('em');cd.className='exam-cd';button.append(cd);
       button.addEventListener('click',()=>switchBook(book));return button;
     }));
   }
-  box.querySelectorAll('[data-school-book]').forEach(button=>button.classList.toggle('on',button.dataset.schoolBook===activeBook));
+  box.querySelectorAll('[data-school-book]').forEach(button=>{button.classList.toggle('on',button.dataset.schoolBook===activeBook);updateExamCountdown(button);});
 }
 async function switchBook(book){
   if((book==='answer'||isAnswerBook(book)||['mock','dictionary','dentalMaterials'].includes(book))&&!canUseExtraMaterials()){
