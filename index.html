@@ -38,8 +38,7 @@ try{if(localStorage.getItem('pastDarkMode')==='1')document.documentElement.class
 .book-tab:not([data-book=school]){display:none!important}
 .book-switch{display:none!important}
 .game-card,.game-guide,.xp-gain,#levelUp,#rankBtn,#leaderboard{display:none!important}
-/* PASTtoGOはGoogleログインだけを使う */
-#authGate #authEmailToggle,#authGate .auth-email,#authGate .auth-first-guide{display:none!important}</style>
+</style>
 <style>
   /* ▼ ログイン関所 */
   #authGate{position:fixed;inset:0;z-index:99999;background:linear-gradient(160deg,#1D4ED8,#173A78);display:flex;align-items:center;justify-content:center;padding:24px;}
@@ -1694,7 +1693,7 @@ html.lucky .lucky-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;bor
     <div class="auth-brand">過去問マスター<span>学内試験</span></div>
     <p class="auth-lead">友達だけの限定アプリです。<br>許可されたメールアドレスでログインしてください。</p><p class="auth-lead" style="font-size:12px;color:#52647F;margin-top:-12px">※学習状況（回答数・正答率・利用日）は管理者が確認できます。</p>
     <div id="gbtn" style="display:flex;justify-content:center;min-height:44px;"></div>
-    <button type="button" class="auth-email-toggle" id="authEmailToggle">ホーム画面アプリと同じメール・パスワードでログイン</button>
+    <button type="button" class="auth-email-toggle" id="authEmailToggle">メール・パスワードでログイン</button>
     <div class="auth-email" id="authEmailBox">
       <div class="auth-first-guide">
         <strong>初めて使う方</strong>
@@ -1707,7 +1706,7 @@ html.lucky .lucky-mode-btn{background:#f6f8fc;color:#1D4ED8;text-shadow:none;bor
       </div>
       <p class="auth-returning">設定済みの方は、メールアドレスとパスワードを入力してください</p>
       <input id="authEmail" type="email" inputmode="email" autocomplete="email" placeholder="許可されたメールアドレス">
-      <input id="authPassword" type="password" autocomplete="current-password" placeholder="ホーム画面用パスワード">
+      <input id="authPassword" type="password" autocomplete="current-password" placeholder="パスワード">
       <div class="auth-email-actions">
         <button id="emailLoginBtn" type="button">ログイン</button>
         <button id="emailSetupBtn" type="button">初回設定</button>
@@ -7206,7 +7205,8 @@ initXmasThemeRuntime();
   async function isAllowedEmail(email){
     const hashes=await emailHashCandidates(email);
     if(hashes.some(hash=>ALLOW.indexOf(hash)>=0))return true;
-    if(!auth.currentUser)return false;
+    // ログイン前は許可リストを読めないので通す（ログイン直後に必ずもう一度確かめて、許可がなければ入れない）
+    if(!auth.currentUser)return true;
     for(const hash of hashes){
       if(allowCache.has(hash)){if(allowCache.get(hash))return true;continue;}
       let ok=false;
@@ -7323,7 +7323,7 @@ initXmasThemeRuntime();
   const authEmailToggle=document.getElementById('authEmailToggle');
   authEmailToggle.addEventListener('click',()=>{
     const visible=authEmailBox.classList.toggle('show');
-    authEmailToggle.textContent=visible?'メール・パスワード入力を閉じる':'ホーム画面アプリと同じメール・パスワードでログイン';
+    authEmailToggle.textContent=visible?'メール・パスワード入力を閉じる':'メール・パスワードでログイン';
   });
 
   // Google Identity Services（Googleの規約上、ログインは通常のブラウザで行う）
@@ -7338,9 +7338,18 @@ initXmasThemeRuntime();
       });
     }catch(e){ errEl.textContent = 'ログインに失敗しました。'; console.warn(e); }
   }
-  // PASTtoGO：Firebase標準のGoogleログイン（ポップアップ。開けないときは画面ごと移動）
+  // PASTtoGO：Googleログイン（ポップアップ）。iPhoneのホーム画面アプリやLINEなどのアプリ内ブラウザでは
+  // Googleのログインが動かない（ブラウザの保存領域が分かれるため）ので、メール＋パスワードのログインを出す。
   function initGis(){
     const box=document.getElementById('gbtn');
+    const ua=navigator.userAgent||'';
+    const standalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
+    const inApp=/Line\/|FBAN|FBAV|Instagram|Twitter|TikTok|MicroMessenger|KAKAOTALK|; wv\)|GSA\//i.test(ua);
+    if(standalone||inApp){
+      box.innerHTML=`<div style="font-size:12.5px;line-height:1.6;color:#52647F;background:#f2f6ff;border-radius:12px;padding:10px 12px;text-align:left">${standalone?'ホーム画面のアプリ':'このアプリ内のブラウザ'}では、Googleでのログインができません。<br><b>下のメールアドレスとパスワード</b>でログインするか、${standalone?'Safari':'SafariやChrome'}でこのページを開いてGoogleでログインしてください。</div>`;
+      authEmailBox.classList.add('show');authEmailToggle.classList.add('hidden');
+      return;
+    }
     box.innerHTML='<button type="button" id="googleLoginBtn" style="display:flex;align-items:center;gap:10px;padding:11px 22px;border:0;border-radius:999px;background:#1D4ED8;color:#fff;font-size:15px;font-weight:800;cursor:pointer;box-shadow:0 4px 12px rgba(29,78,216,.3)"><span style="display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;color:#1D4ED8;font-weight:900">G</span>Googleでログイン</button>';
     const provider=new firebase.auth.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});
     document.getElementById('googleLoginBtn').addEventListener('click',async()=>{
@@ -7348,13 +7357,13 @@ initXmasThemeRuntime();
       try{await auth.signInWithPopup(provider);}
       catch(err){
         console.warn('signInWithPopup error',err);
-        if(['auth/popup-blocked','auth/operation-not-supported-in-this-environment','auth/cancelled-popup-request'].includes(err.code)){
-          try{await auth.signInWithRedirect(provider);return;}catch(e){console.warn(e);}
-        }
-        if(err.code!=='auth/popup-closed-by-user')errEl.textContent='ログインできませんでした。もう一度お試しください。ホーム画面のアプリで開けないときは、Safariで開いてください。';
+        if(err.code==='auth/popup-closed-by-user'||err.code==='auth/cancelled-popup-request')return;
+        errEl.textContent=err.code==='auth/popup-blocked'
+          ?'ログイン用の画面が開けませんでした。もう一度押すか、下の「メール・パスワードでログイン」を使ってください。'
+          :'Googleでログインできませんでした。下の「メール・パスワードでログイン」を使ってください。';
+        authEmailBox.classList.add('show');authEmailToggle.classList.add('hidden');
       }
     });
-    auth.getRedirectResult().catch(err=>{console.warn('redirect error',err);});
   }
   initGis();
 
